@@ -32,7 +32,7 @@
     .settings-gear-btn { background:rgba(255,255,255,0.1); color:#fff; border:1px solid rgba(255,255,255,0.2); height:36px; padding:0 11px; border-radius:10px; font-size:12px; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; white-space:nowrap; }
     .settings-gear-btn.active { background:var(--gold); color:var(--navy); border-color:var(--gold); }
     .top-nav { display:flex; gap:4px; background:var(--navy-light); padding:4px; border-radius:10px; margin-bottom:8px; }
-    .top-nav-item { flex:1; border:none; background:transparent; color:#94a3b8; border-radius:8px; padding:6px 2px; display:flex; flex-direction:column; align-items:center; gap:2px; font-size:10px; font-weight:700; cursor:pointer; position:relative; }
+    .top-nav-item { flex:1; border:none; background:transparent; color:#94a3b8; border-radius:8px; padding:6px 2px; display:flex; flex-direction:column; align-items:center; gap:2px; font-size:9.5px; font-weight:700; cursor:pointer; position:relative; white-space:nowrap; }
     .top-nav-item .nav-ico { font-size:14px; line-height:1; }
     .top-nav-item.active { background:var(--gold); color:var(--navy); box-shadow:0 2px 6px rgba(0,0,0,0.25); }
     .chat-badge { position:absolute; top:1px; right:6px; background:var(--red); color:#fff; font-size:9px; font-weight:800; padding:1px 5px; border-radius:10px; display:none; }
@@ -220,12 +220,37 @@
     .log-foot { display:flex; justify-content:space-between; align-items:center; margin-top:6px; font-size:10px; color:var(--muted); }
     .log-jump { background:#f1f5f9; border:1px solid var(--border); color:var(--navy); font-weight:700; padding:2px 7px; border-radius:6px; cursor:pointer; font-size:10.5px; }
     .toast { position:fixed; top:calc(18px + env(safe-area-inset-top, 0px)); left:50%; transform:translateX(-50%); background:var(--navy); color:var(--gold); padding:10px 18px; border-radius:24px; font-size:13px; font-weight:700; z-index:400; display:none; box-shadow:0 8px 20px rgba(0,0,0,0.25); border:1px solid var(--gold); white-space:nowrap; }
+    .es-top-bar { display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:10px; flex-wrap:wrap; }
+    .es-mode-pills { display:flex; gap:4px; background:#e2e8f0; padding:3px; border-radius:10px; }
+    .es-mode-btn { border:none; background:transparent; color:#475569; font-size:11.5px; font-weight:700; padding:6px 10px; border-radius:8px; cursor:pointer; }
+    .es-mode-btn.active { background:var(--navy); color:var(--gold); }
+    .es-table-card { background:var(--card); border-radius:14px; overflow:hidden; border:1px solid var(--border); box-shadow:0 2px 8px rgba(0,0,0,0.06); margin-bottom:12px; }
+    .es-date-strip { background:var(--navy); color:#fff; padding:9px 12px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(212,175,55,0.4); }
+    .es-date-lbl { font-size:13px; font-weight:800; color:var(--gold); }
+    .es-lock-tag { font-size:10px; font-weight:700; background:rgba(255,255,255,0.1); color:#cbd5e1; padding:3px 7px; border-radius:8px; }
+    .es-cols-head { display:grid; grid-template-columns:1.15fr 0.9fr 0.9fr 0.9fr; gap:6px; padding:8px 10px; background:#dbeafe; border-bottom:1.5px solid #93c5fd; font-size:11px; font-weight:800; color:var(--navy); text-align:center; }
+    .es-cols-head div:first-child { text-align:left; }
+    .es-cols-head div:last-child { text-align:right; }
+    .es-row { display:grid; grid-template-columns:1.15fr 0.9fr 0.9fr 0.9fr; gap:6px; align-items:center; padding:7px 10px; border-bottom:1px solid var(--border); background:#fff; }
+    .es-row:last-child { border-bottom:none; }
+    .es-cat-cell { background:#fef08a; border:1px solid #eab308; color:#0f172a; font-weight:800; font-size:12px; padding:7px; border-radius:8px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .es-cat-cell.deleted { background:#fee2e2; border-color:#fca5a5; color:#991b1b; }
+    .es-num-inp { width:100%; padding:7px 4px; border:1.5px solid #cbd5e1; border-radius:8px; font-size:13px; font-weight:700; text-align:center; background:#f8fafc; outline:none; color:var(--navy); }
+    .es-num-inp:focus { border-color:var(--navy); background:#fff; box-shadow:0 0 0 2px rgba(15,23,42,0.1); }
+    .es-net-cell { font-size:13px; font-weight:800; text-align:right; padding-right:2px; white-space:nowrap; }
+    .es-net-pos { color:var(--green); }
+    .es-net-neg { color:var(--red); }
+    .es-net-zero { color:var(--muted); }
+    .es-total-row { display:grid; grid-template-columns:1.15fr 0.9fr 0.9fr 0.9fr; gap:6px; align-items:center; padding:10px; background:var(--navy); color:#fff; font-size:12.5px; font-weight:800; }
+    .es-total-row div { text-align:center; }
+    .es-total-row div:first-child { text-align:left; color:var(--gold); }
+    .es-total-row div:last-child { text-align:right; color:#4ade80; font-size:13.5px; }
+    .es-save-bar { display:flex; gap:8px; align-items:center; margin-bottom:12px; }
+    .es-dirty-pill { font-size:11px; font-weight:800; color:#b45309; background:#fef3c7; border:1px solid #fde68a; padding:6px 10px; border-radius:10px; text-align:center; margin-bottom:8px; display:none; }
   </style>
 </head>
 <body>
-
 <div id="toast" class="toast"></div>
-
 <div class="mgr-overlay" id="mgrOverlay">
   <div class="mgr-modal">
     <div class="mgr-logo-big">EP</div>
@@ -241,10 +266,7 @@
       <div style="font-size:12px; color:var(--muted); margin:4px 0 12px;">Giriş kodunuzu daxil edin:</div>
       <input type="password" inputmode="numeric" maxlength="6" id="mgrLoginPinInput" class="pin-input" placeholder="••••" onkeydown="if(event.key==='Enter') verifyMgrPin()" />
       <div id="mgrLoginPinErr" class="pin-err" style="margin-top:8px;">❌ Kod səhvdir!</div>
-      <div style="display:flex; gap:8px; margin-top:14px;">
-        <button class="btn btn-cancel" onclick="backToMgrList()">← Geri</button>
-        <button class="btn btn-save" onclick="verifyMgrPin()">Daxil ol</button>
-      </div>
+      <div style="display:flex; gap:8px; margin-top:14px;"><button class="btn btn-cancel" onclick="backToMgrList()">← Geri</button><button class="btn btn-save" onclick="verifyMgrPin()">Daxil ol</button></div>
     </div>
   </div>
 </div>
@@ -256,28 +278,16 @@
     <div style="font-size:12px; color:var(--muted); margin:4px 0 12px;">Daxil olmaq üçün kodu yazın:</div>
     <input type="password" inputmode="numeric" maxlength="6" id="settingsPinInput" class="pin-input" placeholder="••••" onkeydown="if(event.key==='Enter') verifySettingsPin()" />
     <div id="settingsPinErr" class="pin-err" style="margin-top:8px;">❌ Kod səhvdir!</div>
-    <div style="display:flex; gap:8px; margin-top:14px;">
-      <button class="btn btn-cancel" onclick="closeSettingsPin()">Ləğv</button>
-      <button class="btn btn-save" onclick="verifySettingsPin()">Daxil ol</button>
-    </div>
+    <div style="display:flex; gap:8px; margin-top:14px;"><button class="btn btn-cancel" onclick="closeSettingsPin()">Ləğv</button><button class="btn btn-save" onclick="verifySettingsPin()">Daxil ol</button></div>
   </div>
 </div>
 
 <div class="app-shell">
   <div class="topbar">
     <div class="brand-row">
-      <div class="brand">
-        <div class="brand-logo">EP</div>
-        <div>
-          <div class="brand-name">EL PIANO</div>
-          <div class="brand-sub"><span id="sectionSubTitle">Kabinetlər</span><span class="live-pill" id="liveBadge"><span class="dot offline"></span> Qoşulur</span></div>
-        </div>
-      </div>
-      <div class="top-summary-pill">
-        <span id="topTotalGuests">0 qonaq</span> • <span id="topTotalBeh" style="color:#4ade80;">0 ₼</span>
-      </div>
+      <div class="brand"><div class="brand-logo">EP</div><div><div class="brand-name">EL PIANO</div><div class="brand-sub"><span id="sectionSubTitle">Kabinetlər</span><span class="live-pill" id="liveBadge"><span class="dot offline"></span> Qoşulur</span></div></div></div>
+      <div class="top-summary-pill"><span id="topTotalGuests">0 qonaq</span> • <span id="topTotalBeh" style="color:#4ade80;">0 ₼</span></div>
     </div>
-
     <div class="user-action-bar">
       <button class="mgr-pill" onclick="openMgrPicker(true)"><span id="activeMgrIcon">👤</span><span id="activeMgrLabel">Seçin</span><span>▾</span></button>
       <div class="top-actions">
@@ -285,15 +295,14 @@
         <button id="settingsGearBtn" class="settings-gear-btn" style="display:none;" onclick="openSettingsTab()" title="Nastroyka"><span>⚙️</span><span>Nastroyka</span></button>
       </div>
     </div>
-
     <div class="top-nav">
       <button class="top-nav-item active" id="nav_kabinet" onclick="switchTab('kabinet', this)"><span class="nav-ico">🚪</span><span>Kabinet</span></button>
       <button class="top-nav-item" id="nav_zal_day" onclick="switchTab('zal_day', this)"><span class="nav-ico">☀️</span><span>Zal Səhər</span></button>
       <button class="top-nav-item" id="nav_zal_night" onclick="switchTab('zal_night', this)"><span class="nav-ico">🎤</span><span>Şou</span></button>
       <button class="top-nav-item" id="nav_chat" onclick="switchTab('chat', this)"><span class="nav-ico">💬</span><span>Chat</span><span class="chat-badge" id="chatBadge">0</span></button>
       <button class="top-nav-item" id="nav_report" onclick="switchTab('report', this)"><span class="nav-ico">📊</span><span>Hesabat</span></button>
+      <button class="top-nav-item" id="nav_extra_sales" style="display:none;" onclick="switchTab('extra_sales', this)"><span class="nav-ico">💰</span><span>Ə.Satış</span></button>
     </div>
-
     <div class="date-bar" id="dateBar">
       <button class="date-btn" onclick="changeDay(-1)">‹</button>
       <input type="date" id="datePicker" class="date-input" />
@@ -314,123 +323,70 @@
       <button class="pill" onclick="setFilter('booked', this)">Rezervli olanlar</button>
     </div>
   </div>
-
   <div class="content" id="mainContent"></div>
 </div>
 
 <div class="sheet-backdrop" id="resSheet">
   <div class="sheet">
-    <div class="sheet-header">
-      <div><div class="sheet-title" id="sheetTitle">Rezerv</div><div class="sheet-sub" id="sheetSub">Məlumatlar</div></div>
-      <button onclick="closeSheet()" style="border:none; background:#f1f5f9; border-radius:50%; width:32px; height:32px; font-weight:700; cursor:pointer;">✕</button>
-    </div>
+    <div class="sheet-header"><div><div class="sheet-title" id="sheetTitle">Rezerv</div><div class="sheet-sub" id="sheetSub">Məlumatlar</div></div><button onclick="closeSheet()" style="border:none; background:#f1f5f9; border-radius:50%; width:32px; height:32px; font-weight:700; cursor:pointer;">✕</button></div>
     <div id="guestReadOnlyBanner" class="guest-readonly-banner">👁️ Yalnız baxış — dəyişiklik etmək icazəniz yoxdur</div>
     <div class="form-grid">
-      <div id="capWarn" class="warn-banner"></div>
-      <div id="formErr" class="warn-banner"></div>
+      <div id="capWarn" class="warn-banner"></div><div id="formErr" class="warn-banner"></div>
       <div class="field"><label>Qonağın adı *</label><input type="text" id="fName" placeholder="Məs: Sahilə xanım" /></div>
       <div class="field"><label>Qonaq sayı *</label><input type="number" id="fGuests" min="1" placeholder="4" oninput="checkCap()" /></div>
       <div class="field"><label>Əlaqə nömrəsi</label><input type="tel" id="fPhone" placeholder="050 123 45 67" oninput="updateQuickContact()" /></div>
       <div class="field"><label>Vaxt</label><input type="text" id="fTime" placeholder="19:00" /></div>
-      <div class="field full" id="contactActions" style="display:none; flex-direction:row; gap:8px;">
-        <a id="btnCall" href="#" class="btn btn-call">📞 Zəng et</a>
-        <a id="btnWa" href="#" target="_blank" class="btn btn-wa">💬 WhatsApp yaz</a>
-      </div>
+      <div class="field full" id="contactActions" style="display:none; flex-direction:row; gap:8px;"><a id="btnCall" href="#" class="btn btn-call">📞 Zəng et</a><a id="btnWa" href="#" target="_blank" class="btn btn-wa">💬 WhatsApp yaz</a></div>
       <div class="field"><label>Alınan BEH (₼)</label><input type="number" id="fBeh" min="0" placeholder="0" /></div>
       <div class="field"><label>Qəbul edən (Menecer)</label><select id="fStaff"></select></div>
-      <div class="field full"><label>Status</label>
-        <select id="fStatus"><option value="confirmed">🟢 Təsdiqlənib / Beh ödənilib</option><option value="pending">🟡 Gözləmədə / Behsiz</option></select>
-      </div>
-      <div class="field full" id="flagsFieldWrap" style="display:none;">
-        <label>☑️ Xüsusi İşarələr (Rəngli seçim)</label>
-        <div class="flags-check-grid" id="resFlagsGrid"></div>
-      </div>
-      <div class="field full" id="mergeFieldWrap" style="display:none;">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
-          <label>🔗 Birləşdirilən masalar</label>
-          <span id="mergeSummaryLbl" style="font-size:11px; font-weight:700; color:var(--navy);"></span>
-        </div>
-        <div class="merge-box" id="mergeChipsGrid"></div>
-      </div>
-      <div class="field full">
-        <label>Əlavə Məlumat / Qeyd</label>
-        <div class="note-input-wrap">
-          <input type="text" id="fNote" placeholder="Məs: stol bəzəyi, menyu var" oninput="renderNoteChips(editingTarget?.canWrite)" />
-          <button type="button" id="clearNoteBtn" class="clear-note-btn" onclick="clearNoteField()">✕</button>
-        </div>
-        <div class="quick-chips" id="quickChipsBox"></div>
-      </div>
+      <div class="field full"><label>Status</label><select id="fStatus"><option value="confirmed">🟢 Təsdiqlənib / Beh ödənilib</option><option value="pending">🟡 Gözləmədə / Behsiz</option></select></div>
+      <div class="field full" id="flagsFieldWrap" style="display:none;"><label>☑️ Xüsusi İşarələr (Rəngli seçim)</label><div class="flags-check-grid" id="resFlagsGrid"></div></div>
+      <div class="field full" id="mergeFieldWrap" style="display:none;"><div style="display:flex; justify-content:space-between; align-items:center;"><label>🔗 Birləşdirilən masalar</label><span id="mergeSummaryLbl" style="font-size:11px; font-weight:700; color:var(--navy);"></span></div><div class="merge-box" id="mergeChipsGrid"></div></div>
+      <div class="field full"><label>Əlavə Məlumat / Qeyd</label><div class="note-input-wrap"><input type="text" id="fNote" placeholder="Məs: stol bəzəyi, menyu var" oninput="renderNoteChips(editingTarget?.canWrite)" /><button type="button" id="clearNoteBtn" class="clear-note-btn" onclick="clearNoteField()">✕</button></div><div class="quick-chips" id="quickChipsBox"></div></div>
     </div>
-    <div class="sheet-actions" id="normalActions">
-      <button class="btn btn-del" id="btnDelete" onclick="askDelete()">🗑️ Boşalt</button>
-      <button class="btn btn-save" id="btnSaveRes" onclick="saveRes()">Yadda saxla</button>
-    </div>
-    <div class="confirm-bar" id="confirmDeleteBar">
-      <span style="font-size:13px; font-weight:700; color:#991b1b; flex:1;">Bu masa boşaldılsın?</span>
-      <button class="btn btn-cancel" style="flex:0.45;" onclick="cancelDelete()">Xeyr</button>
-      <button class="btn btn-del-confirm" style="flex:0.55;" onclick="confirmDeleteRes()">Bəli, Sil</button>
-    </div>
+    <div class="sheet-actions" id="normalActions"><button class="btn btn-del" id="btnDelete" onclick="askDelete()">🗑️ Boşalt</button><button class="btn btn-save" id="btnSaveRes" onclick="saveRes()">Yadda saxla</button></div>
+    <div class="confirm-bar" id="confirmDeleteBar"><span style="font-size:13px; font-weight:700; color:#991b1b; flex:1;">Bu masa boşaldılsın?</span><button class="btn btn-cancel" style="flex:0.45;" onclick="cancelDelete()">Xeyr</button><button class="btn btn-del-confirm" style="flex:0.55;" onclick="confirmDeleteRes()">Bəli, Sil</button></div>
   </div>
 </div>
 
 <div class="sheet-backdrop" id="singerSheet">
   <div class="sheet">
-    <div class="sheet-header">
-      <div><div class="sheet-title">🎤 Müğənnilər</div><div class="sheet-sub" id="singerSheetDateLabel">Tarix</div></div>
-      <button onclick="closeSingerSheet()" style="border:none; background:#f1f5f9; border-radius:50%; width:32px; height:32px; font-weight:700; cursor:pointer;">✕</button>
-    </div>
+    <div class="sheet-header"><div><div class="sheet-title">🎤 Müğənnilər</div><div class="sheet-sub" id="singerSheetDateLabel">Tarix</div></div><button onclick="closeSingerSheet()" style="border:none; background:#f1f5f9; border-radius:50%; width:32px; height:32px; font-weight:700; cursor:pointer;">✕</button></div>
     <div id="singerListBody"></div>
     <div id="singerEditControls">
-      <div class="add-bar" style="margin-top:10px; padding:8px;">
-        <input type="text" id="newDateSingerInput" placeholder="Müğənni adı (məs: Röya 21:00)..." onkeydown="if(event.key==='Enter') addSingerToDate()" />
-        <button class="btn btn-save btn-sm" onclick="addSingerToDate()">+ Əlavə et</button>
-      </div>
+      <div class="add-bar" style="margin-top:10px; padding:8px;"><input type="text" id="newDateSingerInput" placeholder="Müğənni adı (məs: Röya 21:00)..." onkeydown="if(event.key==='Enter') addSingerToDate()" /><button class="btn btn-save btn-sm" onclick="addSingerToDate()">+ Əlavə et</button></div>
       <div id="singerPresetsWrap" style="margin-top:8px;"></div>
     </div>
   </div>
 </div>
 
 <script>
-  const firebaseConfig = {
-    apiKey: "AIzaSyDq5MQ9Wp7Sa4bqaxAMtFUoysJscP7aqk0",
-    authDomain: "elpiano.firebaseapp.com",
-    databaseURL: "https://elpiano-default-rtdb.europe-west1.firebasedatabase.app",
-    projectId: "elpiano",
-    storageBucket: "elpiano.firebasestorage.app",
-    messagingSenderId: "1030026889070",
-    appId: "1:1030026889070:web:90fa14cbfde6ef1f75e37f"
-  };
-
+  const firebaseConfig = { apiKey:"AIzaSyDq5MQ9Wp7Sa4bqaxAMtFUoysJscP7aqk0", authDomain:"elpiano.firebaseapp.com", databaseURL:"https://elpiano-default-rtdb.europe-west1.firebasedatabase.app", projectId:"elpiano", storageBucket:"elpiano.firebasestorage.app", messagingSenderId:"1030026889070", appId:"1:1030026889070:web:90fa14cbfde6ef1f75e37f" };
   let db = null;
   const ROOT_PATH = "elpiano_app", GUEST_ID = "__GUEST__", RUFET_NAME = "Rüfət", RUFET_PIN = "1996", SETTINGS_PIN = "1996", CLEAR_PIN = "1996";
   try { if (typeof firebase !== "undefined") { if (!firebase.apps.length) firebase.initializeApp(firebaseConfig); db = firebase.database(); } } catch (e) {}
 
   const PERM_DEFS = [
-    { key:"res_create", lbl:"➕ Yeni rezerv yaratmaq" },
-    { key:"res_edit", lbl:"✏️ Rezervi redaktə etmək" },
-    { key:"res_delete", lbl:"🗑️ Rezervi silmək / boşaltmaq" },
-    { key:"singers", lbl:"🎤 Müğənni əlavə / silmək" },
-    { key:"chat_write", lbl:"💬 Chatda mesaj yazmaq" },
-    { key:"chat_clear", lbl:"🧹 Chatı sıfırlamaq" },
-    { key:"report_view", lbl:"📊 Hesabatı görmək" },
-    { key:"excel", lbl:"📥 Excel (CSV) yükləmək" },
-    { key:"day_clear", lbl:"🚨 Günü tam boşaltmaq" },
-    { key:"backup", lbl:"💾 Yedək yükləmək / Bərpa" }
+    { key:"res_create", lbl:"➕ Yeni rezerv yaratmaq" }, { key:"res_edit", lbl:"✏️ Rezervi redaktə etmək" },
+    { key:"res_delete", lbl:"🗑️ Rezervi silmək / boşaltmaq" }, { key:"singers", lbl:"🎤 Müğənni əlavə / silmək" },
+    { key:"chat_write", lbl:"💬 Chatda mesaj yazmaq" }, { key:"chat_clear", lbl:"🧹 Chatı sıfırlamaq" },
+    { key:"report_view", lbl:"📊 Hesabatı görmək" }, { key:"excel", lbl:"📥 Excel (CSV) yükləmək" },
+    { key:"day_clear", lbl:"🚨 Günü tam boşaltmaq" }, { key:"backup", lbl:"💾 Yedək yükləmək / Bərpa" }
   ];
   const DEFAULT_MGR_PERMS = { res_create:true, res_edit:true, res_delete:false, singers:true, chat_write:true, chat_clear:false, report_view:true, excel:false, day_clear:false, backup:false };
   const FULL_PERMS = { res_create:true, res_edit:true, res_delete:true, singers:true, chat_write:true, chat_clear:true, report_view:true, excel:true, day_clear:true, backup:true };
-
   const DEFAULT_MANAGERS = [
-    { name:"Şəbnəm", pin:"", perms:{...DEFAULT_MGR_PERMS} },
-    { name:"Firudin", pin:"", perms:{...DEFAULT_MGR_PERMS} },
-    { name:"Hüseyn", pin:"", perms:{...DEFAULT_MGR_PERMS} },
-    { name:"Musa", pin:"", perms:{...DEFAULT_MGR_PERMS} },
+    { name:"Şəbnəm", pin:"", perms:{...DEFAULT_MGR_PERMS} }, { name:"Firudin", pin:"", perms:{...DEFAULT_MGR_PERMS} },
+    { name:"Hüseyn", pin:"", perms:{...DEFAULT_MGR_PERMS} }, { name:"Musa", pin:"", perms:{...DEFAULT_MGR_PERMS} },
     { name:"Rüfət", pin:"1996", perms:{...FULL_PERMS} }
   ];
   const DEFAULT_NOTE_CHIPS = ["Menyu var", "Menyu yerində olacaq", "Stol bəzəyi", "Fotoqraf olacaq 150"];
   const DEFAULT_RES_FLAGS = [{ id:"flag_menu", name:"Menyu var", color:"#fbcfe8" }];
   const FLAG_COLOR_PRESETS = ["#fbcfe8","#ddd6fe","#bae6fd","#99f6e4","#fed7aa","#fecaca","#fef08a","#bbf7d0"];
-
+  const DEFAULT_EXTRA_SALES_ITEMS = [
+    { id:"es_foto", name:"Foto" }, { id:"es_video", name:"Video" }, { id:"es_dekor", name:"Dekor" },
+    { id:"es_animator", name:"Animator" }, { id:"es_reqqase", name:"Rəqqasə" }, { id:"es_musiqi", name:"Musiqi" }, { id:"es_dj", name:"Dj" }
+  ];
   const DEFAULT_CABINETS = [
     { id:"prime_hall", name:"Prime Hall", max:80, depositVal:3000, shifts:2, s1:"11:00 - 17:00", s2:"18:00 - 23:00" },
     { id:"chanel", name:"Chanel", max:45, depositVal:1300, shifts:2, s1:"11:00 - 17:00", s2:"18:00 - 23:00" },
@@ -448,46 +404,33 @@
     { id:"gucci", name:"Gucci", max:12, depositVal:250, shifts:2, s1:"11:00 - 17:00", s2:"18:00 - 23:00" },
     { id:"boss", name:"Boss", max:6, depositVal:150, shifts:2, s1:"11:00 - 17:00", s2:"18:00 - 23:00" }
   ];
-
   const DEFAULT_TARIFFS = [
     { id:"dec_1_15", title:"Dekabr 1-15 • Xidmət haqqı 10% • Menyu qiymətə daxildir", from:"2026-12-01", to:"2026-12-15", prices:{ prime_hall:4000, chanel:1800, dolce_gabana:1500, dior:1300, valentino:1000, tiffany:400, versace:400, armani:500, prada:500, hermes:300, etro:200, bvlgari:300, rich:300, gucci:300, boss:200 } },
     { id:"dec_16_31", title:"Dekabr 16-31 • Xidmət haqqı 10% • Menyu qiymətə daxildir", from:"2026-12-16", to:"2026-12-31", prices:{ prime_hall:5000, chanel:2000, dolce_gabana:1800, dior:1500, valentino:1200, tiffany:500, versace:500, armani:800, prada:800, hermes:300, etro:250, bvlgari:300, rich:300, gucci:300, boss:200 } }
   ];
-
   const DEFAULT_ZAL_DAY = Array.from({ length: 14 }, (_, i) => ({ id:`Zal-${i+1}`, name:`Zal-${i+1}` }));
   const DEFAULT_ZAL_NIGHT = ["Zal-1","Zal-2","Zal-3","Zal-4","Zal-5","Zal-17","Zal-7","Zal-9","Zal-10","Zal-11","Zal-12","Zal-13","Zal-14","Zal-15","Zal-16","Zal-6","Zal-18","Zal-19","Zal-20","Zal-21","Zal-22","Zal-23","Zal-24","Zal-25","Zal-26"].map(z => ({ id:z, name:z }));
 
-  let cloudManagers = JSON.parse(JSON.stringify(DEFAULT_MANAGERS));
-  let cloudNoteChips = [...DEFAULT_NOTE_CHIPS];
-  let cloudResFlags = JSON.parse(JSON.stringify(DEFAULT_RES_FLAGS));
-  let cloudCabinets = JSON.parse(JSON.stringify(DEFAULT_CABINETS));
-  let cloudTariffs = JSON.parse(JSON.stringify(DEFAULT_TARIFFS));
-  let cloudWeekendCounts = { day: 20, night: 30 };
-  let cloudZalDay = JSON.parse(JSON.stringify(DEFAULT_ZAL_DAY));
-  let cloudZalNight = JSON.parse(JSON.stringify(DEFAULT_ZAL_NIGHT));
-  let cloudReservations = {}, cloudDateSingers = [], cloudSingerPresets = [], cloudChat = [], cloudLogs = [];
-
+  let cloudManagers = JSON.parse(JSON.stringify(DEFAULT_MANAGERS)), cloudNoteChips = [...DEFAULT_NOTE_CHIPS], cloudResFlags = JSON.parse(JSON.stringify(DEFAULT_RES_FLAGS));
+  let cloudExtraSalesItems = JSON.parse(JSON.stringify(DEFAULT_EXTRA_SALES_ITEMS)), cloudCabinets = JSON.parse(JSON.stringify(DEFAULT_CABINETS)), cloudTariffs = JSON.parse(JSON.stringify(DEFAULT_TARIFFS));
+  let cloudWeekendCounts = { day: 20, night: 30 }, cloudZalDay = JSON.parse(JSON.stringify(DEFAULT_ZAL_DAY)), cloudZalNight = JSON.parse(JSON.stringify(DEFAULT_ZAL_NIGHT));
+  let cloudReservations = {}, cloudDateSingers = [], cloudSingerPresets = [], cloudChat = [], cloudLogs = [], cloudExtraSales = {};
   let currentManager = "", sessionSwitchedFrom = "", pendingLoginManager = null, currentTab = "kabinet", settingsSubTab = "tariffs", currentFilter = "all";
   let editingTarget = null, editingMergedIds = [], editingMergeOptions = [], editingFlagIds = [];
-  let editingCabIdx = null, editingMgrIdx = null, editingZalIdx = null, editingChipIdx = null, editingFlagIdx = null, editingTariffIdx = null;
-  let showNewCabForm = false, showNewTariffForm = false, activeResRefPath = null, activeSingerRefPath = null;
+  let editingCabIdx = null, editingMgrIdx = null, editingZalIdx = null, editingChipIdx = null, editingFlagIdx = null, editingTariffIdx = null, editingEsItemIdx = null;
+  let showNewCabForm = false, showNewTariffForm = false, activeResRefPath = null, activeSingerRefPath = null, activeExtraSalesRefPath = null;
   let lastChatSeenTs = Number(safeGetLocal("elpiano_chat_seen") || 0);
   let reportPeriod = "day", reportCustomFrom = "", reportCustomTo = "", reportRangeData = null, reportLoading = false, cabSortAsc = false, zalSortAsc = false, reportZalTab = "night";
   let logFilterCat = "all", logFilterActor = "all", logSearchQuery = "";
+  let extraSalesSubMode = "day", extraSalesDraft = null, extraSalesDirty = false, showEsManageInline = false;
+  let esReportPeriod = "1m", esReportFrom = "", esReportTo = "", esReportData = null, esReportLoading = false;
 
   function formatDateISO(d) { return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`; }
   function formatDisplayDate(iso) { if (!iso || !iso.includes("-")) return iso; const [y,m,d] = iso.split("-"); return `${d}.${m}.${y}`; }
   function isWeekend(dateStr) { if (!dateStr || !dateStr.includes("-")) return false; const [y,m,d] = dateStr.split("-").map(Number); const day = new Date(y,m-1,d).getDay(); return day===0 || day===6; }
   function getDayNameAz(dateStr) { if (!dateStr || !dateStr.includes("-")) return ""; const [y,m,d] = dateStr.split("-").map(Number); return ["Bazar","B.e","Ç.a","Çərş","C.a","Cümə","6-cı gün"][new Date(y,m-1,d).getDay()] || ""; }
-
   function getActiveTariff(dateStr) { const dt = dateStr || datePicker.value; return (cloudTariffs || []).find(t => t && t.from && t.to && dt >= t.from && dt <= t.to) || null; }
-  function getCabinetDepositForDate(cab, dateStr) {
-    if (!cab) return 0;
-    const tr = getActiveTariff(dateStr);
-    if (tr && tr.prices && tr.prices[cab.id] !== undefined && tr.prices[cab.id] !== "") return Number(tr.prices[cab.id]) || 0;
-    return Number(cab.depositVal) || 0;
-  }
-
+  function getCabinetDepositForDate(cab, dateStr) { if (!cab) return 0; const tr = getActiveTariff(dateStr); return (tr && tr.prices && tr.prices[cab.id] !== undefined && tr.prices[cab.id] !== "") ? (Number(tr.prices[cab.id]) || 0) : (Number(cab.depositVal) || 0); }
   function getEffectiveZalList(type, dateStr) {
     const base = [...getZalList(type)];
     if (!isWeekend(dateStr || datePicker.value)) return base;
@@ -495,118 +438,74 @@
     if (base.length >= targetCount) return base;
     const existingIds = new Set(base.map(z => z.id)), existingNames = new Set(base.map(z => z.name.toLowerCase()));
     let num = type === "day" ? 15 : 27;
-    while (base.length < targetCount) {
-      const c = `Zal-${num}`;
-      if (!existingIds.has(c) && !existingNames.has(c.toLowerCase())) { base.push({ id:c, name:c }); existingIds.add(c); }
-      num++;
-    }
+    while (base.length < targetCount) { const c = `Zal-${num}`; if (!existingIds.has(c) && !existingNames.has(c.toLowerCase())) { base.push({ id:c, name:c }); existingIds.add(c); } num++; }
     return base;
   }
-
-  function getZalNameById(section, zalId, dateStr) {
-    const t = section === "zal_day" ? "day" : "night";
-    const found = getEffectiveZalList(t, dateStr || datePicker.value).find(z => z.id === zalId);
-    return found ? found.name : zalId;
-  }
-
+  function getZalNameById(section, zalId, dateStr) { const found = getEffectiveZalList(section === "zal_day" ? "day" : "night", dateStr || datePicker.value).find(z => z.id === zalId); return found ? found.name : zalId; }
   function getMergedOwner(section, zalId, resData) {
     const prefix = `${section}_`;
     for (const [k, r] of Object.entries(resData || {})) {
       if (!k.startsWith(prefix) || !r || !r.name) continue;
-      if (Array.isArray(r.mergedIds) && r.mergedIds.includes(zalId)) {
-        const ownerId = k.slice(prefix.length);
-        if (ownerId !== zalId) return { ownerId, ownerName: getZalNameById(section, ownerId), res: r };
-      }
+      if (Array.isArray(r.mergedIds) && r.mergedIds.includes(zalId)) { const ownerId = k.slice(prefix.length); if (ownerId !== zalId) return { ownerId, ownerName: getZalNameById(section, ownerId), res: r }; }
     }
     return null;
   }
-
-  function formatMergedNames(section, ids, dateStr) {
-    if (!Array.isArray(ids) || !ids.length) return "";
-    return ids.map(id => getZalNameById(section, id, dateStr)).join(", ");
-  }
-
+  function formatMergedNames(section, ids, dateStr) { return (!Array.isArray(ids) || !ids.length) ? "" : ids.map(id => getZalNameById(section, id, dateStr)).join(", "); }
   function getResFlags() { return cloudResFlags || []; }
   function saveResFlags(a) { cloudResFlags = a; if (db) { db.ref(`${ROOT_PATH}/config/res_flags_init`).set(true); db.ref(`${ROOT_PATH}/config/res_flags`).set(a); } }
-  function getActiveFlagsForRes(res) {
-    if (!res || !Array.isArray(res.flags) || !res.flags.length) return [];
-    return res.flags.map(id => getResFlags().find(f => f.id === id)).filter(Boolean);
-  }
-  function formatFlagNames(ids) {
-    if (!Array.isArray(ids) || !ids.length) return "";
-    return ids.map(id => { const f = getResFlags().find(x => x.id === id); return f ? f.name : ""; }).filter(Boolean).join(", ");
-  }
-  function isDarkHex(hex) {
-    const h = String(hex || "").replace("#", "");
-    if (h.length !== 6) return false;
-    const r = parseInt(h.slice(0,2), 16), g = parseInt(h.slice(2,4), 16), b = parseInt(h.slice(4,6), 16);
-    return (0.299*r + 0.587*g + 0.114*b) < 138;
-  }
+  function getActiveFlagsForRes(res) { return (!res || !Array.isArray(res.flags) || !res.flags.length) ? [] : res.flags.map(id => getResFlags().find(f => f.id === id)).filter(Boolean); }
+  function formatFlagNames(ids) { return (!Array.isArray(ids) || !ids.length) ? "" : ids.map(id => { const f = getResFlags().find(x => x.id === id); return f ? f.name : ""; }).filter(Boolean).join(", "); }
+  function isDarkHex(hex) { const h = String(hex || "").replace("#", ""); if (h.length !== 6) return false; return (0.299*parseInt(h.slice(0,2),16) + 0.587*parseInt(h.slice(2,4),16) + 0.114*parseInt(h.slice(4,6),16)) < 138; }
   function getResCardStyle(res) {
-    const active = getActiveFlagsForRes(res);
-    if (!active.length) return "";
-    const colors = active.map(f => f.color || "#fbcfe8");
-    const bg = colors.length === 1 ? colors[0] : `linear-gradient(135deg, ${colors.join(", ")})`;
-    const dark = isDarkHex(colors[0]);
-    const borderCol = dark ? "rgba(255,255,255,0.45)" : "rgba(15,23,42,0.28)";
-    return `background:${bg}; border:1.5px solid ${borderCol}; color:${dark?"#ffffff":"#0f172a"};`;
+    const active = getActiveFlagsForRes(res); if (!active.length) return "";
+    const colors = active.map(f => f.color || "#fbcfe8"), bg = colors.length === 1 ? colors[0] : `linear-gradient(135deg, ${colors.join(", ")})`, dark = isDarkHex(colors[0]);
+    return `background:${bg}; border:1.5px solid ${dark ? "rgba(255,255,255,0.45)" : "rgba(15,23,42,0.28)"}; color:${dark?"#ffffff":"#0f172a"};`;
   }
-  function renderFlagsBadgesHtml(res) {
-    const active = getActiveFlagsForRes(res);
-    if (!active.length) return "";
-    return `<div class="res-flags-row">${active.map(f => `<span class="res-flag-pill"><span class="flag-dot" style="background:${escHtml(f.color)}"></span>✓ ${escHtml(f.name)}</span>`).join("")}</div>`;
-  }
+  function renderFlagsBadgesHtml(res) { const active = getActiveFlagsForRes(res); return !active.length ? "" : `<div class="res-flags-row">${active.map(f => `<span class="res-flag-pill"><span class="flag-dot" style="background:${escHtml(f.color)}"></span>✓ ${escHtml(f.name)}</span>`).join("")}</div>`; }
 
-  const datePicker = document.getElementById("datePicker");
-  const todayStr = formatDateISO(new Date());
+  const datePicker = document.getElementById("datePicker"), todayStr = formatDateISO(new Date());
   datePicker.value = todayStr;
   const oneMonthAgo = new Date(); oneMonthAgo.setMonth(oneMonthAgo.getMonth() - 1);
-  reportCustomFrom = formatDateISO(oneMonthAgo); reportCustomTo = todayStr;
+  reportCustomFrom = formatDateISO(oneMonthAgo); reportCustomTo = todayStr; esReportFrom = formatDateISO(oneMonthAgo); esReportTo = todayStr;
 
   function isGuest() { return currentManager === GUEST_ID; }
   function isRufet() { return currentManager === RUFET_NAME; }
+  function isFirudinName(name) { const n = String(name || "").trim().toLowerCase(); return n === "firudin" || n === "firudun"; }
+  function canSeeExtraSales() { return isRufet() || isFirudinName(currentManager); }
   function hasPerm(k) {
     if (isGuest() || !currentManager) return false;
     if (isRufet()) return true;
     const m = getManagers().find(x => x.name === currentManager);
     if (!m) return false;
-    if (m.perms && m.perms[k] !== undefined) return Boolean(m.perms[k]);
-    return Boolean(DEFAULT_MGR_PERMS[k]);
+    return (m.perms && m.perms[k] !== undefined) ? Boolean(m.perms[k]) : Boolean(DEFAULT_MGR_PERMS[k]);
   }
   function toArray(val) { if (!val) return []; if (Array.isArray(val)) return val.filter(Boolean); if (typeof val === "object") return Object.values(val).filter(Boolean); return []; }
   function normalizeManagers(raw) {
     return toArray(raw).map(i => {
-      const name = String(typeof i==="string" ? i : (i.name||""));
-      if (!name) return null;
+      const name = String(typeof i==="string" ? i : (i.name||"")); if (!name) return null;
       const isR = name === RUFET_NAME;
       const pin = isR ? (String((typeof i==="object" && i.pin) ? i.pin : RUFET_PIN) || RUFET_PIN) : String(typeof i==="object" ? (i.pin||"") : "");
-      const baseP = isR ? FULL_PERMS : DEFAULT_MGR_PERMS;
-      const perms = isR ? {...FULL_PERMS} : { ...baseP, ...(typeof i==="object" && i.perms ? i.perms : {}) };
+      const perms = isR ? {...FULL_PERMS} : { ...DEFAULT_MGR_PERMS, ...(typeof i==="object" && i.perms ? i.perms : {}) };
       return { name, pin, perms };
     }).filter(Boolean);
   }
   function safeGetLocal(k) { try { return localStorage.getItem(k); } catch { return null; } }
   function safeSetLocal(k, v) { try { localStorage.setItem(k, v); } catch {} }
   function formatMoney(n) { return (Number(n) || 0).toLocaleString("de-DE") + " ₼"; }
+  function formatPlainMoney(n) { return (Math.round((Number(n) || 0) * 100) / 100).toLocaleString("de-DE") + " ₼"; }
   function escHtml(s) { return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
   function showToast(msg) { const t = document.getElementById("toast"); t.textContent = msg; t.style.display = "block"; clearTimeout(window._toastTimer); window._toastTimer = setTimeout(() => { t.style.display = "none"; }, 2200); }
 
   function getDeviceLabel() {
     let id = safeGetLocal("elpiano_device_id");
-    if (!id) {
-      const ua = navigator.userAgent || "";
-      const os = /iPhone|iPad|iPod/i.test(ua) ? "iOS" : (/Android/i.test(ua) ? "Android" : (/Mac/i.test(ua) ? "Mac" : (/Win/i.test(ua) ? "Windows" : "Web")));
-      id = `${os} #${Math.random().toString(36).substring(2, 6).toUpperCase()}`;
-      safeSetLocal("elpiano_device_id", id);
-    }
+    if (!id) { const ua = navigator.userAgent || "", os = /iPhone|iPad|iPod/i.test(ua) ? "iOS" : (/Android/i.test(ua) ? "Android" : (/Mac/i.test(ua) ? "Mac" : (/Win/i.test(ua) ? "Windows" : "Web"))); id = `${os} #${Math.random().toString(36).substring(2, 6).toUpperCase()}`; safeSetLocal("elpiano_device_id", id); }
     return id;
   }
   function formatActorName(actor) { return actor === GUEST_ID ? "Qonaq" : (actor || "Naməlum"); }
   function writeAuditLog(category, action, detail, targetDate, customActor) {
     const actor = customActor || formatActorName(currentManager);
     const entry = { ts:Date.now(), actor, switchedFrom:(sessionSwitchedFrom && sessionSwitchedFrom !== actor) ? sessionSwitchedFrom : "", device:getDeviceLabel(), category:category||"res", action:action||"", detail:detail||"", date:targetDate||"" };
-    cloudLogs.unshift(entry);
-    if (cloudLogs.length > 300) cloudLogs.length = 300;
+    cloudLogs.unshift(entry); if (cloudLogs.length > 300) cloudLogs.length = 300;
     if (db) db.ref(`${ROOT_PATH}/logs`).push(entry);
   }
   function formatResSnapshot(r, section) {
@@ -635,19 +534,23 @@
   function initManagerIdentity() {
     sessionSwitchedFrom = safeGetLocal("elpiano_switched_from") || "";
     const s = safeGetLocal("elpiano_current_manager"), v2 = safeGetLocal("elpiano_auth_v2");
-    if (s && (s !== RUFET_NAME || v2 === "1")) applyIdentityUI(s);
-    else openMgrPicker(false);
+    if (s && (s !== RUFET_NAME || v2 === "1")) applyIdentityUI(s); else openMgrPicker(false);
   }
   function applyIdentityUI(val) {
     currentManager = val;
     const lbl = document.getElementById("activeMgrLabel"), ico = document.getElementById("activeMgrIcon"),
           gear = document.getElementById("settingsGearBtn"), logsBtn = document.getElementById("logsNavBtn"),
-          repNav = document.getElementById("nav_report");
-    if (val === GUEST_ID) { ico.textContent="👁️"; lbl.textContent="Qonaq"; }
-    else { ico.textContent=(val===RUFET_NAME?"👑":"👤"); lbl.textContent=val; }
+          repNav = document.getElementById("nav_report"), esNav = document.getElementById("nav_extra_sales");
+    if (val === GUEST_ID) { ico.textContent="👁️"; lbl.textContent="Qonaq"; } else { ico.textContent=(val===RUFET_NAME?"👑":"👤"); lbl.textContent=val; }
     gear.style.display = isRufet() ? "flex" : "none";
     logsBtn.style.display = isRufet() ? "flex" : "none";
     repNav.style.display = (isGuest() || hasPerm("report_view")) ? "flex" : "none";
+    esNav.style.display = canSeeExtraSales() ? "flex" : "none";
+    if (!canSeeExtraSales()) {
+      cloudExtraSales = {}; extraSalesDraft = null; extraSalesDirty = false; esReportData = null;
+      if (activeExtraSalesRefPath && db) { db.ref(activeExtraSalesRefPath).off(); activeExtraSalesRefPath = null; }
+      if (currentTab === "extra_sales") switchTab("kabinet", document.getElementById("nav_kabinet"));
+    } else syncExtraSalesListener();
     if (!isRufet() && (currentTab==="settings" || currentTab==="logs")) switchTab("kabinet", document.getElementById("nav_kabinet"));
     if (!isGuest() && !hasPerm("report_view") && currentTab==="report") switchTab("kabinet", document.getElementById("nav_kabinet"));
   }
@@ -661,76 +564,40 @@
   function tryPickManager(idx) {
     const m = getManagers()[idx]; if (!m) return;
     if (m.pin && m.pin.trim() !== "") {
-      pendingLoginManager = m;
-      document.getElementById("mgrSelectStep").style.display = "none";
-      document.getElementById("mgrPinStep").style.display = "block";
-      document.getElementById("mgrPinTargetTitle").textContent = `🔒 ${m.name} — Giriş Kodu`;
-      document.getElementById("mgrLoginPinErr").style.display = "none";
+      pendingLoginManager = m; document.getElementById("mgrSelectStep").style.display = "none"; document.getElementById("mgrPinStep").style.display = "block";
+      document.getElementById("mgrPinTargetTitle").textContent = `🔒 ${m.name} — Giriş Kodu`; document.getElementById("mgrLoginPinErr").style.display = "none";
       const inp = document.getElementById("mgrLoginPinInput"); inp.value = ""; inp.focus();
     } else completeManagerLogin(m.name);
   }
   function backToMgrList() { pendingLoginManager = null; document.getElementById("mgrSelectStep").style.display = "block"; document.getElementById("mgrPinStep").style.display = "none"; }
   function verifyMgrPin() {
     if (!pendingLoginManager) return;
-    if (document.getElementById("mgrLoginPinInput").value.trim() === pendingLoginManager.pin.trim()) {
-      completeManagerLogin(pendingLoginManager.name);
-    } else {
-      document.getElementById("mgrLoginPinErr").style.display = "block";
-      const prev = currentManager ? formatActorName(currentManager) : "Naməlum";
-      writeAuditLog("auth", `⚠️ Uğursuz PIN cəhdi (${pendingLoginManager.name})`, `Cəhd edən sessiya: ${prev} • Hədəf: ${pendingLoginManager.name}`, "", prev);
-    }
+    if (document.getElementById("mgrLoginPinInput").value.trim() === pendingLoginManager.pin.trim()) completeManagerLogin(pendingLoginManager.name);
+    else { document.getElementById("mgrLoginPinErr").style.display = "block"; const prev = currentManager ? formatActorName(currentManager) : "Naməlum"; writeAuditLog("auth", `⚠️ Uğursuz PIN cəhdi (${pendingLoginManager.name})`, `Cəhd edən sessiya: ${prev} • Hədəf: ${pendingLoginManager.name}`, "", prev); }
   }
   function completeManagerLogin(name) {
-    const prev = currentManager;
-    if (name === RUFET_NAME) safeSetLocal("elpiano_auth_v2", "1");
-    if (prev && prev !== name) {
-      const prevLbl = formatActorName(prev);
-      sessionSwitchedFrom = prevLbl; safeSetLocal("elpiano_switched_from", sessionSwitchedFrom);
-      applyIdentityUI(name); safeSetLocal("elpiano_current_manager", name);
-      writeAuditLog("auth", `🔀 ${prevLbl} → ${name} sessiyasına keçdi`, `Eyni cihazdan aktiv sessiya dəyişdirildi`, "", name);
-    } else {
-      if (!prev) { sessionSwitchedFrom=""; safeSetLocal("elpiano_switched_from",""); writeAuditLog("auth", `🔓 ${name} daxil oldu`, `Sessiya başladıldı`, "", name); }
-      applyIdentityUI(name); safeSetLocal("elpiano_current_manager", name);
-    }
-    document.getElementById("mgrOverlay").classList.remove("open");
-    showToast(`Xoş gəldiniz, ${name}!`); renderApp();
+    const prev = currentManager; if (name === RUFET_NAME) safeSetLocal("elpiano_auth_v2", "1");
+    if (prev && prev !== name) { const prevLbl = formatActorName(prev); sessionSwitchedFrom = prevLbl; safeSetLocal("elpiano_switched_from", sessionSwitchedFrom); applyIdentityUI(name); safeSetLocal("elpiano_current_manager", name); writeAuditLog("auth", `🔀 ${prevLbl} → ${name} sessiyasına keçdi`, `Eyni cihazdan aktiv sessiya dəyişdirildi`, "", name); }
+    else { if (!prev) { sessionSwitchedFrom=""; safeSetLocal("elpiano_switched_from",""); writeAuditLog("auth", `🔓 ${name} daxil oldu`, `Sessiya başladıldı`, "", name); } applyIdentityUI(name); safeSetLocal("elpiano_current_manager", name); }
+    document.getElementById("mgrOverlay").classList.remove("open"); showToast(`Xoş gəldiniz, ${name}!`); renderApp();
   }
   function selectGuestMode() {
     const prev = currentManager;
-    if (prev && prev !== GUEST_ID) {
-      sessionSwitchedFrom = prev; safeSetLocal("elpiano_switched_from", prev);
-      writeAuditLog("auth", `👁️ ${prev} → Qonaq rejiminə keçdi`, `Yalnız baxış rejimi açıldı`, "", "Qonaq");
-    }
-    applyIdentityUI(GUEST_ID); safeSetLocal("elpiano_current_manager", GUEST_ID);
-    document.getElementById("mgrOverlay").classList.remove("open");
-    showToast("Qonaq rejimi (Yalnız baxış)"); renderApp();
+    if (prev && prev !== GUEST_ID) { sessionSwitchedFrom = prev; safeSetLocal("elpiano_switched_from", prev); writeAuditLog("auth", `👁️ ${prev} → Qonaq rejiminə keçdi`, `Yalnız baxış rejimi açıldı`, "", "Qonaq"); }
+    applyIdentityUI(GUEST_ID); safeSetLocal("elpiano_current_manager", GUEST_ID); document.getElementById("mgrOverlay").classList.remove("open"); showToast("Qonaq rejimi (Yalnız baxış)"); renderApp();
   }
   function closeMgrPicker() { if (currentManager) document.getElementById("mgrOverlay").classList.remove("open"); }
 
-  function openSettingsTab() {
-    if (!isRufet() || currentTab === "settings") return;
-    document.getElementById("settingsPinErr").style.display = "none";
-    const inp = document.getElementById("settingsPinInput"); inp.value = "";
-    document.getElementById("settingsPinOverlay").classList.add("open");
-    setTimeout(() => inp.focus(), 50);
-  }
+  function openSettingsTab() { if (!isRufet() || currentTab === "settings") return; document.getElementById("settingsPinErr").style.display = "none"; const inp = document.getElementById("settingsPinInput"); inp.value = ""; document.getElementById("settingsPinOverlay").classList.add("open"); setTimeout(() => inp.focus(), 50); }
   function closeSettingsPin() { document.getElementById("settingsPinOverlay").classList.remove("open"); }
   function verifySettingsPin() {
     if (!isRufet()) { closeSettingsPin(); return; }
     if (document.getElementById("settingsPinInput").value.trim() === SETTINGS_PIN) {
-      closeSettingsPin();
-      writeAuditLog("auth", "🔓 Nastroykaya daxil olundu", "Kod təsdiqləndi");
-      currentTab = "settings"; editingCabIdx=editingMgrIdx=editingZalIdx=editingChipIdx=editingFlagIdx=editingTariffIdx=null; showNewCabForm=showNewTariffForm=false;
-      document.querySelectorAll(".top-nav-item").forEach(n => n.classList.remove("active"));
-      document.getElementById("logsNavBtn").classList.remove("active");
-      document.getElementById("settingsGearBtn").classList.add("active");
-      document.getElementById("filterHeader").style.display = "none";
-      document.getElementById("dateBar").style.display = "flex";
-      renderApp();
-    } else {
-      document.getElementById("settingsPinErr").style.display = "block";
-      writeAuditLog("auth", "⚠️ Nastroykaya uğursuz PIN cəhdi", "Yanlış Nastroyka kodu daxil edildi");
-    }
+      closeSettingsPin(); writeAuditLog("auth", "🔓 Nastroykaya daxil olundu", "Kod təsdiqləndi");
+      currentTab = "settings"; editingCabIdx=editingMgrIdx=editingZalIdx=editingChipIdx=editingFlagIdx=editingTariffIdx=editingEsItemIdx=null; showNewCabForm=showNewTariffForm=false;
+      document.querySelectorAll(".top-nav-item").forEach(n => n.classList.remove("active")); document.getElementById("logsNavBtn").classList.remove("active");
+      document.getElementById("settingsGearBtn").classList.add("active"); document.getElementById("filterHeader").style.display = "none"; document.getElementById("dateBar").style.display = "flex"; renderApp();
+    } else { document.getElementById("settingsPinErr").style.display = "block"; writeAuditLog("auth", "⚠️ Nastroykaya uğursuz PIN cəhdi", "Yanlış Nastroyka kodu daxil edildi"); }
   }
 
   function startFirebaseSync() {
@@ -738,20 +605,17 @@
     db.ref(".info/connected").on("value", s => { document.getElementById("liveBadge").innerHTML = s.val()===true ? '<span class="dot online"></span> Canlı' : '<span class="dot offline"></span> Qoşulur'; });
     db.ref(`${ROOT_PATH}/config`).once("value", snap => {
       if (!snap.exists()) {
-        db.ref(`${ROOT_PATH}/config`).set({
-          managers:DEFAULT_MANAGERS, managers_v3_init:true, cabinets:DEFAULT_CABINETS, zal_day:DEFAULT_ZAL_DAY, zal_night:DEFAULT_ZAL_NIGHT,
-          note_chips:DEFAULT_NOTE_CHIPS, note_chips_init:true, res_flags:DEFAULT_RES_FLAGS, res_flags_init:true, singer_presets:[], tariffs:DEFAULT_TARIFFS, tariffs_init:true, weekend_counts:{ day:20, night:30 }
-        });
+        db.ref(`${ROOT_PATH}/config`).set({ managers:DEFAULT_MANAGERS, managers_v3_init:true, cabinets:DEFAULT_CABINETS, zal_day:DEFAULT_ZAL_DAY, zal_night:DEFAULT_ZAL_NIGHT, note_chips:DEFAULT_NOTE_CHIPS, note_chips_init:true, res_flags:DEFAULT_RES_FLAGS, res_flags_init:true, extra_sales_items:DEFAULT_EXTRA_SALES_ITEMS, extra_sales_items_init:true, singer_presets:[], tariffs:DEFAULT_TARIFFS, tariffs_init:true, weekend_counts:{ day:20, night:30 } });
       } else {
         const v = snap.val();
         if (!v.note_chips_init) { db.ref(`${ROOT_PATH}/config/note_chips`).set(DEFAULT_NOTE_CHIPS); db.ref(`${ROOT_PATH}/config/note_chips_init`).set(true); }
         if (!v.res_flags_init) { db.ref(`${ROOT_PATH}/config/res_flags`).set(DEFAULT_RES_FLAGS); db.ref(`${ROOT_PATH}/config/res_flags_init`).set(true); }
+        if (!v.extra_sales_items_init) { db.ref(`${ROOT_PATH}/config/extra_sales_items`).set(DEFAULT_EXTRA_SALES_ITEMS); db.ref(`${ROOT_PATH}/config/extra_sales_items_init`).set(true); }
         if (!v.tariffs_init) { db.ref(`${ROOT_PATH}/config/tariffs`).set(DEFAULT_TARIFFS); db.ref(`${ROOT_PATH}/config/tariffs_init`).set(true); }
         if (!v.managers_v3_init) {
           const migrated = normalizeManagers(v.managers || DEFAULT_MANAGERS);
           if (!migrated.some(m => m.name === RUFET_NAME)) migrated.push({ name:RUFET_NAME, pin:RUFET_PIN, perms:{...FULL_PERMS} });
-          db.ref(`${ROOT_PATH}/config/managers`).set(migrated);
-          db.ref(`${ROOT_PATH}/config/managers_v3_init`).set(true);
+          db.ref(`${ROOT_PATH}/config/managers`).set(migrated); db.ref(`${ROOT_PATH}/config/managers_v3_init`).set(true);
         }
       }
     });
@@ -764,6 +628,7 @@
         if (cfg.zal_night) cloudZalNight = toArray(cfg.zal_night);
         if (cfg.note_chips_init) cloudNoteChips = toArray(cfg.note_chips);
         if (cfg.res_flags_init) cloudResFlags = toArray(cfg.res_flags);
+        if (cfg.extra_sales_items_init) cloudExtraSalesItems = toArray(cfg.extra_sales_items);
         if (cfg.tariffs_init) cloudTariffs = toArray(cfg.tariffs);
         if (cfg.weekend_counts) cloudWeekendCounts = cfg.weekend_counts;
         cloudSingerPresets = cfg.singer_presets ? toArray(cfg.singer_presets) : [];
@@ -773,43 +638,42 @@
         if (currentTab !== "chat" && currentTab !== "logs") renderApp();
       }
     });
-    db.ref(`${ROOT_PATH}/chat`).limitToLast(100).on("value", snap => {
-      const list = []; snap.forEach(c => { list.push({ id:c.key, ...c.val() }); });
-      cloudChat = list;
-      if (currentTab === "chat") { markChatSeen(); renderChatMessages(); } else updateChatBadge();
-    });
-    db.ref(`${ROOT_PATH}/logs`).limitToLast(250).on("value", snap => {
-      const list = []; snap.forEach(c => { list.push({ id:c.key, ...c.val() }); });
-      cloudLogs = list.sort((a,b) => (b.ts||0) - (a.ts||0));
-      if (currentTab === "logs" && isRufet()) renderLogsScreen();
-    });
+    db.ref(`${ROOT_PATH}/chat`).limitToLast(100).on("value", snap => { const list = []; snap.forEach(c => list.push({ id:c.key, ...c.val() })); cloudChat = list; if (currentTab === "chat") { markChatSeen(); renderChatMessages(); } else updateChatBadge(); });
+    db.ref(`${ROOT_PATH}/logs`).limitToLast(250).on("value", snap => { const list = []; snap.forEach(c => list.push({ id:c.key, ...c.val() })); cloudLogs = list.sort((a,b) => (b.ts||0) - (a.ts||0)); if (currentTab === "logs" && isRufet()) renderLogsScreen(); });
     listenToSelectedDate();
   }
 
+  function syncExtraSalesListener() {
+    if (!db || !canSeeExtraSales()) return;
+    const newEsPath = `${ROOT_PATH}/extra_sales/${datePicker.value}`;
+    if (activeExtraSalesRefPath === newEsPath) return;
+    if (activeExtraSalesRefPath) db.ref(activeExtraSalesRefPath).off();
+    activeExtraSalesRefPath = newEsPath;
+    db.ref(activeExtraSalesRefPath).on("value", snap => {
+      if (!canSeeExtraSales()) return;
+      cloudExtraSales = snap.val() || {}; if (!extraSalesDirty) extraSalesDraft = null;
+      if (currentTab === "extra_sales" && extraSalesSubMode === "day") renderExtraSalesScreen();
+    });
+  }
   function listenToSelectedDate() {
     if (!db) return;
     const newPath = `${ROOT_PATH}/reservations/${datePicker.value}`;
     if (activeResRefPath) db.ref(activeResRefPath).off();
     activeResRefPath = newPath;
-    db.ref(activeResRefPath).on("value", snap => {
-      cloudReservations = snap.val() || {};
-      if (currentTab === "settings" || currentTab === "chat" || currentTab === "logs" || (currentTab === "report" && reportPeriod !== "day")) updateTopSummaryOnly();
-      else renderApp();
-    });
+    db.ref(activeResRefPath).on("value", snap => { cloudReservations = snap.val() || {}; if (currentTab==="settings"||currentTab==="chat"||currentTab==="logs"||currentTab==="extra_sales"||(currentTab==="report"&&reportPeriod!=="day")) updateTopSummaryOnly(); else renderApp(); });
     const newSingerPath = `${ROOT_PATH}/singers/${datePicker.value}`;
     if (activeSingerRefPath) db.ref(activeSingerRefPath).off();
     activeSingerRefPath = newSingerPath;
-    db.ref(activeSingerRefPath).on("value", snap => {
-      cloudDateSingers = toArray(snap.val());
-      if (document.getElementById("singerSheet").classList.contains("open")) renderSingerSheetContent();
-      renderSingerBanner();
-    });
+    db.ref(activeSingerRefPath).on("value", snap => { cloudDateSingers = toArray(snap.val()); if (document.getElementById("singerSheet").classList.contains("open")) renderSingerSheetContent(); renderSingerBanner(); });
+    if (canSeeExtraSales()) syncExtraSalesListener();
   }
 
   function getManagers() { return cloudManagers; }
   function saveManagers(a) { cloudManagers = a; if (db) { db.ref(`${ROOT_PATH}/config/managers_v3_init`).set(true); db.ref(`${ROOT_PATH}/config/managers`).set(a); } }
   function getNoteChips() { return cloudNoteChips; }
   function saveNoteChips(a) { cloudNoteChips = a; if (db) { db.ref(`${ROOT_PATH}/config/note_chips_init`).set(true); db.ref(`${ROOT_PATH}/config/note_chips`).set(a); } }
+  function getExtraSalesItems() { return cloudExtraSalesItems || []; }
+  function saveExtraSalesItems(a) { cloudExtraSalesItems = a; if (db) { db.ref(`${ROOT_PATH}/config/extra_sales_items_init`).set(true); db.ref(`${ROOT_PATH}/config/extra_sales_items`).set(a); } }
   function getCabinetsConfig() { return cloudCabinets; }
   function saveCabinetsConfig(c) { cloudCabinets = c; if (db) db.ref(`${ROOT_PATH}/config/cabinets`).set(c); }
   function saveTariffsConfig(t) { cloudTariffs = t; if (db) { db.ref(`${ROOT_PATH}/config/tariffs_init`).set(true); db.ref(`${ROOT_PATH}/config/tariffs`).set(t); } }
@@ -825,8 +689,7 @@
     c.innerHTML = `<div class="singer-bar" onclick="openSingerSheet()"><div class="singer-bar-left"><div class="singer-bar-title">🎤 Müğənnilər — ${dateLbl}</div><div class="singer-bar-names" style="${!singers.length?'color:#94a3b8;font-weight:500;':''}">${escHtml(namesText)}</div></div>${canSingers?`<span class="singer-bar-btn">${singers.length?'✏️ Düzəliş':'+ Əlavə et'}</span>`:''}</div>`;
   }
   function openSingerSheet() {
-    const canSingers = hasPerm("singers");
-    if (!canSingers && (!cloudDateSingers || !cloudDateSingers.length)) { showToast("👁️ Müğənni təyin edilməyib"); return; }
+    const canSingers = hasPerm("singers"); if (!canSingers && (!cloudDateSingers || !cloudDateSingers.length)) { showToast("👁️ Müğənni təyin edilməyib"); return; }
     document.getElementById("singerSheetDateLabel").textContent = `${formatDisplayDate(datePicker.value)} (${getDayNameAz(datePicker.value)})`;
     document.getElementById("singerEditControls").style.display = canSingers ? "block" : "none";
     renderSingerSheetContent(); document.getElementById("singerSheet").classList.add("open");
@@ -834,64 +697,42 @@
   function closeSingerSheet() { document.getElementById("singerSheet").classList.remove("open"); }
   function renderSingerSheetContent() {
     const list = cloudDateSingers || [], canSingers = hasPerm("singers");
-    document.getElementById("singerListBody").innerHTML = !list.length ? `<div style="text-align:center; padding:16px; color:#94a3b8; font-size:13px;">Bu tarix üçün hələ müğənni əlavə olunmayıb</div>`
-      : list.map((name, i) => `<div class="singer-item"><b style="font-size:14px;">🎤 ${escHtml(name)}</b>${canSingers?`<button class="icon-btn del" onclick="removeSingerFromDate(${i})">🗑️</button>`:''}</div>`).join("");
+    document.getElementById("singerListBody").innerHTML = !list.length ? `<div style="text-align:center; padding:16px; color:#94a3b8; font-size:13px;">Bu tarix üçün hələ müğənni əlavə olunmayıb</div>` : list.map((name, i) => `<div class="singer-item"><b style="font-size:14px;">🎤 ${escHtml(name)}</b>${canSingers?`<button class="icon-btn del" onclick="removeSingerFromDate(${i})">🗑️</button>`:''}</div>`).join("");
     const pw = document.getElementById("singerPresetsWrap");
-    if (canSingers && cloudSingerPresets.length) pw.innerHTML = `<div style="font-size:11px; font-weight:700; color:var(--muted); margin-bottom:6px;">TEZ SEÇİM:</div><div style="display:flex; flex-wrap:wrap; gap:6px;">${cloudSingerPresets.map((p, idx) => `<span class="preset-chip"><span onclick="pushSingerPresetByIdx(${idx})">+ ${escHtml(p)}</span><span class="preset-del" onclick="removeSingerPreset(${idx})">×</span></span>`).join("")}</div>`;
-    else pw.innerHTML = "";
+    if (canSingers && cloudSingerPresets.length) pw.innerHTML = `<div style="font-size:11px; font-weight:700; color:var(--muted); margin-bottom:6px;">TEZ SEÇİM:</div><div style="display:flex; flex-wrap:wrap; gap:6px;">${cloudSingerPresets.map((p, idx) => `<span class="preset-chip"><span onclick="pushSingerPresetByIdx(${idx})">+ ${escHtml(p)}</span><span class="preset-del" onclick="removeSingerPreset(${idx})">×</span></span>`).join("")}</div>`; else pw.innerHTML = "";
   }
   function addSingerToDate() { if (!hasPerm("singers")) return; const i=document.getElementById("newDateSingerInput"), v=i.value.trim(); if(!v) return; i.value=""; pushSingerToCurrentDate(v); }
   function pushSingerPresetByIdx(idx) { const name = cloudSingerPresets[idx]; if (name) pushSingerToCurrentDate(name); }
   function pushSingerToCurrentDate(name) {
     if (!hasPerm("singers")) return;
     const list = [...(cloudDateSingers || [])];
-    if (!list.some(x => x.toLowerCase() === name.toLowerCase())) {
-      list.push(name); cloudDateSingers = list;
-      if (db) db.ref(`${ROOT_PATH}/singers/${datePicker.value}`).set(list);
-      writeAuditLog("cfg", `🎤 Müğənni əlavə olundu: ${name}`, `Tarix: ${formatDisplayDate(datePicker.value)}`, datePicker.value);
-    }
-    if (!cloudSingerPresets.some(x => x.toLowerCase() === name.toLowerCase())) {
-      cloudSingerPresets = [...cloudSingerPresets, name];
-      if (db) db.ref(`${ROOT_PATH}/config/singer_presets`).set(cloudSingerPresets);
-    }
+    if (!list.some(x => x.toLowerCase() === name.toLowerCase())) { list.push(name); cloudDateSingers = list; if (db) db.ref(`${ROOT_PATH}/singers/${datePicker.value}`).set(list); writeAuditLog("cfg", `🎤 Müğənni əlavə olundu: ${name}`, `Tarix: ${formatDisplayDate(datePicker.value)}`, datePicker.value); }
+    if (!cloudSingerPresets.some(x => x.toLowerCase() === name.toLowerCase())) { cloudSingerPresets = [...cloudSingerPresets, name]; if (db) db.ref(`${ROOT_PATH}/config/singer_presets`).set(cloudSingerPresets); }
     renderSingerSheetContent(); renderSingerBanner(); showToast(`${name} əlavə olundu!`);
   }
-  function removeSingerFromDate(i) {
-    if (!hasPerm("singers")) return;
-    const l=[...(cloudDateSingers||[])], removed = l[i]; l.splice(i,1); cloudDateSingers=l;
-    if (db) db.ref(`${ROOT_PATH}/singers/${datePicker.value}`).set(l);
-    writeAuditLog("del", `🎤 Müğənni silindi: ${removed||""}`, `Tarix: ${formatDisplayDate(datePicker.value)}`, datePicker.value);
-    renderSingerSheetContent(); renderSingerBanner();
-  }
+  function removeSingerFromDate(i) { if (!hasPerm("singers")) return; const l=[...(cloudDateSingers||[])], removed = l[i]; l.splice(i,1); cloudDateSingers=l; if (db) db.ref(`${ROOT_PATH}/singers/${datePicker.value}`).set(l); writeAuditLog("del", `🎤 Müğənni silindi: ${removed||""}`, `Tarix: ${formatDisplayDate(datePicker.value)}`, datePicker.value); renderSingerSheetContent(); renderSingerBanner(); }
   function removeSingerPreset(i) { if (!hasPerm("singers")) return; const p=[...cloudSingerPresets]; p.splice(i,1); cloudSingerPresets=p; if (db) db.ref(`${ROOT_PATH}/config/singer_presets`).set(p); renderSingerSheetContent(); }
 
-  function changeDay(d) { const [y,m,day]=datePicker.value.split("-").map(Number), dt=new Date(y,m-1,day); dt.setDate(dt.getDate()+d); datePicker.value=formatDateISO(dt); cloudReservations={}; cloudDateSingers=[]; listenToSelectedDate(); renderApp(); }
-  function setToday() { datePicker.value=todayStr; cloudReservations={}; cloudDateSingers=[]; listenToSelectedDate(); renderApp(); }
-  function jumpToDateFromReport(iso) { datePicker.value=iso; cloudReservations={}; cloudDateSingers=[]; listenToSelectedDate(); switchTab("kabinet", document.getElementById("nav_kabinet")); }
+  function changeDay(d) { const [y,m,day]=datePicker.value.split("-").map(Number), dt=new Date(y,m-1,day); dt.setDate(dt.getDate()+d); datePicker.value=formatDateISO(dt); cloudReservations={}; cloudDateSingers=[]; cloudExtraSales={}; extraSalesDraft=null; extraSalesDirty=false; listenToSelectedDate(); renderApp(); }
+  function setToday() { datePicker.value=todayStr; cloudReservations={}; cloudDateSingers=[]; cloudExtraSales={}; extraSalesDraft=null; extraSalesDirty=false; listenToSelectedDate(); renderApp(); }
+  function jumpToDateFromReport(iso) { datePicker.value=iso; cloudReservations={}; cloudDateSingers=[]; cloudExtraSales={}; extraSalesDraft=null; extraSalesDirty=false; listenToSelectedDate(); switchTab("kabinet", document.getElementById("nav_kabinet")); }
+  function jumpToExtraSalesDate(iso) { datePicker.value=iso; cloudReservations={}; cloudDateSingers=[]; cloudExtraSales={}; extraSalesDraft=null; extraSalesDirty=false; extraSalesSubMode="day"; listenToSelectedDate(); document.getElementById("dateBar").style.display="flex"; renderApp(); }
   function setFilter(f, btn) { currentFilter=f; document.querySelectorAll(".pill").forEach(p=>p.classList.remove("active")); btn.classList.add("active"); renderApp(); }
   function switchTab(tab, btn) {
     if (tab==="report" && !isGuest() && !hasPerm("report_view")) { showToast("⚠️ Hesabat icazəniz yoxdur"); return; }
-    currentTab = tab; editingCabIdx=editingMgrIdx=editingZalIdx=editingChipIdx=editingFlagIdx=editingTariffIdx=null; showNewCabForm=showNewTariffForm=false;
+    if (tab==="extra_sales" && !canSeeExtraSales()) { showToast("⚠️ Bu bölməyə icazəniz yoxdur"); return; }
+    currentTab = tab; editingCabIdx=editingMgrIdx=editingZalIdx=editingChipIdx=editingFlagIdx=editingTariffIdx=editingEsItemIdx=null; showNewCabForm=showNewTariffForm=false;
     document.querySelectorAll(".top-nav-item").forEach(n => n.classList.remove("active"));
     if (btn) btn.classList.add("active");
-    document.getElementById("settingsGearBtn").classList.remove("active");
-    document.getElementById("logsNavBtn").classList.remove("active");
+    document.getElementById("settingsGearBtn").classList.remove("active"); document.getElementById("logsNavBtn").classList.remove("active");
     document.getElementById("filterHeader").style.display = (tab==="kabinet"||tab==="zal_day"||tab==="zal_night") ? "block" : "none";
-    document.getElementById("dateBar").style.display = (tab==="chat"||tab==="logs"||(tab==="report"&&reportPeriod!=="day")) ? "none" : "flex";
+    document.getElementById("dateBar").style.display = (tab==="chat"||tab==="logs"||(tab==="report"&&reportPeriod!=="day")||(tab==="extra_sales"&&extraSalesSubMode!=="day")) ? "none" : "flex";
     if (tab==="chat") markChatSeen();
     if (tab==="report" && reportPeriod!=="day") { fetchReportRange(); return; }
+    if (tab==="extra_sales" && extraSalesSubMode==="report") { fetchExtraSalesRange(); return; }
     renderApp();
   }
-  function openLogsTab() {
-    if (!isRufet()) return;
-    currentTab = "logs";
-    document.querySelectorAll(".top-nav-item").forEach(n => n.classList.remove("active"));
-    document.getElementById("settingsGearBtn").classList.remove("active");
-    document.getElementById("logsNavBtn").classList.add("active");
-    document.getElementById("filterHeader").style.display = "none";
-    document.getElementById("dateBar").style.display = "none";
-    renderApp();
-  }
+  function openLogsTab() { if (!isRufet()) return; currentTab = "logs"; document.querySelectorAll(".top-nav-item").forEach(n => n.classList.remove("active")); document.getElementById("settingsGearBtn").classList.remove("active"); document.getElementById("logsNavBtn").classList.add("active"); document.getElementById("filterHeader").style.display = "none"; document.getElementById("dateBar").style.display = "none"; renderApp(); }
 
   function computeDayMiniStats(cabs, zalDay, zalNight, resData) {
     const s = { kabDayG:0, kabNightG:0, kabBeh:0, zalDayG:0, zalDayBeh:0, zalDayFilled:0, zalNightG:0, zalNightBeh:0, zalNightFilled:0 };
@@ -899,39 +740,22 @@
       const r1 = resData[`kabinet_${cab.id}_1`]; if (r1?.name) { s.kabDayG += Number(r1.guests)||0; s.kabBeh += Number(r1.beh)||0; }
       if (cab.shifts===2) { const r2 = resData[`kabinet_${cab.id}_2`]; if (r2?.name) { s.kabNightG += Number(r2.guests)||0; s.kabBeh += Number(r2.beh)||0; } }
     });
-    zalDay.forEach(z => {
-      const r=resData[`zal_day_${z.id}`];
-      if (r?.name) { s.zalDayFilled++; s.zalDayG += Number(r.guests)||0; s.zalDayBeh += Number(r.beh)||0; }
-      else if (getMergedOwner("zal_day", z.id, resData)) { s.zalDayFilled++; }
-    });
-    zalNight.forEach(z => {
-      const r=resData[`zal_night_${z.id}`];
-      if (r?.name) { s.zalNightFilled++; s.zalNightG += Number(r.guests)||0; s.zalNightBeh += Number(r.beh)||0; }
-      else if (getMergedOwner("zal_night", z.id, resData)) { s.zalNightFilled++; }
-    });
-    s.totalGuests = s.kabDayG + s.kabNightG + s.zalDayG + s.zalNightG;
-    s.totalBeh = s.kabBeh + s.zalDayBeh + s.zalNightBeh;
-    return s;
+    zalDay.forEach(z => { const r=resData[`zal_day_${z.id}`]; if (r?.name) { s.zalDayFilled++; s.zalDayG += Number(r.guests)||0; s.zalDayBeh += Number(r.beh)||0; } else if (getMergedOwner("zal_day", z.id, resData)) s.zalDayFilled++; });
+    zalNight.forEach(z => { const r=resData[`zal_night_${z.id}`]; if (r?.name) { s.zalNightFilled++; s.zalNightG += Number(r.guests)||0; s.zalNightBeh += Number(r.beh)||0; } else if (getMergedOwner("zal_night", z.id, resData)) s.zalNightFilled++; });
+    s.totalGuests = s.kabDayG + s.kabNightG + s.zalDayG + s.zalNightG; s.totalBeh = s.kabBeh + s.zalDayBeh + s.zalNightBeh; return s;
   }
-  function updateTopSummaryOnly() {
-    const st = computeDayMiniStats(getCabinetsConfig(), getEffectiveZalList("day", datePicker.value), getEffectiveZalList("night", datePicker.value), getDayReservations());
-    document.getElementById("topTotalGuests").textContent = `${st.totalGuests} qonaq`;
-    document.getElementById("topTotalBeh").textContent = `${formatMoney(st.totalBeh)}`;
-  }
+  function updateTopSummaryOnly() { const st = computeDayMiniStats(getCabinetsConfig(), getEffectiveZalList("day", datePicker.value), getEffectiveZalList("night", datePicker.value), getDayReservations()); document.getElementById("topTotalGuests").textContent = `${st.totalGuests} qonaq`; document.getElementById("topTotalBeh").textContent = `${formatMoney(st.totalBeh)}`; }
 
   function renderApp() {
     const cabs = getCabinetsConfig(), zalDay = getEffectiveZalList("day", datePicker.value), zalNight = getEffectiveZalList("night", datePicker.value), resData = getDayReservations();
     const st = computeDayMiniStats(cabs, zalDay, zalNight, resData);
-    const titles = { kabinet:`Kabinetlər (${cabs.length} otaq)`, zal_day:`Zal — Səhər (${zalDay.length} zal)`, zal_night:`Zal — Şou Proqram (${zalNight.length} zal)`, chat:"Menecer Chatı", report:"Detallı Hesabat", settings:"Nastroyka & Tariflər", logs:"Əməliyyat Logları" };
+    const titles = { kabinet:`Kabinetlər (${cabs.length} otaq)`, zal_day:`Zal — Səhər (${zalDay.length} zal)`, zal_night:`Zal — Şou Proqram (${zalNight.length} zal)`, chat:"Menecer Chatı", report:"Detallı Hesabat", extra_sales:"Əlavə Satışlar", settings:"Nastroyka & Tariflər", logs:"Əməliyyat Logları" };
     document.getElementById("sectionSubTitle").textContent = titles[currentTab] || "";
-    document.getElementById("topTotalGuests").textContent = `${st.totalGuests} qonaq`;
-    document.getElementById("topTotalBeh").textContent = `${formatMoney(st.totalBeh)}`;
+    document.getElementById("topTotalGuests").textContent = `${st.totalGuests} qonaq`; document.getElementById("topTotalBeh").textContent = `${formatMoney(st.totalBeh)}`;
     renderSingerBanner();
-
     const activeTr = getActiveTariff(datePicker.value);
     document.getElementById("seasonBannerContainer").innerHTML = (activeTr && currentTab === "kabinet") ? `<div class="season-banner">✨ ${escHtml(activeTr.title)}</div>` : "";
     document.getElementById("weekendBannerContainer").innerHTML = (isWeekend(datePicker.value) && (currentTab==="zal_day"||currentTab==="zal_night")) ? `<div class="weekend-banner">📅 Həftəsonu (${getDayNameAz(datePicker.value)}): Zal Səhər ${zalDay.length}, Şou Proqram ${zalNight.length} zal aktivdir!</div>` : "";
-
     const ms = document.getElementById("miniStats");
     if (currentTab === "kabinet") ms.innerHTML = `<div class="mini-stat"><div class="mini-stat-val">${st.kabDayG}</div><div class="mini-stat-lbl">17:00-a qədər</div></div><div class="mini-stat"><div class="mini-stat-val">${st.kabNightG}</div><div class="mini-stat-lbl">18:00-dan</div></div><div class="mini-stat"><div class="mini-stat-val" style="color:#16a34a;">${formatMoney(st.kabBeh)}</div><div class="mini-stat-lbl">Kabinet BEH</div></div>`;
     else if (currentTab === "zal_day") ms.innerHTML = `<div class="mini-stat"><div class="mini-stat-val">${st.zalDayFilled}/${zalDay.length}</div><div class="mini-stat-lbl">Dolu Zal</div></div><div class="mini-stat"><div class="mini-stat-val">${st.zalDayG}</div><div class="mini-stat-lbl">Qonaq Sayı</div></div><div class="mini-stat"><div class="mini-stat-val" style="color:#16a34a;">${formatMoney(st.zalDayBeh)}</div><div class="mini-stat-lbl">Səhər BEH</div></div>`;
@@ -942,18 +766,129 @@
     else if (currentTab === "zal_night") renderZalGrid("zal_night", zalNight, resData, "18:00 - 23:00");
     else if (currentTab === "chat") renderChatScreen();
     else if (currentTab === "report") renderReportScreen();
+    else if (currentTab === "extra_sales" && canSeeExtraSales()) renderExtraSalesScreen();
     else if (currentTab === "settings" && isRufet()) renderSettings();
     else if (currentTab === "logs" && isRufet()) renderLogsScreen();
   }
 
+  function getExtraSalesDraft() {
+    if (extraSalesDraft) return extraSalesDraft;
+    const items = getExtraSalesItems(), saved = cloudExtraSales || {}, draft = {};
+    items.forEach(it => { const r = saved[it.id]; draft[it.id] = { name:it.name, sales:(r&&r.sales!==undefined&&r.sales!=="")?String(r.sales):"", expense:(r&&r.expense!==undefined&&r.expense!=="")?String(r.expense):"", deleted:false }; });
+    Object.entries(saved).forEach(([id, r]) => { if (!draft[id] && r && ((Number(r.sales)||0)!==0 || (Number(r.expense)||0)!==0)) draft[id] = { name:r.name||id, sales:r.sales!==undefined?String(r.sales):"", expense:r.expense!==undefined?String(r.expense):"", deleted:true }; });
+    extraSalesDraft = draft; return extraSalesDraft;
+  }
+  function onExtraSaleInput(itemId, field, val) {
+    if (!canSeeExtraSales()) return;
+    const draft = getExtraSalesDraft(); if (!draft[itemId]) draft[itemId] = { name:itemId, sales:"", expense:"", deleted:false };
+    draft[itemId][field] = val; extraSalesDirty = true;
+    const net = (Number(draft[itemId].sales)||0) - (Number(draft[itemId].expense)||0), netEl = document.getElementById(`es_net_${itemId}`);
+    if (netEl) { netEl.textContent = formatPlainMoney(net); netEl.className = "es-net-cell " + (net>0?"es-net-pos":(net<0?"es-net-neg":"es-net-zero")); }
+    let totS = 0, totE = 0; Object.values(draft).forEach(r => { totS += Number(r.sales)||0; totE += Number(r.expense)||0; });
+    const totNet = totS - totE, elS = document.getElementById("esTotSales"), elE = document.getElementById("esTotExp"), elN = document.getElementById("esTotNet"), dp = document.getElementById("esDirtyPill");
+    if (elS) elS.textContent = formatPlainMoney(totS); if (elE) elE.textContent = formatPlainMoney(totE);
+    if (elN) { elN.textContent = formatPlainMoney(totNet); elN.style.color = totNet>0?"#4ade80":(totNet<0?"#fca5a5":"#cbd5e1"); }
+    if (dp) dp.style.display = "block";
+  }
+  function saveExtraSalesDay() {
+    if (!canSeeExtraSales()) return;
+    const draft = getExtraSalesDraft(), items = getExtraSalesItems(), oldData = cloudExtraSales || {}, payload = {}, changes = [];
+    let totS = 0, totE = 0;
+    Object.entries(draft).forEach(([id, row]) => {
+      const hasS = String(row.sales).trim()!=="", hasE = String(row.expense).trim()!=="", sVal = Number(row.sales)||0, eVal = Number(row.expense)||0;
+      const cfgItem = items.find(x => x.id === id), itemName = cfgItem ? cfgItem.name : row.name;
+      const oldS = Number(oldData[id]?.sales)||0, oldE = Number(oldData[id]?.expense)||0;
+      if (hasS || hasE || sVal!==0 || eVal!==0) { payload[id] = { name:itemName, sales:sVal, expense:eVal, net:sVal-eVal, updatedBy:currentManager, updatedAt:Date.now() }; totS += sVal; totE += eVal; }
+      if (oldS !== sVal || oldE !== eVal) changes.push(`${itemName}: Satış ${oldS}→${sVal}₼, Xərc ${oldE}→${eVal}₼ (Mədaxil: ${sVal-eVal}₼)`);
+    });
+    cloudExtraSales = payload; extraSalesDirty = false; extraSalesDraft = null;
+    if (db) { if (Object.keys(payload).length===0) db.ref(`${ROOT_PATH}/extra_sales/${datePicker.value}`).remove(); else db.ref(`${ROOT_PATH}/extra_sales/${datePicker.value}`).set(payload); }
+    if (changes.length) writeAuditLog("res", `💰 Əlavə satış yeniləndi (${formatDisplayDate(datePicker.value)})`, changes.join("\n")+`\nYekun Mədaxil: ${totS-totE} ₼`, datePicker.value);
+    showToast("✅ Əlavə satışlar yadda saxlanıldı!"); renderExtraSalesScreen();
+  }
+  function setExtraSalesSubMode(mode) { extraSalesSubMode = mode; document.getElementById("dateBar").style.display = (mode === "day") ? "flex" : "none"; if (mode === "report") fetchExtraSalesRange(); else renderExtraSalesScreen(); }
+  function getEsPeriodDates() {
+    const end = new Date(), start = new Date();
+    if (esReportPeriod === "day") return { from: datePicker.value, to: datePicker.value };
+    if (esReportPeriod === "month") return { from: formatDateISO(new Date(end.getFullYear(), end.getMonth(), 1)), to: formatDateISO(end) };
+    if (esReportPeriod === "1m") { start.setMonth(start.getMonth() - 1); return { from: formatDateISO(start), to: formatDateISO(end) }; }
+    let f = esReportFrom || todayStr, t = esReportTo || todayStr; if (f > t) { const x = f; f = t; t = x; } return { from: f, to: t };
+  }
+  function setEsReportPeriod(p) { esReportPeriod = p; fetchExtraSalesRange(); }
+  function applyEsCustomRange() { esReportFrom = document.getElementById("esFromDate").value || todayStr; esReportTo = document.getElementById("esToDate").value || todayStr; fetchExtraSalesRange(); }
+  function fetchExtraSalesRange() {
+    if (!canSeeExtraSales()) return;
+    const { from, to } = getEsPeriodDates();
+    if (!db) { esReportData = { [datePicker.value]: cloudExtraSales }; renderExtraSalesScreen(); return; }
+    esReportLoading = true; renderExtraSalesScreen();
+    db.ref(`${ROOT_PATH}/extra_sales`).orderByKey().startAt(from).endAt(to).once("value", s => { esReportData = s.val() || {}; esReportLoading = false; if (currentTab==="extra_sales" && extraSalesSubMode==="report") renderExtraSalesScreen(); }, () => { esReportLoading = false; esReportData = {}; if (currentTab==="extra_sales" && extraSalesSubMode==="report") renderExtraSalesScreen(); });
+  }
+  function exportExtraSalesCSV() {
+    if (!canSeeExtraSales()) return;
+    const { from, to } = getEsPeriodDates(), src = extraSalesSubMode === "day" ? { [datePicker.value]: getExtraSalesDraft() } : (esReportData || {});
+    let csv = "\uFEFFTarix,Elave Satis,Satis (AZN),Xerc (AZN),Medaxil (AZN)\n";
+    Object.keys(src).sort().forEach(d => { Object.values(src[d] || {}).forEach(r => { const s = Number(r.sales)||0, e = Number(r.expense)||0; if (s===0 && e===0) return; csv += [d, r.name||"", s, e, s-e].map(v => `"${String(v).replace(/"/g,'""')}"`).join(",") + "\n"; }); });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type:"text/csv;charset=utf-8;" })); a.download = `elpiano_elave_satis_${from}_${to}.csv`; a.click();
+    writeAuditLog("cfg", "📥 Əlavə satış Excel (CSV) yükləndi", `Dövr: ${from} — ${to}`); showToast("Excel (CSV) yükləndi!");
+  }
+  function renderExtraSalesScreen() {
+    if (!canSeeExtraSales()) return;
+    const topControls = `<div class="es-top-bar"><div class="es-mode-pills"><button class="es-mode-btn ${extraSalesSubMode==='day'?'active':''}" onclick="setExtraSalesSubMode('day')">📝 Günlük Cədvəl</button><button class="es-mode-btn ${extraSalesSubMode==='report'?'active':''}" onclick="setExtraSalesSubMode('report')">📊 Ümumi Hesabat</button></div><div style="display:flex; gap:6px;">${isRufet() && extraSalesSubMode==='day' ? `<button class="sort-btn" style="background:var(--navy); color:var(--gold); border-color:var(--navy); padding:6px 10px;" onclick="showEsManageInline=!showEsManageInline; editingEsItemIdx=null; renderExtraSalesScreen()">${showEsManageInline?'✕ Bağla':'✏️ Siyahını dəyiş'}</button>` : ''}</div></div>`;
+    if (extraSalesSubMode === "report") { renderExtraSalesReportView(topControls); return; }
+    const inlineManageHtml = (isRufet() && showEsManageInline) ? `<div class="report-card" style="border:2px solid var(--navy); margin-bottom:12px;"><div class="report-head-row"><b style="font-size:13px; color:var(--navy);">📋 Əlavə Satış Siyahısı (Rüfət)</b></div>${renderExtraSalesItemsEditorBody("inline")}</div>` : "";
+    const draft = getExtraSalesDraft(), entries = Object.entries(draft);
+    let totS = 0, totE = 0;
+    const rowsHtml = entries.map(([id, row]) => {
+      const sVal = Number(row.sales)||0, eVal = Number(row.expense)||0, net = sVal - eVal; totS += sVal; totE += eVal;
+      const netCls = net>0 ? "es-net-pos" : (net<0 ? "es-net-neg" : "es-net-zero");
+      return `<div class="es-row"><div class="es-cat-cell ${row.deleted?'deleted':''}" title="${escHtml(row.name)}">${escHtml(row.name)}${row.deleted?' (silinib)':''}</div><div><input type="number" step="any" inputmode="decimal" class="es-num-inp" placeholder="0" value="${escHtml(row.sales)}" oninput="onExtraSaleInput('${escHtml(id)}','sales',this.value)" /></div><div><input type="number" step="any" inputmode="decimal" class="es-num-inp" placeholder="0" value="${escHtml(row.expense)}" oninput="onExtraSaleInput('${escHtml(id)}','expense',this.value)" /></div><div id="es_net_${escHtml(id)}" class="es-net-cell ${netCls}">${formatPlainMoney(net)}</div></div>`;
+    }).join("");
+    const totNet = totS - totE, totNetColor = totNet>0 ? "#4ade80" : (totNet<0 ? "#fca5a5" : "#cbd5e1");
+    document.getElementById("mainContent").innerHTML = topControls + inlineManageHtml + `<div id="esDirtyPill" class="es-dirty-pill" style="display:${extraSalesDirty?'block':'none'};">● Dəyişikliklər edilib — aşağıdakı "Yadda saxla" düyməsinə toxunun</div><div class="es-table-card"><div class="es-date-strip"><span class="es-date-lbl">📅 Tarix: ${formatDisplayDate(datePicker.value)} (${getDayNameAz(datePicker.value)})</span><span class="es-lock-tag">🔒 Yalnız Rüfət &amp; Firudin</span></div><div class="es-cols-head"><div>Əlavə Satış</div><div>Satış</div><div>Xərc</div><div>Mədaxil</div></div>${rowsHtml || `<div style="padding:24px; text-align:center; color:#94a3b8;">Siyahı boşdur</div>`}<div class="es-total-row"><div>CƏMİ</div><div id="esTotSales">${formatPlainMoney(totS)}</div><div id="esTotExp">${formatPlainMoney(totE)}</div><div id="esTotNet" style="color:${totNetColor};">${formatPlainMoney(totNet)}</div></div></div><div class="es-save-bar"><button class="btn btn-save" onclick="saveExtraSalesDay()">💾 Yadda saxla</button><button class="btn btn-cancel" style="flex:0.45;" onclick="exportExtraSalesCSV()">📥 Excel</button></div>`;
+  }
+  function renderExtraSalesReportView(topControls) {
+    const { from, to } = getEsPeriodDates();
+    const pills = `<div class="period-pills"><button class="p-pill ${esReportPeriod==='day'?'active':''}" onclick="setEsReportPeriod('day')">Bu gün</button><button class="p-pill ${esReportPeriod==='month'?'active':''}" onclick="setEsReportPeriod('month')">Bu ay</button><button class="p-pill ${esReportPeriod==='1m'?'active':''}" onclick="setEsReportPeriod('1m')">Son 1 ay</button><button class="p-pill ${esReportPeriod==='custom'?'active':''}" onclick="setEsReportPeriod('custom')">📅 Tarix seç</button></div>${esReportPeriod==='custom'?`<div class="custom-range-box"><div class="field"><label>Başlanğıc</label><input type="date" id="esFromDate" value="${esReportFrom}" /></div><div class="field"><label>Bitiş</label><input type="date" id="esToDate" value="${esReportTo}" /></div><button class="btn btn-save btn-sm" style="height:36px;" onclick="applyEsCustomRange()">Göstər</button></div>`:''}<div class="range-banner"><span>📆 Dövr: <b>${formatDisplayDate(from)}${from!==to?' — '+formatDisplayDate(to):''}</b></span><button class="sort-btn" style="background:#dcfce7; color:#166534; border-color:#86efac;" onclick="exportExtraSalesCSV()">📥 Excel</button></div>`;
+    if (esReportLoading) { document.getElementById("mainContent").innerHTML = topControls + pills + `<div class="report-card" style="text-align:center; padding:34px; color:var(--muted); font-weight:700;">⏳ Hesablanır...</div>`; return; }
+    const src = esReportData || {}, items = getExtraSalesItems(), catMap = {}, dayList = [];
+    items.forEach(it => catMap[it.id] = { id:it.id, name:it.name, sales:0, expense:0, net:0 });
+    let grandSales = 0, grandExpense = 0;
+    Object.entries(src).forEach(([dt, dayObj]) => {
+      if (!dayObj || typeof dayObj !== "object") return;
+      let dS = 0, dE = 0;
+      Object.entries(dayObj).forEach(([id, r]) => {
+        if (!r) return; const s = Number(r.sales)||0, e = Number(r.expense)||0; if (s===0 && e===0) return;
+        const cfg = items.find(x => x.id === id); if (!catMap[id]) catMap[id] = { id, name:cfg?cfg.name:(r.name||id), sales:0, expense:0, net:0 };
+        catMap[id].sales += s; catMap[id].expense += e; catMap[id].net += (s-e); dS += s; dE += e;
+      });
+      if (dS!==0 || dE!==0) { grandSales += dS; grandExpense += dE; dayList.push({ date:dt, sales:dS, expense:dE, net:dS-dE }); }
+    });
+    dayList.sort((a,b) => b.date.localeCompare(a.date));
+    const grandNet = grandSales - grandExpense, catArr = Object.values(catMap).sort((a,b) => b.net-a.net || b.sales-a.sales);
+    document.getElementById("mainContent").innerHTML = topControls + pills + `<div class="report-total"><div class="rt-box"><div class="rt-lbl">Ümumi Satış</div><div class="rt-val" style="color:var(--gold);">${formatPlainMoney(grandSales)}</div></div><div class="rt-box"><div class="rt-lbl">Ümumi Xərc</div><div class="rt-val" style="color:#fca5a5;">${formatPlainMoney(grandExpense)}</div></div><div class="rt-box" style="grid-column:1 / -1;"><div class="rt-lbl">Xalis Mədaxil (Satış - Xərc)</div><div class="rt-val" style="color:${grandNet>=0?'#4ade80':'#fca5a5'}; font-size:22px;">${formatPlainMoney(grandNet)}</div></div></div><div class="report-card"><div class="report-title" style="margin-bottom:8px;">💼 KATEQORİYALAR ÜZRƏ</div>${catArr.map(c => `<div class="stat-item-row"><div class="stat-item-top"><b>${escHtml(c.name)}</b><b style="color:${c.net>0?'#16a34a':(c.net<0?'#dc2626':'#64748b')};">${formatPlainMoney(c.net)}</b></div><div class="stat-item-sub"><span>Satış: <b>${formatPlainMoney(c.sales)}</b></span><span>Xərc: <b>${formatPlainMoney(c.expense)}</b></span></div></div>`).join("")}</div><div class="report-card"><div class="report-title" style="margin-bottom:6px;">📅 GÜNLƏR ÜZRƏ (${dayList.length} gün)</div>${dayList.length ? dayList.map(d => `<div class="report-row" style="cursor:pointer;" onclick="jumpToExtraSalesDate('${d.date}')"><span><b>${formatDisplayDate(d.date)}</b><div style="font-size:10.5px; color:var(--muted);">Satış: ${formatPlainMoney(d.sales)} • Xərc: ${formatPlainMoney(d.expense)}</div></span><b style="color:${d.net>=0?'#16a34a':'#dc2626'};">${formatPlainMoney(d.net)} ↗</b></div>`).join("") : `<div style="text-align:center; padding:18px; color:#94a3b8; font-size:13px;">Bu dövr üçün qeyd yoxdur</div>`}</div>`;
+  }
+  function renderExtraSalesItemsEditorBody(ctx) {
+    const items = getExtraSalesItems();
+    let html = `<div class="add-bar" style="margin-bottom:10px;"><input type="text" id="newEsItemInput_${ctx}" placeholder="Yeni xidmət adı (məs: Tort, Şar)..." onkeydown="if(event.key==='Enter') addExtraSalesItem('${ctx}')" /><button class="btn btn-save btn-sm" onclick="addExtraSalesItem('${ctx}')">+ Əlavə et</button></div>`;
+    items.forEach((it, i) => {
+      html += editingEsItemIdx === i
+        ? `<div class="setting-row" style="border:2px solid var(--navy);"><div style="display:flex; gap:6px;"><input type="text" id="editEsItemInput_${ctx}_${i}" value="${escHtml(it.name)}" style="flex:1; padding:8px; border:1px solid var(--navy); border-radius:8px; font-size:13px;" onkeydown="if(event.key==='Enter') saveExtraSalesItemEdit('${ctx}',${i})" /><button class="btn btn-save btn-sm" onclick="saveExtraSalesItemEdit('${ctx}',${i})">Saxla</button><button class="btn btn-cancel btn-sm" onclick="editingEsItemIdx=null; refreshAfterEsConfig()">Ləğv</button></div></div>`
+        : `<div class="setting-row" style="padding:9px 10px; margin-bottom:6px;"><div class="setting-top"><div style="display:flex; align-items:center; gap:8px;"><span class="es-cat-cell" style="padding:4px 9px; font-size:12px;">${escHtml(it.name)}</span></div><div style="display:flex; gap:4px; align-items:center;" id="esAct_${ctx}_${i}">${i>0?`<button class="icon-btn" onclick="moveExtraSalesItem(${i},-1)">↑</button>`:''}${i<items.length-1?`<button class="icon-btn" onclick="moveExtraSalesItem(${i},1)">↓</button>`:''}<button class="icon-btn" onclick="editingEsItemIdx=${i}; refreshAfterEsConfig()">✏️</button><button class="icon-btn del" onclick="askDelItem('esAct_${ctx}_${i}','esConf_${ctx}_${i}')">🗑️</button></div><div style="display:none; gap:6px;" id="esConf_${ctx}_${i}"><button class="btn btn-cancel btn-sm" onclick="cancelDelItem('esAct_${ctx}_${i}','esConf_${ctx}_${i}')">Xeyr</button><button class="btn btn-del-confirm btn-sm" onclick="deleteExtraSalesItem(${i})">Sil</button></div></div></div>`;
+    });
+    return html;
+  }
+  function refreshAfterEsConfig() { if (currentTab==="settings") renderSettings(); else if (currentTab==="extra_sales") renderExtraSalesScreen(); }
+  function addExtraSalesItem(ctx) { if (!isRufet()) return; const inp=document.getElementById(`newEsItemInput_${ctx}`), v=inp?inp.value.trim():""; if(!v) return; const list=[...getExtraSalesItems(),{id:"es_"+Date.now(),name:v}]; saveExtraSalesItems(list); if(!extraSalesDirty) extraSalesDraft=null; else if(extraSalesDraft) extraSalesDraft[list[list.length-1].id]={name:v,sales:"",expense:"",deleted:false}; writeAuditLog("cfg",`💰 Əlavə satış kateqoriyası əlavə edildi: ${v}`); showToast(`${v} əlavə olundu!`); refreshAfterEsConfig(); }
+  function saveExtraSalesItemEdit(ctx, i) { if (!isRufet()) return; const inp=document.getElementById(`editEsItemInput_${ctx}_${i}`), v=inp?inp.value.trim():""; if(!v) return; const list=[...getExtraSalesItems()], old=list[i].name; list[i]={...list[i],name:v}; saveExtraSalesItems(list); if(extraSalesDraft&&extraSalesDraft[list[i].id]) extraSalesDraft[list[i].id].name=v; editingEsItemIdx=null; writeAuditLog("cfg",`💰 Əlavə satış adı dəyişdi: ${old} → ${v}`); showToast("Yeniləndi!"); refreshAfterEsConfig(); }
+  function moveExtraSalesItem(i, dir) { if (!isRufet()) return; const list=[...getExtraSalesItems()], j=i+dir; if(j<0||j>=list.length) return; const tmp=list[i]; list[i]=list[j]; list[j]=tmp; saveExtraSalesItems(list); if(!extraSalesDirty) extraSalesDraft=null; refreshAfterEsConfig(); }
+  function deleteExtraSalesItem(i) { if (!isRufet()) return; const list=[...getExtraSalesItems()], removed=list[i]; list.splice(i,1); saveExtraSalesItems(list); if(!extraSalesDirty) extraSalesDraft=null; editingEsItemIdx=null; writeAuditLog("del",`💰 Əlavə satış kateqoriyası silindi: ${removed?.name||""}`); showToast("Silindi!"); refreshAfterEsConfig(); }
+
   function renderCabinets(cabs, resData, hasSpecialTariff) {
-    const q = document.getElementById("searchInput").value.trim().toLowerCase();
-    let html = "";
+    const q = document.getElementById("searchInput").value.trim().toLowerCase(); let html = "";
     cabs.forEach(cab => {
       const r1 = resData[`kabinet_${cab.id}_1`], r2 = cab.shifts===2 ? resData[`kabinet_${cab.id}_2`] : null;
       const hasAny = Boolean(r1?.name || r2?.name), hasFree = Boolean(!r1?.name || (cab.shifts===2 && !r2?.name));
-      if (currentFilter==="free" && !hasFree) return;
-      if (currentFilter==="booked" && !hasAny) return;
+      if (currentFilter==="free" && !hasFree) return; if (currentFilter==="booked" && !hasAny) return;
       if (q && !`${cab.name} ${r1?.name||""} ${r1?.phone||""} ${formatFlagNames(r1?.flags)} ${r2?.name||""} ${r2?.phone||""} ${formatFlagNames(r2?.flags)}`.toLowerCase().includes(q)) return;
       const depVal = getCabinetDepositForDate(cab, datePicker.value);
       html += `<div class="cab-card"><div class="cab-head"><div><div class="cab-title">${escHtml(cab.name)}</div><div class="cab-meta"><span class="meta-tag">👥 Max ${cab.max} nəfər</span><span class="meta-tag ${hasSpecialTariff?'special':'gold'}">💳 Depozit: ${formatMoney(depVal)}</span></div></div><span class="smen-badge">${cab.shifts===2?"2 smen":"1 smen"}</span></div><div class="shifts-grid ${cab.shifts===1?"single":""}">${renderCabShiftBox(cab,1,r1,cab.shifts===1?"Tam gün":"☀️ 17:00-a qədər",cab.s1)}${cab.shifts===2?renderCabShiftBox(cab,2,r2,"🌙 18:00-dan",cab.s2):""}</div></div>`;
@@ -962,53 +897,32 @@
   }
   function renderCabShiftBox(cab, shiftNum, res, label, defaultTime) {
     const cls = res?.name ? (res.status === "confirmed" ? "confirmed" : "pending") : "";
-    if (res?.name) {
-      const cStyle = getResCardStyle(res);
-      const stDot = cStyle ? (res.status==="confirmed"?"🟢 ":"🟡 ") : "";
-      return `<div class="shift-box ${cls}" style="${cStyle}" onclick="openSheet('kabinet','${escHtml(cab.id)}',${shiftNum})"><div class="shift-time">${stDot}${label}</div><div class="shift-guest">${escHtml(res.name)}</div><div class="shift-info"><span>👥 ${res.guests||0} nəfər</span><span>${res.beh?res.beh+"₼ • ":""}${escHtml(res.staff||"")}</span></div>${renderFlagsBadgesHtml(res)}</div>`;
-    }
+    if (res?.name) { const cStyle = getResCardStyle(res), stDot = cStyle ? (res.status==="confirmed"?"🟢 ":"🟡 ") : ""; return `<div class="shift-box ${cls}" style="${cStyle}" onclick="openSheet('kabinet','${escHtml(cab.id)}',${shiftNum})"><div class="shift-time">${stDot}${label}</div><div class="shift-guest">${escHtml(res.name)}</div><div class="shift-info"><span>👥 ${res.guests||0} nəfər</span><span>${res.beh?res.beh+"₼ • ":""}${escHtml(res.staff||"")}</span></div>${renderFlagsBadgesHtml(res)}</div>`; }
     return `<div class="shift-box" onclick="openSheet('kabinet','${escHtml(cab.id)}',${shiftNum})"><div class="shift-time">${label}</div><div class="shift-empty">${hasPerm("res_create")?"+ Rezerv yaz":"Boşdur"}</div><div class="shift-info" style="color:#94a3b8;">🕒 ${escHtml(defaultTime)}</div></div>`;
   }
   function renderZalGrid(section, list, resData, defaultTime) {
-    const q = document.getElementById("searchInput").value.trim().toLowerCase();
-    let html = `<div class="zal-grid">`, count = 0;
+    const q = document.getElementById("searchInput").value.trim().toLowerCase(); let html = `<div class="zal-grid">`, count = 0;
     list.forEach(zal => {
-      const res = resData[`${section}_${zal.id}`];
-      const owner = (!res?.name) ? getMergedOwner(section, zal.id, resData) : null;
-      const isBooked = Boolean(res?.name || owner);
-      if (currentFilter==="free" && isBooked) return;
-      if (currentFilter==="booked" && !isBooked) return;
-      const activeRes = res?.name ? res : (owner ? owner.res : null);
-      const mergedNames = res?.name ? formatMergedNames(section, res.mergedIds) : "";
+      const res = resData[`${section}_${zal.id}`], owner = (!res?.name) ? getMergedOwner(section, zal.id, resData) : null, isBooked = Boolean(res?.name || owner);
+      if (currentFilter==="free" && isBooked) return; if (currentFilter==="booked" && !isBooked) return;
+      const activeRes = res?.name ? res : (owner ? owner.res : null), mergedNames = res?.name ? formatMergedNames(section, res.mergedIds) : "";
       if (q && !`${zal.name} ${activeRes?.name||""} ${activeRes?.phone||""} ${activeRes?.staff||""} ${formatFlagNames(activeRes?.flags)} ${mergedNames} ${owner?.ownerName||""}`.toLowerCase().includes(q)) return;
       count++;
       if (res?.name) {
-        const cls = res.status === "confirmed" ? "confirmed" : "pending";
-        const cStyle = getResCardStyle(res);
-        const stDot = cStyle ? (res.status==="confirmed"?"🟢 ":"🟡 ") : "";
-        const mCnt = Array.isArray(res.mergedIds) ? res.mergedIds.length : 0;
+        const cls = res.status === "confirmed" ? "confirmed" : "pending", cStyle = getResCardStyle(res), stDot = cStyle ? (res.status==="confirmed"?"🟢 ":"🟡 ") : "", mCnt = Array.isArray(res.mergedIds) ? res.mergedIds.length : 0;
         html += `<div class="zal-tile ${cls}" style="${cStyle}" onclick="openSheet('${section}','${escHtml(zal.id)}',0)"><div class="zal-top"><span class="zal-num">${escHtml(zal.name)}${mCnt?`<span class="zal-merge-tag">+${mCnt}</span>`:''}</span><span class="zal-time">${stDot}${res.time?"🕒 "+escHtml(res.time):""}</span></div><div class="zal-guest">${escHtml(res.name)}</div><div class="zal-foot"><span>👥 ${res.guests||0} nəfər</span><span>${res.beh?res.beh+"₼ • ":""}${escHtml(res.staff||"")}</span></div>${renderFlagsBadgesHtml(res)}${mCnt?`<div class="zal-merge-list">🔗 + ${escHtml(mergedNames)}</div>`:""}${res.note?`<div class="zal-note">${escHtml(res.note)}</div>`:""}</div>`;
       } else if (owner) {
-        const cls = owner.res.status === "confirmed" ? "confirmed" : "pending";
-        const cStyle = getResCardStyle(owner.res);
+        const cls = owner.res.status === "confirmed" ? "confirmed" : "pending", cStyle = getResCardStyle(owner.res);
         html += `<div class="zal-tile ${cls} merged-child" style="${cStyle}" onclick="openSheet('${section}','${escHtml(owner.ownerId)}',0)"><div class="zal-top"><span class="zal-num">${escHtml(zal.name)}</span><span class="zal-time">🔗 ${escHtml(owner.ownerName)}</span></div><div class="zal-guest">${escHtml(owner.res.name)}</div><div class="zal-foot"><span>Birləşmiş masa</span><span>👥 ${owner.res.guests||0}</span></div>${renderFlagsBadgesHtml(owner.res)}</div>`;
-      } else {
-        html += `<div class="zal-tile" onclick="openSheet('${section}','${escHtml(zal.id)}',0)"><div class="zal-top"><span class="zal-num">${escHtml(zal.name)}</span><span class="zal-time" style="color:#94a3b8;">Boş</span></div><div class="zal-empty">${hasPerm("res_create")?"+ Rezerv yaz":"Boşdur"}</div><div class="zal-foot" style="color:#94a3b8;"><span>${defaultTime}</span></div></div>`;
-      }
+      } else html += `<div class="zal-tile" onclick="openSheet('${section}','${escHtml(zal.id)}',0)"><div class="zal-top"><span class="zal-num">${escHtml(zal.name)}</span><span class="zal-time" style="color:#94a3b8;">Boş</span></div><div class="zal-empty">${hasPerm("res_create")?"+ Rezerv yaz":"Boşdur"}</div><div class="zal-foot" style="color:#94a3b8;"><span>${defaultTime}</span></div></div>`;
     });
     document.getElementById("mainContent").innerHTML = count ? html + `</div>` : `<div style="text-align:center; padding:40px; color:#94a3b8;">Heç nə tapılmadı</div>`;
   }
 
   function renderLogsScreen() {
     if (!isRufet()) return;
-    const actors = Array.from(new Set(cloudLogs.map(l => l.actor).filter(Boolean)));
-    const q = logSearchQuery.trim().toLowerCase();
-    const filtered = cloudLogs.filter(l => {
-      if (logFilterCat !== "all" && l.category !== logFilterCat) return false;
-      if (logFilterActor !== "all" && l.actor !== logFilterActor) return false;
-      if (q && !`${l.actor||""} ${l.switchedFrom||""} ${l.action||""} ${l.detail||""} ${l.device||""} ${l.date||""}`.toLowerCase().includes(q)) return false;
-      return true;
-    });
+    const actors = Array.from(new Set(cloudLogs.map(l => l.actor).filter(Boolean))), q = logSearchQuery.trim().toLowerCase();
+    const filtered = cloudLogs.filter(l => (logFilterCat==="all"||l.category===logFilterCat) && (logFilterActor==="all"||l.actor===logFilterActor) && (!q || `${l.actor||""} ${l.switchedFrom||""} ${l.action||""} ${l.detail||""} ${l.device||""} ${l.date||""}`.toLowerCase().includes(q)));
     const catPills = [{id:"all",lbl:`Hamısı (${cloudLogs.length})`},{id:"auth",lbl:"🔀 Sessiya / PIN"},{id:"res",lbl:"📝 Rezervlər"},{id:"del",lbl:"🗑️ Silmələr"},{id:"cfg",lbl:"⚙️ Nastroyka"}];
     let html = `<div class="report-card" style="padding:10px 12px; margin-bottom:10px;"><div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;"><b style="font-size:13px; color:var(--navy);">📜 Bütün Əməliyyat Tarixçəsi</b><span style="font-size:11px; font-weight:700; color:var(--muted);">Son ${cloudLogs.length} qeyd</span></div><input type="text" class="search-box" style="margin-bottom:8px;" placeholder="🔍 Menecer, qonaq, cihaz və ya əməliyyat axtar..." value="${escHtml(logSearchQuery)}" oninput="logSearchQuery=this.value; renderLogsScreen()" /><div style="display:flex; gap:6px; align-items:center; margin-bottom:6px;"><select style="flex:1; padding:7px 9px; border:1px solid var(--border); border-radius:9px; font-size:12px; font-weight:700; background:#f8fafc;" onchange="logFilterActor=this.value; renderLogsScreen()"><option value="all">👤 Bütün menecerlər</option>${actors.map(a=>`<option value="${escHtml(a)}" ${logFilterActor===a?'selected':''}>${escHtml(a)}</option>`).join("")}</select><button class="sort-btn" onclick="logFilterCat='all'; logFilterActor='all'; logSearchQuery=''; renderLogsScreen()">Sıfırla</button></div><div class="filter-pills" style="padding-bottom:2px;">${catPills.map(c=>`<button class="pill ${logFilterCat===c.id?'active':''}" onclick="logFilterCat='${c.id}'; renderLogsScreen()">${c.lbl}</button>`).join("")}</div></div>`;
     if (!filtered.length) html += `<div class="report-card" style="text-align:center; padding:32px; color:#94a3b8; font-weight:700;">Uyğun log tapılmadı</div>`;
@@ -1020,10 +934,7 @@
     document.getElementById("mainContent").innerHTML = html;
   }
 
-  function updateChatBadge() {
-    const u = cloudChat.filter(m => m.ts > lastChatSeenTs && m.sender !== currentManager).length, b = document.getElementById("chatBadge");
-    if (u > 0) { b.textContent = u > 9 ? "9+" : u; b.style.display = "inline-block"; } else b.style.display = "none";
-  }
+  function updateChatBadge() { const u = cloudChat.filter(m => m.ts > lastChatSeenTs && m.sender !== currentManager).length, b = document.getElementById("chatBadge"); if (u > 0) { b.textContent = u > 9 ? "9+" : u; b.style.display = "inline-block"; } else b.style.display = "none"; }
   function markChatSeen() { lastChatSeenTs = Date.now(); safeSetLocal("elpiano_chat_seen", String(lastChatSeenTs)); document.getElementById("chatBadge").style.display = "none"; }
   function renderChatScreen() {
     const canWrite = hasPerm("chat_write"), canClear = hasPerm("chat_clear");
@@ -1032,21 +943,12 @@
   }
   function askClearChat() { document.getElementById("chatClearBtn").style.display="none"; document.getElementById("chatClearConfirm").style.display="flex"; }
   function cancelClearChat() { document.getElementById("chatClearBtn").style.display="inline-block"; document.getElementById("chatClearConfirm").style.display="none"; }
-  function confirmClearChat() {
-    if (!hasPerm("chat_clear")) return;
-    cloudChat=[]; if (db) db.ref(`${ROOT_PATH}/chat`).remove();
-    writeAuditLog("del", "🧹 Menecer chatı sıfırlandı", "Bütün chat mesajları silindi");
-    cancelClearChat(); renderChatMessages(); showToast("Chat sıfırlandı!");
-  }
+  function confirmClearChat() { if (!hasPerm("chat_clear")) return; cloudChat=[]; if (db) db.ref(`${ROOT_PATH}/chat`).remove(); writeAuditLog("del", "🧹 Menecer chatı sıfırlandı", "Bütün chat mesajları silindi"); cancelClearChat(); renderChatMessages(); showToast("Chat sıfırlandı!"); }
   function renderChatMessages() {
     const box = document.getElementById("chatMessagesBox"); if (!box) return;
     if (!cloudChat.length) { box.innerHTML = `<div style="text-align:center; color:#64748b; font-size:13px; margin:auto;">Hələ mesaj yoxdur!</div>`; return; }
     const canDelMsg = hasPerm("chat_write");
-    box.innerHTML = cloudChat.map(m => {
-      const isMine = (m.sender === currentManager), d = new Date(m.ts || Date.now());
-      const hm = `${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`, dm = `${String(d.getDate()).padStart(2,"0")}.${String(d.getMonth()+1).padStart(2,"0")}`;
-      return `<div class="msg-bubble ${isMine?'mine':'other'}">${!isMine?`<div class="msg-sender">${escHtml(m.sender)}</div>`:''}<div>${escHtml(m.text)}</div><div class="msg-meta"><span>${dm} • ${hm}</span>${(isMine&&canDelMsg)?`<span class="msg-del" onclick="deleteChatMsg('${escHtml(m.id)}')">✕</span>`:''}</div></div>`;
-    }).join("");
+    box.innerHTML = cloudChat.map(m => { const isMine = (m.sender === currentManager), d = new Date(m.ts || Date.now()), hm = `${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`, dm = `${String(d.getDate()).padStart(2,"0")}.${String(d.getMonth()+1).padStart(2,"0")}`; return `<div class="msg-bubble ${isMine?'mine':'other'}">${!isMine?`<div class="msg-sender">${escHtml(m.sender)}</div>`:''}<div>${escHtml(m.text)}</div><div class="msg-meta"><span>${dm} • ${hm}</span>${(isMine&&canDelMsg)?`<span class="msg-del" onclick="deleteChatMsg('${escHtml(m.id)}')">✕</span>`:''}</div></div>`; }).join("");
     box.scrollTop = box.scrollHeight;
   }
   function sendChatMsg() { if (!hasPerm("chat_write") || !currentManager) return; const i=document.getElementById("chatInput"), t=i.value.trim(); if (!t) return; i.value=""; if (db) db.ref(`${ROOT_PATH}/chat`).push({sender:currentManager,text:t,ts:Date.now()}); markChatSeen(); }
@@ -1066,34 +968,24 @@
     const { from, to } = getPeriodDates();
     if (!db) { reportRangeData = { [datePicker.value]:getDayReservations() }; renderReportScreen(); return; }
     reportLoading = true; renderReportScreen();
-    db.ref(`${ROOT_PATH}/reservations`).orderByKey().startAt(from).endAt(to).once("value", s => {
-      reportRangeData = s.val() || {}; reportLoading = false; if (currentTab==="report") renderReportScreen();
-    }, () => { reportLoading = false; reportRangeData = {}; if (currentTab==="report") renderReportScreen(); });
+    db.ref(`${ROOT_PATH}/reservations`).orderByKey().startAt(from).endAt(to).once("value", s => { reportRangeData = s.val() || {}; reportLoading = false; if (currentTab==="report") renderReportScreen(); }, () => { reportLoading = false; reportRangeData = {}; if (currentTab==="report") renderReportScreen(); });
   }
-
   function aggregateReportData(dataByDate) {
-    const cabs = getCabinetsConfig();
-    const zalDay = reportPeriod==="day" ? getEffectiveZalList("day", datePicker.value) : getEffectiveZalList("day", "2026-11-21");
-    const zalNight = reportPeriod==="day" ? getEffectiveZalList("night", datePicker.value) : getEffectiveZalList("night", "2026-11-21");
+    const cabs = getCabinetsConfig(), zalDay = reportPeriod==="day" ? getEffectiveZalList("day", datePicker.value) : getEffectiveZalList("day", "2026-11-21"), zalNight = reportPeriod==="day" ? getEffectiveZalList("night", datePicker.value) : getEffectiveZalList("night", "2026-11-21");
     const cabMap={}, zalDayMap={}, zalNightMap={}, staffMap={}, dayMap={};
     cabs.forEach(c => cabMap[c.id]={id:c.id,name:c.name,max:c.max,count:0,dayCount:0,nightCount:0,guests:0,beh:0,depositSum:0});
     zalDay.forEach(z => zalDayMap[z.id]={id:z.id,name:z.name,count:0,mergedCount:0,guests:0,beh:0});
     zalNight.forEach(z => zalNightMap[z.id]={id:z.id,name:z.name,count:0,mergedCount:0,guests:0,beh:0});
     const summary = { totalRes:0, totalGuests:0, totalBeh:0, totalDeposit:0, confirmed:0, pending:0, kabDayRes:0, kabDayGuests:0, kabDayBeh:0, kabNightRes:0, kabNightGuests:0, kabNightBeh:0, zalDayRes:0, zalDayGuests:0, zalDayBeh:0, zalNightRes:0, zalNightGuests:0, zalNightBeh:0 };
-
     Object.entries(dataByDate || {}).forEach(([dateKey, dayObj]) => {
       if (!dayObj || typeof dayObj !== "object") return;
       Object.entries(dayObj).forEach(([resKey, r]) => {
-        if (!r || !r.name) return;
-        const g = Number(r.guests)||0, b = Number(r.beh)||0;
-        summary.totalRes++; summary.totalGuests += g; summary.totalBeh += b;
-        r.status==="confirmed" ? summary.confirmed++ : summary.pending++;
+        if (!r || !r.name) return; const g = Number(r.guests)||0, b = Number(r.beh)||0;
+        summary.totalRes++; summary.totalGuests += g; summary.totalBeh += b; r.status==="confirmed" ? summary.confirmed++ : summary.pending++;
         if (!dayMap[dateKey]) dayMap[dateKey] = { date:dateKey, count:0, guests:0, beh:0 };
         dayMap[dateKey].count++; dayMap[dateKey].guests += g; dayMap[dateKey].beh += b;
-        const mgr = r.staff || "Qeyd olunmayıb";
-        if (!staffMap[mgr]) staffMap[mgr] = { name:mgr, count:0, guests:0, beh:0 };
+        const mgr = r.staff || "Qeyd olunmayıb"; if (!staffMap[mgr]) staffMap[mgr] = { name:mgr, count:0, guests:0, beh:0 };
         staffMap[mgr].count++; staffMap[mgr].guests += g; staffMap[mgr].beh += b;
-
         if (resKey.startsWith("kabinet_")) {
           const rest = resKey.slice(8), idx = rest.lastIndexOf("_"), cabId = idx>0?rest.slice(0,idx):rest, shift = idx>0?rest.slice(idx+1):"1";
           if (!cabMap[cabId]) cabMap[cabId] = { id:cabId, name:cabId+" (köhnə)", max:"-", count:0, dayCount:0, nightCount:0, guests:0, beh:0, depositSum:0 };
@@ -1104,33 +996,25 @@
         } else if (resKey.startsWith("zal_day_")) {
           const zId = resKey.slice(8); if (!zalDayMap[zId]) zalDayMap[zId] = { id:zId, name:zId, count:0, mergedCount:0, guests:0, beh:0 };
           zalDayMap[zId].count++; zalDayMap[zId].guests += g; zalDayMap[zId].beh += b;
-          if (Array.isArray(r.mergedIds)) r.mergedIds.forEach(mId => {
-            if (!zalDayMap[mId]) zalDayMap[mId] = { id:mId, name:mId, count:0, mergedCount:0, guests:0, beh:0 };
-            zalDayMap[mId].count++; zalDayMap[mId].mergedCount++;
-          });
+          if (Array.isArray(r.mergedIds)) r.mergedIds.forEach(mId => { if (!zalDayMap[mId]) zalDayMap[mId] = { id:mId, name:mId, count:0, mergedCount:0, guests:0, beh:0 }; zalDayMap[mId].count++; zalDayMap[mId].mergedCount++; });
           summary.zalDayRes++; summary.zalDayGuests += g; summary.zalDayBeh += b;
         } else if (resKey.startsWith("zal_night_")) {
           const zId = resKey.slice(10); if (!zalNightMap[zId]) zalNightMap[zId] = { id:zId, name:zId, count:0, mergedCount:0, guests:0, beh:0 };
           zalNightMap[zId].count++; zalNightMap[zId].guests += g; zalNightMap[zId].beh += b;
-          if (Array.isArray(r.mergedIds)) r.mergedIds.forEach(mId => {
-            if (!zalNightMap[mId]) zalNightMap[mId] = { id:mId, name:mId, count:0, mergedCount:0, guests:0, beh:0 };
-            zalNightMap[mId].count++; zalNightMap[mId].mergedCount++;
-          });
+          if (Array.isArray(r.mergedIds)) r.mergedIds.forEach(mId => { if (!zalNightMap[mId]) zalNightMap[mId] = { id:mId, name:mId, count:0, mergedCount:0, guests:0, beh:0 }; zalNightMap[mId].count++; zalNightMap[mId].mergedCount++; });
           summary.zalNightRes++; summary.zalNightGuests += g; summary.zalNightBeh += b;
         }
       });
     });
     return { summary, cabList:Object.values(cabMap), zalDayList:Object.values(zalDayMap), zalNightList:Object.values(zalNightMap), staffList:Object.values(staffMap).sort((a,b)=>b.count-a.count||b.guests-a.guests), dayList:Object.values(dayMap).sort((a,b)=>b.date.localeCompare(a.date)) };
   }
-
   function exportReportCSV() {
     if (!hasPerm("excel")) { showToast("⚠️ Excel yükləmə icazəniz yoxdur"); return; }
     const { from, to } = getPeriodDates(), sourceData = reportPeriod==="day" ? {[datePicker.value]:getDayReservations()} : (reportRangeData||{}), cabs = getCabinetsConfig();
     let csv = "\uFEFFTarix,Bolme,Yer,Qonaq,Say,Vaxt,Telefon,BEH,Menecer,Status,Isareler,Qeyd\n";
     Object.keys(sourceData).sort().forEach(d => {
       Object.entries(sourceData[d]||{}).forEach(([k, r]) => {
-        if (!r || !r.name) return;
-        let sec="Zal", place=k;
+        if (!r || !r.name) return; let sec="Zal", place=k;
         if (k.startsWith("kabinet_")) { sec="Kabinet"; const rest=k.slice(8), idx=rest.lastIndexOf("_"), cid=idx>0?rest.slice(0,idx):rest, sh=idx>0?rest.slice(idx+1):"1", co=cabs.find(x=>x.id===cid); place=(co?co.name:cid)+(sh==="1"?" (Seher)":" (Axsam)"); }
         else if (k.startsWith("zal_day_")) { sec="Zal Seher"; place=getZalNameById("zal_day",k.slice(8),d)+(Array.isArray(r.mergedIds)&&r.mergedIds.length?" (+ "+formatMergedNames("zal_day",r.mergedIds,d)+")":""); }
         else if (k.startsWith("zal_night_")) { sec="Sou Proqram"; place=getZalNameById("zal_night",k.slice(10),d)+(Array.isArray(r.mergedIds)&&r.mergedIds.length?" (+ "+formatMergedNames("zal_night",r.mergedIds,d)+")":""); }
@@ -1138,58 +1022,31 @@
       });
     });
     const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8;"})); a.download=`elpiano_${from}_${to}.csv`; a.click();
-    writeAuditLog("cfg", "📥 Excel (CSV) hesabat yükləndi", `Dövr: ${from} — ${to}`);
-    showToast("Excel (CSV) yükləndi!");
+    writeAuditLog("cfg", "📥 Excel (CSV) hesabat yükləndi", `Dövr: ${from} — ${to}`); showToast("Excel (CSV) yükləndi!");
   }
-
   function downloadFullBackupJSON() {
     if (!db || !hasPerm("backup")) return; showToast("Yedək hazırlanır...");
-    db.ref(ROOT_PATH).once("value", s => {
-      const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([JSON.stringify(s.val()||{},null,2)],{type:"application/json"}));
-      a.download=`elpiano_tam_yedek_${todayStr}.json`; a.click();
-      writeAuditLog("cfg", "💾 Tam ehtiyat nüsxə (Backup) yükləndi", `Fayl: elpiano_tam_yedek_${todayStr}.json`);
-      showToast("Tam yedək yükləndi!");
-    });
+    db.ref(ROOT_PATH).once("value", s => { const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([JSON.stringify(s.val()||{},null,2)],{type:"application/json"})); a.download=`elpiano_tam_yedek_${todayStr}.json`; a.click(); writeAuditLog("cfg", "💾 Tam ehtiyat nüsxə (Backup) yükləndi", `Fayl: elpiano_tam_yedek_${todayStr}.json`); showToast("Tam yedək yükləndi!"); });
   }
   function restoreFullBackupJSON(inp) {
-    if (!hasPerm("backup")) return;
-    const f = inp.files[0]; if (!f) return;
-    const rd = new FileReader();
-    rd.onload = e => {
-      try {
-        const p = JSON.parse(e.target.result);
-        if (!p || typeof p !== "object" || (!p.config && !p.reservations)) { showToast("⚠️ Yanlış fayl!"); return; }
-        window._pendingRestoreObj = p; document.getElementById("restorePinBox").style.display="flex"; document.getElementById("restorePinInput").value=""; document.getElementById("restorePinErr").style.display="none";
-      } catch { showToast("⚠️ Fayl oxunmadı!"); }
-    };
+    if (!hasPerm("backup")) return; const f = inp.files[0]; if (!f) return; const rd = new FileReader();
+    rd.onload = e => { try { const p = JSON.parse(e.target.result); if (!p || typeof p !== "object" || (!p.config && !p.reservations)) { showToast("⚠️ Yanlış fayl!"); return; } window._pendingRestoreObj = p; document.getElementById("restorePinBox").style.display="flex"; document.getElementById("restorePinInput").value=""; document.getElementById("restorePinErr").style.display="none"; } catch { showToast("⚠️ Fayl oxunmadı!"); } };
     rd.readAsText(f); inp.value = "";
   }
   function confirmRestoreBackup() {
     if (!hasPerm("backup")) return;
-    if (document.getElementById("restorePinInput").value.trim() !== CLEAR_PIN) {
-      document.getElementById("restorePinErr").style.display="block";
-      writeAuditLog("auth", "⚠️ Yedək bərpası üçün səhv PIN", "Yanlış admin PIN daxil edildi");
-      return;
-    }
-    if (db && window._pendingRestoreObj) db.ref(ROOT_PATH).set(window._pendingRestoreObj).then(() => {
-      window._pendingRestoreObj=null; document.getElementById("restorePinBox").style.display="none";
-      writeAuditLog("cfg", "♻️ Baza ehtiyat nüsxədən bərpa edildi", "Bütün məlumatlar JSON faylı ilə əvəzləndi");
-      showToast("✅ Bərpa edildi!"); renderApp();
-    });
+    if (document.getElementById("restorePinInput").value.trim() !== CLEAR_PIN) { document.getElementById("restorePinErr").style.display="block"; writeAuditLog("auth", "⚠️ Yedək bərpası üçün səhv PIN", "Yanlış admin PIN daxil edildi"); return; }
+    if (db && window._pendingRestoreObj) db.ref(ROOT_PATH).set(window._pendingRestoreObj).then(() => { window._pendingRestoreObj=null; document.getElementById("restorePinBox").style.display="none"; writeAuditLog("cfg", "♻️ Baza ehtiyat nüsxədən bərpa edildi", "Bütün məlumatlar JSON faylı ilə əvəzləndi"); showToast("✅ Bərpa edildi!"); renderApp(); });
   }
-
   function renderReportScreen() {
     const { from, to } = getPeriodDates(), canExcel = hasPerm("excel"), canBackup = hasPerm("backup"), canClearDay = hasPerm("day_clear");
     const periodControls = `<div class="period-pills"><button class="p-pill ${reportPeriod==='day'?'active':''}" onclick="setReportPeriod('day')">Bu gün</button><button class="p-pill ${reportPeriod==='1m'?'active':''}" onclick="setReportPeriod('1m')">Son 1 ay</button><button class="p-pill ${reportPeriod==='3m'?'active':''}" onclick="setReportPeriod('3m')">Son 3 ay</button><button class="p-pill ${reportPeriod==='6m'?'active':''}" onclick="setReportPeriod('6m')">Son 6 ay</button><button class="p-pill ${reportPeriod==='custom'?'active':''}" onclick="setReportPeriod('custom')">📅 Tarix seç</button></div>${reportPeriod==='custom'?`<div class="custom-range-box"><div class="field"><label>Başlanğıc</label><input type="date" id="repFromDate" value="${reportCustomFrom}" /></div><div class="field"><label>Bitiş</label><input type="date" id="repToDate" value="${reportCustomTo}" /></div><button class="btn btn-save btn-sm" style="height:36px;" onclick="applyCustomRange()">Göstər</button></div>`:''}<div class="range-banner"><span>📆 Dövr: <b>${formatDisplayDate(from)}${from!==to?' — '+formatDisplayDate(to):''}</b></span><div style="display:flex; gap:6px;">${canExcel?`<button class="sort-btn" style="background:#dcfce7; color:#166534; border-color:#86efac;" onclick="exportReportCSV()">📥 Excel</button>`:''}${reportPeriod!=='day'?`<button class="sort-btn" onclick="fetchReportRange()">🔄 Yenilə</button>`:''}</div></div>`;
     if (reportLoading) { document.getElementById("mainContent").innerHTML = periodControls + `<div class="report-card" style="text-align:center; padding:34px; color:var(--muted); font-weight:700;">⏳ Hesablanır...</div>`; return; }
-
-    const sourceData = reportPeriod==="day" ? {[datePicker.value]:getDayReservations()} : (reportRangeData||{});
-    const agg = aggregateReportData(sourceData), s = agg.summary;
+    const sourceData = reportPeriod==="day" ? {[datePicker.value]:getDayReservations()} : (reportRangeData||{}), agg = aggregateReportData(sourceData), s = agg.summary;
     const leastCabs=[...agg.cabList].sort((a,b)=>a.count-b.count||a.guests-b.guests).slice(0,5), leastZalNight=[...agg.zalNightList].sort((a,b)=>a.count-b.count||a.guests-b.guests).slice(0,5), leastZalDay=[...agg.zalDayList].sort((a,b)=>a.count-b.count||a.guests-b.guests).slice(0,5);
     const sortedCabs=[...agg.cabList].sort((a,b)=>cabSortAsc?(a.count-b.count||a.guests-b.guests):(b.count-a.count||b.guests-a.guests)), maxCabCount=Math.max(1,...sortedCabs.map(c=>c.count));
     const activeZals = reportZalTab==="night"?agg.zalNightList:agg.zalDayList, sortedZals=[...activeZals].sort((a,b)=>zalSortAsc?(a.count-b.count||a.guests-b.guests):(b.count-a.count||b.guests-a.guests)), maxZalCount=Math.max(1,...sortedZals.map(z=>z.count));
     const lowBadge = c => c===0?`<span class="zero-tag">0 rezerv</span>`:`<span class="low-tag">${c} rezerv</span>`;
-
     document.getElementById("mainContent").innerHTML = periodControls + `
       <div class="report-total"><div class="rt-box"><div class="rt-lbl">Ümumi Qonaq</div><div class="rt-val" style="color:var(--gold);">${s.totalGuests.toLocaleString("az-AZ")} nəfər</div></div><div class="rt-box"><div class="rt-lbl">Alınan Ümumi BEH</div><div class="rt-val" style="color:#4ade80;">${formatMoney(s.totalBeh)}</div></div><div class="rt-box"><div class="rt-lbl">Ümumi Rezerv</div><div class="rt-val" style="font-size:16px;">${s.totalRes} rezerv (${agg.dayList.length} gün)</div></div><div class="rt-box"><div class="rt-lbl">Statuslar</div><div class="rt-val" style="font-size:14px;">🟢 ${s.confirmed} • 🟡 ${s.pending}</div></div></div>
       <div class="report-card"><div class="report-title" style="margin-bottom:6px;">📌 BÖLMƏLƏR ÜZRƏ YEKUN</div><div class="report-row"><span>🚪 Kabinet (17:00-a qədər)</span><b>${s.kabDayRes} rez • ${s.kabDayGuests} qonaq • ${formatMoney(s.kabDayBeh)}</b></div><div class="report-row"><span>🌙 Kabinet (18:00-dan)</span><b>${s.kabNightRes} rez • ${s.kabNightGuests} qonaq • ${formatMoney(s.kabNightBeh)}</b></div><div class="report-row"><span>☀️ Zal (Səhər)</span><b>${s.zalDayRes} rez • ${s.zalDayGuests} qonaq • ${formatMoney(s.zalDayBeh)}</b></div><div class="report-row"><span>🎤 Zal (Şou Proqram)</span><b>${s.zalNightRes} rez • ${s.zalNightGuests} qonaq • ${formatMoney(s.zalNightBeh)}</b></div><div class="report-row"><span>💳 Kabinet Depozit Dəyəri</span><b>${formatMoney(s.totalDeposit)}</b></div></div>
@@ -1205,22 +1062,17 @@
   function cancelClearAll() { document.getElementById("clearAllBox").style.display="block"; document.getElementById("clearAllPinBox").style.display="none"; }
   function confirmClearAll() {
     if (!hasPerm("day_clear")) return;
-    if (document.getElementById("clearPinInput").value.trim()!==CLEAR_PIN) {
-      document.getElementById("clearPinErr").style.display="block";
-      writeAuditLog("auth", "⚠️ Günlük sıfırlama üçün səhv PIN", `Tarix: ${formatDisplayDate(datePicker.value)}`, datePicker.value);
-      return;
-    }
-    const cnt = Object.keys(cloudReservations||{}).length;
-    cloudReservations={}; if (db) db.ref(`${ROOT_PATH}/reservations/${datePicker.value}`).remove();
-    writeAuditLog("del", `🚨 Günün bütün rezervləri boşaldıldı (${cnt} ədəd)`, `Tarix: ${formatDisplayDate(datePicker.value)}`, datePicker.value);
-    showToast("Boşaldıldı!"); renderApp();
+    if (document.getElementById("clearPinInput").value.trim()!==CLEAR_PIN) { document.getElementById("clearPinErr").style.display="block"; writeAuditLog("auth", "⚠️ Günlük sıfırlama üçün səhv PIN", `Tarix: ${formatDisplayDate(datePicker.value)}`, datePicker.value); return; }
+    const cnt = Object.keys(cloudReservations||{}).length; cloudReservations={}; if (db) db.ref(`${ROOT_PATH}/reservations/${datePicker.value}`).remove();
+    writeAuditLog("del", `🚨 Günün bütün rezervləri boşaldıldı (${cnt} ədəd)`, `Tarix: ${formatDisplayDate(datePicker.value)}`, datePicker.value); showToast("Boşaldıldı!"); renderApp();
   }
 
-  function setSettingsSub(sub) { settingsSubTab=sub; editingCabIdx=editingMgrIdx=editingZalIdx=editingChipIdx=editingFlagIdx=editingTariffIdx=null; showNewCabForm=showNewTariffForm=false; renderSettings(); }
+  function setSettingsSub(sub) { settingsSubTab=sub; editingCabIdx=editingMgrIdx=editingZalIdx=editingChipIdx=editingFlagIdx=editingTariffIdx=editingEsItemIdx=null; showNewCabForm=showNewTariffForm=false; renderSettings(); }
   function renderSettings() {
     if (!isRufet()) return;
     let html = `<div class="sub-tabs">
       <button class="sub-tab ${settingsSubTab==='tariffs'?'active':''}" onclick="setSettingsSub('tariffs')">📅 Tariflər</button>
+      <button class="sub-tab ${settingsSubTab==='extra_sales'?'active':''}" onclick="setSettingsSub('extra_sales')">💰 Ə.Satış</button>
       <button class="sub-tab ${settingsSubTab==='flags'?'active':''}" onclick="setSettingsSub('flags')">☑️ İşarələr</button>
       <button class="sub-tab ${settingsSubTab==='kabinets'?'active':''}" onclick="setSettingsSub('kabinets')">🚪 Kabinet</button>
       <button class="sub-tab ${settingsSubTab==='managers'?'active':''}" onclick="setSettingsSub('managers')">👤 Menecer</button>
@@ -1229,6 +1081,7 @@
       <button class="sub-tab ${settingsSubTab==='chips'?'active':''}" onclick="setSettingsSub('chips')">🏷️ Qeydlər</button>
     </div>`;
     if (settingsSubTab==="tariffs") html += renderTariffsSettings();
+    else if (settingsSubTab==="extra_sales") html += `<p style="font-size:11.5px; color:var(--muted); margin:0 0 8px;">Əlavə satış bölməsində (yalnız Rüfət və Firudin görür) göstərilən xidmətlərin siyahısını buradan əlavə edib dəyişə bilərsiniz:</p>` + renderExtraSalesItemsEditorBody("cfg");
     else if (settingsSubTab==="flags") html += renderFlagsSettings();
     else if (settingsSubTab==="managers") html += renderManagersSettings();
     else if (settingsSubTab==="kabinets") html += renderCabinetsSettings();
@@ -1238,84 +1091,28 @@
     document.getElementById("mainContent").innerHTML = html;
   }
 
-  function renderColorSwatches(targetInputId, currentHex) {
-    return `<div class="color-presets">${FLAG_COLOR_PRESETS.map(c => `<span class="color-swatch ${String(currentHex).toLowerCase()===c?'active':''}" style="background:${c}" onclick="document.getElementById('${targetInputId}').value='${c}'; this.parentNode.querySelectorAll('.color-swatch').forEach(x=>x.classList.remove('active')); this.classList.add('active');"></span>`).join("")}<input type="color" id="${targetInputId}" value="${escHtml(currentHex||'#fbcfe8')}" style="width:34px; height:28px; padding:1px; border:1px solid var(--border); border-radius:7px; background:#fff; cursor:pointer;" /></div>`;
-  }
+  function renderColorSwatches(targetInputId, currentHex) { return `<div class="color-presets">${FLAG_COLOR_PRESETS.map(c => `<span class="color-swatch ${String(currentHex).toLowerCase()===c?'active':''}" style="background:${c}" onclick="document.getElementById('${targetInputId}').value='${c}'; this.parentNode.querySelectorAll('.color-swatch').forEach(x=>x.classList.remove('active')); this.classList.add('active');"></span>`).join("")}<input type="color" id="${targetInputId}" value="${escHtml(currentHex||'#fbcfe8')}" style="width:34px; height:28px; padding:1px; border:1px solid var(--border); border-radius:7px; background:#fff; cursor:pointer;" /></div>`; }
   function renderFlagsSettings() {
     const flags = getResFlags();
-    let html = `<p style="font-size:11.5px; color:var(--muted); margin:0 0 8px;">Rezervlərdə quş işarəsi (☑️) qoymaq üçün seçimlər yaradın və hər birinə ayrı rəng verin. Seçildikdə rezerv kartı həmin rəngdə görünəcək.</p>
-      <div class="setting-row" style="border:1.5px solid var(--navy);">
-        <b style="font-size:13px; color:var(--navy);">+ Yeni İşarə Əlavə Et</b>
-        <div style="display:flex; gap:6px; margin:8px 0;">
-          <input type="text" id="newFlagName" placeholder="Məs: Menyu var, Tort, VIP..." style="flex:1; padding:8px 10px; border:1px solid var(--border); border-radius:8px; font-size:13px;" />
-        </div>
-        <div style="margin-bottom:8px;">
-          <div style="font-size:10.5px; font-weight:700; color:var(--muted); margin-bottom:4px;">RƏNG SEÇİN:</div>
-          ${renderColorSwatches("newFlagColor", "#fbcfe8")}
-        </div>
-        <button class="btn btn-save btn-sm" style="width:100%;" onclick="addResFlag()">+ Əlavə et</button>
-      </div>`;
+    let html = `<p style="font-size:11.5px; color:var(--muted); margin:0 0 8px;">Rezervlərdə quş işarəsi (☑️) qoymaq üçün seçimlər yaradın və hər birinə ayrı rəng verin.</p><div class="setting-row" style="border:1.5px solid var(--navy);"><b style="font-size:13px; color:var(--navy);">+ Yeni İşarə Əlavə Et</b><div style="display:flex; gap:6px; margin:8px 0;"><input type="text" id="newFlagName" placeholder="Məs: Menyu var, Tort, VIP..." style="flex:1; padding:8px 10px; border:1px solid var(--border); border-radius:8px; font-size:13px;" /></div><div style="margin-bottom:8px;"><div style="font-size:10.5px; font-weight:700; color:var(--muted); margin-bottom:4px;">RƏNG SEÇİN:</div>${renderColorSwatches("newFlagColor", "#fbcfe8")}</div><button class="btn btn-save btn-sm" style="width:100%;" onclick="addResFlag()">+ Əlavə et</button></div>`;
     flags.forEach((f, i) => {
-      if (editingFlagIdx === i) {
-        html += `<div class="setting-row" style="border:2px solid var(--navy);">
-          <div class="field" style="margin-bottom:8px;"><label>İşarənin adı</label><input type="text" id="editFlagName_${i}" value="${escHtml(f.name)}" /></div>
-          <div style="margin-bottom:10px;"><div style="font-size:10.5px; font-weight:700; color:var(--muted); margin-bottom:4px;">RƏNG:</div>${renderColorSwatches("editFlagColor_"+i, f.color || "#fbcfe8")}</div>
-          <div style="display:flex; gap:8px;">
-            <button class="btn btn-cancel btn-sm" style="flex:0.4;" onclick="editingFlagIdx=null; renderSettings()">Ləğv</button>
-            <button class="btn btn-save btn-sm" style="flex:0.6;" onclick="saveResFlagEdit(${i})">Yadda saxla</button>
-          </div>
-        </div>`;
-      } else {
-        html += `<div class="setting-row"><div class="setting-top">
-          <div style="display:flex; align-items:center; gap:8px;">
-            <span style="width:22px; height:22px; border-radius:7px; background:${escHtml(f.color||'#fbcfe8')}; border:1.5px solid rgba(15,23,42,0.25); display:inline-block;"></span>
-            <div><b style="font-size:14px;">☑️ ${escHtml(f.name)}</b><div style="font-size:10.5px; color:var(--muted);">Rəng kodu: ${escHtml(f.color)}</div></div>
-          </div>
-          <div style="display:flex; gap:6px;" id="flgAct_${i}">
-            <button class="icon-btn" onclick="editingFlagIdx=${i}; renderSettings()">✏️ Düzəliş</button>
-            <button class="icon-btn del" onclick="askDelItem('flgAct_${i}','flgConf_${i}')">🗑️</button>
-          </div>
-          <div style="display:none; gap:6px;" id="flgConf_${i}">
-            <button class="btn btn-cancel btn-sm" onclick="cancelDelItem('flgAct_${i}','flgConf_${i}')">Xeyr</button>
-            <button class="btn btn-del-confirm btn-sm" onclick="deleteResFlag(${i})">Sil</button>
-          </div>
-        </div></div>`;
-      }
+      html += editingFlagIdx === i
+        ? `<div class="setting-row" style="border:2px solid var(--navy);"><div class="field" style="margin-bottom:8px;"><label>İşarənin adı</label><input type="text" id="editFlagName_${i}" value="${escHtml(f.name)}" /></div><div style="margin-bottom:10px;"><div style="font-size:10.5px; font-weight:700; color:var(--muted); margin-bottom:4px;">RƏNG:</div>${renderColorSwatches("editFlagColor_"+i, f.color || "#fbcfe8")}</div><div style="display:flex; gap:8px;"><button class="btn btn-cancel btn-sm" style="flex:0.4;" onclick="editingFlagIdx=null; renderSettings()">Ləğv</button><button class="btn btn-save btn-sm" style="flex:0.6;" onclick="saveResFlagEdit(${i})">Yadda saxla</button></div></div>`
+        : `<div class="setting-row"><div class="setting-top"><div style="display:flex; align-items:center; gap:8px;"><span style="width:22px; height:22px; border-radius:7px; background:${escHtml(f.color||'#fbcfe8')}; border:1.5px solid rgba(15,23,42,0.25); display:inline-block;"></span><div><b style="font-size:14px;">☑️ ${escHtml(f.name)}</b><div style="font-size:10.5px; color:var(--muted);">Rəng kodu: ${escHtml(f.color)}</div></div></div><div style="display:flex; gap:6px;" id="flgAct_${i}"><button class="icon-btn" onclick="editingFlagIdx=${i}; renderSettings()">✏️ Düzəliş</button><button class="icon-btn del" onclick="askDelItem('flgAct_${i}','flgConf_${i}')">🗑️</button></div><div style="display:none; gap:6px;" id="flgConf_${i}"><button class="btn btn-cancel btn-sm" onclick="cancelDelItem('flgAct_${i}','flgConf_${i}')">Xeyr</button><button class="btn btn-del-confirm btn-sm" onclick="deleteResFlag(${i})">Sil</button></div></div></div>`;
     });
     return html;
   }
-  function addResFlag() {
-    const name = document.getElementById("newFlagName").value.trim(), color = document.getElementById("newFlagColor").value || "#fbcfe8";
-    if (!name) return;
-    saveResFlags([...getResFlags(), { id:"flg_"+Date.now(), name, color }]);
-    writeAuditLog("cfg", `☑️ Yeni işarə əlavə edildi: ${name}`, `Rəng: ${color}`);
-    showToast("Əlavə olundu!"); renderApp();
-  }
-  function saveResFlagEdit(i) {
-    const name = document.getElementById(`editFlagName_${i}`).value.trim(), color = document.getElementById(`editFlagColor_${i}`).value || "#fbcfe8";
-    if (!name) return;
-    const list = [...getResFlags()], old = list[i].name;
-    list[i] = { ...list[i], name, color };
-    saveResFlags(list); editingFlagIdx = null;
-    writeAuditLog("cfg", `☑️ İşarə redaktə edildi: ${old} → ${name}`, `Rəng: ${color}`);
-    showToast("Yeniləndi!"); renderApp();
-  }
-  function deleteResFlag(i) {
-    const list = [...getResFlags()], removed = list[i];
-    list.splice(i, 1); saveResFlags(list);
-    writeAuditLog("del", `☑️ İşarə silindi: ${removed?.name||""}`);
-    showToast("Silindi!"); renderApp();
-  }
+  function addResFlag() { const name = document.getElementById("newFlagName").value.trim(), color = document.getElementById("newFlagColor").value || "#fbcfe8"; if (!name) return; saveResFlags([...getResFlags(), { id:"flg_"+Date.now(), name, color }]); writeAuditLog("cfg", `☑️ Yeni işarə əlavə edildi: ${name}`, `Rəng: ${color}`); showToast("Əlavə olundu!"); renderApp(); }
+  function saveResFlagEdit(i) { const name = document.getElementById(`editFlagName_${i}`).value.trim(), color = document.getElementById(`editFlagColor_${i}`).value || "#fbcfe8"; if (!name) return; const list = [...getResFlags()], old = list[i].name; list[i] = { ...list[i], name, color }; saveResFlags(list); editingFlagIdx = null; writeAuditLog("cfg", `☑️ İşarə redaktə edildi: ${old} → ${name}`, `Rəng: ${color}`); showToast("Yeniləndi!"); renderApp(); }
+  function deleteResFlag(i) { const list = [...getResFlags()], removed = list[i]; list.splice(i, 1); saveResFlags(list); writeAuditLog("del", `☑️ İşarə silindi: ${removed?.name||""}`); showToast("Silindi!"); renderApp(); }
 
   function renderTariffsSettings() {
     const cabs = getCabinetsConfig(), tariffs = cloudTariffs || [];
-    let html = `<p style="font-size:11.5px; color:var(--muted); margin:0 0 8px;">Xüsusi günlər (bayramlar, Dekabr 1-15, 16-31 və s.) üçün kabinetlərin depozit qiymətlərini buradan təyin edib dəyişə bilərsiniz.</p>
-      <div style="margin-bottom:10px;"><button class="btn btn-save" style="width:100%; padding:10px;" onclick="showNewTariffForm=!showNewTariffForm; renderSettings()">${showNewTariffForm?"✕ Bağla":"+ Yeni Tarix Tarifi əlavə et"}</button></div>`;
-    if (showNewTariffForm) html += `<div class="setting-row" style="border:2px solid var(--navy);"><b style="font-size:13px;">Yeni Tarix Tarifi</b><div class="edit-panel" style="border-top:none; padding-top:8px;"><div class="field full"><label>Ad / Qeyd *</label><input type="text" id="ntTitle" placeholder="Məs: Novruz 20-25 Mart • Xidmət 10%" /></div><div class="field"><label>Başlanğıc</label><input type="date" id="ntFrom" value="${todayStr}" /></div><div class="field"><label>Bitiş</label><input type="date" id="ntTo" value="${todayStr}" /></div><div class="field full"><button class="btn btn-save btn-sm" onclick="addTariff()">Yarat və Qiymətləri Yaz</button></div></div></div>`;
+    let html = `<p style="font-size:11.5px; color:var(--muted); margin:0 0 8px;">Xüsusi günlər üçün kabinetlərin depozit qiymətlərini buradan təyin edə bilərsiniz.</p><div style="margin-bottom:10px;"><button class="btn btn-save" style="width:100%; padding:10px;" onclick="showNewTariffForm=!showNewTariffForm; renderSettings()">${showNewTariffForm?"✕ Bağla":"+ Yeni Tarix Tarifi əlavə et"}</button></div>`;
+    if (showNewTariffForm) html += `<div class="setting-row" style="border:2px solid var(--navy);"><b style="font-size:13px;">Yeni Tarix Tarifi</b><div class="edit-panel" style="border-top:none; padding-top:8px;"><div class="field full"><label>Ad / Qeyd *</label><input type="text" id="ntTitle" placeholder="Məs: Novruz 20-25 Mart" /></div><div class="field"><label>Başlanğıc</label><input type="date" id="ntFrom" value="${todayStr}" /></div><div class="field"><label>Bitiş</label><input type="date" id="ntTo" value="${todayStr}" /></div><div class="field full"><button class="btn btn-save btn-sm" onclick="addTariff()">Yarat və Qiymətləri Yaz</button></div></div></div>`;
     tariffs.forEach((tr, idx) => {
       const ed = editingTariffIdx === idx;
-      html += `<div class="setting-row"><div class="setting-top"><div style="flex:1; min-width:0;"><b style="font-size:13.5px; display:block;">📅 ${escHtml(tr.title)}</b><div style="font-size:11px; color:var(--green); font-weight:700; margin-top:2px;">${formatDisplayDate(tr.from)} — ${formatDisplayDate(tr.to)}</div></div><button class="icon-btn" onclick="editingTariffIdx=${ed?'null':idx}; renderSettings()">${ed?'✕':'✏️ Düzəliş'}</button></div>
-      ${ed?`<div class="edit-panel"><div class="field full"><label>Başlıq / Qeyd</label><input type="text" id="etTitle_${idx}" value="${escHtml(tr.title)}" /></div><div class="field"><label>Başlanğıc tarix</label><input type="date" id="etFrom_${idx}" value="${tr.from}" /></div><div class="field"><label>Bitiş tarix</label><input type="date" id="etTo_${idx}" value="${tr.to}" /></div><div class="field full" style="margin-top:4px;"><label style="color:var(--navy);">Kabinet Qiymətləri (₼):</label></div>${cabs.map(c=>{const v=(tr.prices&&tr.prices[c.id]!==undefined)?tr.prices[c.id]:c.depositVal; return `<div class="field"><label>${escHtml(c.name)}</label><input type="number" id="etP_${idx}_${c.id}" value="${v}" /></div>`;}).join("")}<div class="field full" style="flex-direction:row; gap:8px; margin-top:6px;" id="trAct_${idx}"><button class="icon-btn del" onclick="askDelItem('trAct_${idx}','trConf_${idx}')">🗑️ Tarifi sil</button><button class="btn btn-save btn-sm" style="flex:1;" onclick="saveTariffEdit(${idx})">Yadda saxla</button></div><div class="field full" style="display:none; flex-direction:row; gap:8px; margin-top:6px;" id="trConf_${idx}"><button class="btn btn-cancel btn-sm" style="flex:1;" onclick="cancelDelItem('trAct_${idx}','trConf_${idx}')">Xeyr</button><button class="btn btn-del-confirm btn-sm" style="flex:1;" onclick="deleteTariff(${idx})">Bəli, Sil</button></div></div>`:''}</div>`;
+      html += `<div class="setting-row"><div class="setting-top"><div style="flex:1; min-width:0;"><b style="font-size:13.5px; display:block;">📅 ${escHtml(tr.title)}</b><div style="font-size:11px; color:var(--green); font-weight:700; margin-top:2px;">${formatDisplayDate(tr.from)} — ${formatDisplayDate(tr.to)}</div></div><button class="icon-btn" onclick="editingTariffIdx=${ed?'null':idx}; renderSettings()">${ed?'✕':'✏️ Düzəliş'}</button></div>${ed?`<div class="edit-panel"><div class="field full"><label>Başlıq / Qeyd</label><input type="text" id="etTitle_${idx}" value="${escHtml(tr.title)}" /></div><div class="field"><label>Başlanğıc</label><input type="date" id="etFrom_${idx}" value="${tr.from}" /></div><div class="field"><label>Bitiş</label><input type="date" id="etTo_${idx}" value="${tr.to}" /></div><div class="field full" style="margin-top:4px;"><label style="color:var(--navy);">Kabinet Qiymətləri (₼):</label></div>${cabs.map(c=>{const v=(tr.prices&&tr.prices[c.id]!==undefined)?tr.prices[c.id]:c.depositVal; return `<div class="field"><label>${escHtml(c.name)}</label><input type="number" id="etP_${idx}_${c.id}" value="${v}" /></div>`;}).join("")}<div class="field full" style="flex-direction:row; gap:8px; margin-top:6px;" id="trAct_${idx}"><button class="icon-btn del" onclick="askDelItem('trAct_${idx}','trConf_${idx}')">🗑️ Tarifi sil</button><button class="btn btn-save btn-sm" style="flex:1;" onclick="saveTariffEdit(${idx})">Yadda saxla</button></div><div class="field full" style="display:none; flex-direction:row; gap:8px; margin-top:6px;" id="trConf_${idx}"><button class="btn btn-cancel btn-sm" style="flex:1;" onclick="cancelDelItem('trAct_${idx}','trConf_${idx}')">Xeyr</button><button class="btn btn-del-confirm btn-sm" style="flex:1;" onclick="deleteTariff(${idx})">Bəli, Sil</button></div></div>`:''}</div>`;
     });
     return html;
   }
@@ -1323,114 +1120,38 @@
   function saveTariffEdit(idx) { const list=JSON.parse(JSON.stringify(cloudTariffs||[])), tr=list[idx], cabs=getCabinetsConfig(); const t=document.getElementById(`etTitle_${idx}`).value.trim(), f=document.getElementById(`etFrom_${idx}`).value, to=document.getElementById(`etTo_${idx}`).value; if(t) tr.title=t; if(f&&to){tr.from=f<=to?f:to; tr.to=f<=to?to:f;} tr.prices=tr.prices||{}; cabs.forEach(c=>{const inp=document.getElementById(`etP_${idx}_${c.id}`); if(inp) tr.prices[c.id]=Number(inp.value)||0;}); saveTariffsConfig(list); editingTariffIdx=null; writeAuditLog("cfg",`📅 Tarif yeniləndi: ${tr.title}`,`${formatDisplayDate(tr.from)} — ${formatDisplayDate(tr.to)}`); showToast("Tarif saxlanıldı!"); renderApp(); }
   function deleteTariff(idx) { const l=[...(cloudTariffs||[])], removed=l[idx]; l.splice(idx,1); saveTariffsConfig(l); editingTariffIdx=null; writeAuditLog("del",`📅 Tarif silindi: ${removed?.title||""}`); showToast("Tarif silindi!"); renderApp(); }
 
-  function renderPermCheckboxes(prefix, permsObj) {
-    return `<div class="perm-grid">${PERM_DEFS.map(p => `<label class="perm-item"><input type="checkbox" id="${prefix}_${p.key}" ${permsObj[p.key]?'checked':''} /><span>${p.lbl}</span></label>`).join("")}</div>`;
-  }
-  function collectPermCheckboxes(prefix) {
-    const out = {}; PERM_DEFS.forEach(p => { const el = document.getElementById(`${prefix}_${p.key}`); out[p.key] = el ? el.checked : false; }); return out;
-  }
-  function setPresetPerms(prefix, all) {
-    PERM_DEFS.forEach(p => { const el = document.getElementById(`${prefix}_${p.key}`); if (el) el.checked = all ? true : Boolean(DEFAULT_MGR_PERMS[p.key]); });
-  }
+  function renderPermCheckboxes(prefix, permsObj) { return `<div class="perm-grid">${PERM_DEFS.map(p => `<label class="perm-item"><input type="checkbox" id="${prefix}_${p.key}" ${permsObj[p.key]?'checked':''} /><span>${p.lbl}</span></label>`).join("")}</div>`; }
+  function collectPermCheckboxes(prefix) { const out = {}; PERM_DEFS.forEach(p => { const el = document.getElementById(`${prefix}_${p.key}`); out[p.key] = el ? el.checked : false; }); return out; }
+  function setPresetPerms(prefix, all) { PERM_DEFS.forEach(p => { const el = document.getElementById(`${prefix}_${p.key}`); if (el) el.checked = all ? true : Boolean(DEFAULT_MGR_PERMS[p.key]); }); }
   function formatPermSummary(perms) { return PERM_DEFS.filter(p => perms && perms[p.key]).map(p => p.lbl.split(" ")[0]).join(" "); }
 
   function renderManagersSettings() {
     const mgrs = getManagers();
-    let html = `<p style="font-size:11.5px; color:var(--muted); margin:0 0 8px;">👑 <b>Rüfət</b> baş admindir (Loglar və Nastroyka yalnız ona açıqdır). Digər menecerlərə istədiyiniz icazələri verə bilərsiniz:</p>
-      <div class="setting-row" style="border:1.5px solid var(--navy);">
-        <b style="font-size:13px; color:var(--navy);">+ Yeni Menecer Əlavə Et</b>
-        <div style="display:flex; gap:6px; margin-top:8px;">
-          <input type="text" id="newMgrInput" placeholder="Adı..." style="flex:1; padding:8px; border:1px solid var(--border); border-radius:8px; font-size:13px;" />
-          <input type="password" inputmode="numeric" maxlength="6" id="newMgrPin" placeholder="PIN (ixtiyari)" style="width:110px; padding:8px; border:1px solid var(--border); border-radius:8px; font-size:13px;" />
-        </div>
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:8px;">
-          <span style="font-size:11px; font-weight:800; color:var(--muted);">İCAZƏLƏRİ SEÇİN:</span>
-          <div style="display:flex; gap:4px;">
-            <button type="button" class="sort-btn" onclick="setPresetPerms('newP',false)">Standart</button>
-            <button type="button" class="sort-btn" onclick="setPresetPerms('newP',true)">Hamısı</button>
-          </div>
-        </div>
-        ${renderPermCheckboxes("newP", DEFAULT_MGR_PERMS)}
-        <button class="btn btn-save btn-sm" style="width:100%; margin-top:10px;" onclick="addManager()">+ Meneceri Əlavə Et</button>
-      </div>`;
-
+    let html = `<p style="font-size:11.5px; color:var(--muted); margin:0 0 8px;">👑 <b>Rüfət</b> baş admindir. Digər menecerlərə şəxsi PIN kod və icazələri buradan verə bilərsiniz:</p><div class="setting-row" style="border:1.5px solid var(--navy);"><b style="font-size:13px; color:var(--navy);">+ Yeni Menecer Əlavə Et</b><div style="display:flex; gap:6px; margin-top:8px;"><input type="text" id="newMgrInput" placeholder="Adı..." style="flex:1; padding:8px; border:1px solid var(--border); border-radius:8px; font-size:13px;" /><input type="password" inputmode="numeric" maxlength="6" id="newMgrPin" placeholder="PIN (ixtiyari)" style="width:110px; padding:8px; border:1px solid var(--border); border-radius:8px; font-size:13px;" /></div><div style="display:flex; justify-content:space-between; align-items:center; margin-top:8px;"><span style="font-size:11px; font-weight:800; color:var(--muted);">İCAZƏLƏRİ SEÇİN:</span><div style="display:flex; gap:4px;"><button type="button" class="sort-btn" onclick="setPresetPerms('newP',false)">Standart</button><button type="button" class="sort-btn" onclick="setPresetPerms('newP',true)">Hamısı</button></div></div>${renderPermCheckboxes("newP", DEFAULT_MGR_PERMS)}<button class="btn btn-save btn-sm" style="width:100%; margin-top:10px;" onclick="addManager()">+ Meneceri Əlavə Et</button></div>`;
     mgrs.forEach((m, i) => {
       const isR = m.name === RUFET_NAME, pList = PERM_DEFS.filter(p => m.perms && m.perms[p.key]);
       if (editingMgrIdx === i) {
-        html += `<div class="setting-row" style="border:2px solid var(--navy);">
-          <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
-            <input type="text" id="editMgrInput" value="${escHtml(m.name)}" ${isR?'disabled':''} style="flex:1; min-width:120px; padding:8px; border:1px solid var(--navy); border-radius:8px;" />
-            <input type="text" inputmode="numeric" maxlength="6" id="editMgrPin" value="${escHtml(m.pin)}" placeholder="PIN" style="width:95px; padding:8px; border:1px solid var(--navy); border-radius:8px;" />
-          </div>
-          ${isR ? `<div style="font-size:12px; font-weight:700; color:#92400e; background:#fef3c7; padding:8px; border-radius:8px; margin-bottom:8px;">👑 Baş Admin — Bütün icazələr, Loglar və Nastroyka daimi aktivdir.</div>`
-                : `<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;"><span style="font-size:11px; font-weight:800; color:var(--muted);">İCAZƏLƏR:</span><div style="display:flex; gap:4px;"><button type="button" class="sort-btn" onclick="setPresetPerms('edP_${i}',false)">Standart</button><button type="button" class="sort-btn" onclick="setPresetPerms('edP_${i}',true)">Hamısı</button></div></div>${renderPermCheckboxes("edP_"+i, m.perms || DEFAULT_MGR_PERMS)}`}
-          <div style="display:flex; gap:8px; margin-top:10px;">
-            <button class="btn btn-cancel btn-sm" style="flex:0.4;" onclick="editingMgrIdx=null; renderSettings()">Ləğv</button>
-            <button class="btn btn-save btn-sm" style="flex:0.6;" onclick="saveManagerEdit(${i})">Yadda saxla</button>
-          </div>
-        </div>`;
+        html += `<div class="setting-row" style="border:2px solid var(--navy);"><div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;"><input type="text" id="editMgrInput" value="${escHtml(m.name)}" ${isR?'disabled':''} style="flex:1; min-width:120px; padding:8px; border:1px solid var(--navy); border-radius:8px;" /><input type="text" inputmode="numeric" maxlength="6" id="editMgrPin" value="${escHtml(m.pin)}" placeholder="PIN" style="width:95px; padding:8px; border:1px solid var(--navy); border-radius:8px;" /></div>${isR ? `<div style="font-size:12px; font-weight:700; color:#92400e; background:#fef3c7; padding:8px; border-radius:8px; margin-bottom:8px;">👑 Baş Admin — Bütün icazələr, Loglar və Nastroyka daimi aktivdir.</div>` : `<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;"><span style="font-size:11px; font-weight:800; color:var(--muted);">İCAZƏLƏR:</span><div style="display:flex; gap:4px;"><button type="button" class="sort-btn" onclick="setPresetPerms('edP_${i}',false)">Standart</button><button type="button" class="sort-btn" onclick="setPresetPerms('edP_${i}',true)">Hamısı</button></div></div>${renderPermCheckboxes("edP_"+i, m.perms || DEFAULT_MGR_PERMS)}`}<div style="display:flex; gap:8px; margin-top:10px;"><button class="btn btn-cancel btn-sm" style="flex:0.4;" onclick="editingMgrIdx=null; renderSettings()">Ləğv</button><button class="btn btn-save btn-sm" style="flex:0.6;" onclick="saveManagerEdit(${i})">Yadda saxla</button></div></div>`;
       } else {
-        html += `<div class="setting-row"><div class="setting-top">
-          <div style="flex:1; min-width:0;">
-            <b style="font-size:14px;">${isR?'👑':(m.pin?'🔒':'👤')} ${escHtml(m.name)}</b>
-            <div style="font-size:11px; color:var(--muted);">${m.pin?'PIN kod: '+escHtml(m.pin):'PIN kod qoyulmayıb'}</div>
-            <div class="perm-badges">${isR ? `<span class="perm-badge admin">👑 Tam İcazə • Loglar • Nastroyka</span>` : (pList.length ? pList.map(p=>`<span class="perm-badge">${p.lbl}</span>`).join("") : `<span class="perm-badge">Yalnız baxış</span>`)}</div>
-          </div>
-          <div style="display:flex; gap:6px;" id="mgrActions_${i}">
-            <button class="icon-btn" onclick="editingMgrIdx=${i}; renderSettings()">✏️ Düzəliş</button>
-            ${!isR ? `<button class="icon-btn del" onclick="askDelItem('mgrActions_${i}','mgrConfirm_${i}')">🗑️</button>` : ''}
-          </div>
-          <div style="display:none; gap:6px;" id="mgrConfirm_${i}">
-            <button class="btn btn-cancel btn-sm" onclick="cancelDelItem('mgrActions_${i}','mgrConfirm_${i}')">Xeyr</button>
-            <button class="btn btn-del-confirm btn-sm" onclick="deleteManager(${i})">Sil</button>
-          </div>
-        </div></div>`;
+        html += `<div class="setting-row"><div class="setting-top"><div style="flex:1; min-width:0;"><b style="font-size:14px;">${isR?'👑':(m.pin?'🔒':'👤')} ${escHtml(m.name)}${isFirudinName(m.name)?' <span class="perm-badge admin">💰 Ə.Satış açıqdır</span>':''}</b><div style="font-size:11px; color:var(--muted);">${m.pin?'PIN kod: '+escHtml(m.pin):'PIN kod qoyulmayıb'}</div><div class="perm-badges">${isR ? `<span class="perm-badge admin">👑 Tam İcazə • Loglar • Nastroyka • Ə.Satış</span>` : (pList.length ? pList.map(p=>`<span class="perm-badge">${p.lbl}</span>`).join("") : `<span class="perm-badge">Yalnız baxış</span>`)}</div></div><div style="display:flex; gap:6px;" id="mgrActions_${i}"><button class="icon-btn" onclick="editingMgrIdx=${i}; renderSettings()">✏️ Düzəliş</button>${!isR ? `<button class="icon-btn del" onclick="askDelItem('mgrActions_${i}','mgrConfirm_${i}')">🗑️</button>` : ''}</div><div style="display:none; gap:6px;" id="mgrConfirm_${i}"><button class="btn btn-cancel btn-sm" onclick="cancelDelItem('mgrActions_${i}','mgrConfirm_${i}')">Xeyr</button><button class="btn btn-del-confirm btn-sm" onclick="deleteManager(${i})">Sil</button></div></div></div>`;
       }
     });
     return html;
   }
-  function addManager() {
-    const n=document.getElementById("newMgrInput").value.trim(), p=document.getElementById("newMgrPin").value.trim();
-    if (!n) return;
-    if (getManagers().some(m => m.name.toLowerCase() === n.toLowerCase())) { showToast("⚠️ Bu ad artıq var!"); return; }
-    const perms = collectPermCheckboxes("newP");
-    saveManagers([...getManagers(), { name:n, pin:p, perms }]);
-    writeAuditLog("cfg", `👤 Yeni menecer əlavə olundu: ${n}`, `${p?"PIN təyin edildi":"PIN-siz"} • İcazələr: ${formatPermSummary(perms)||"Yox"}`);
-    showToast("Menecer əlavə olundu!"); renderSettings();
-  }
-  function saveManagerEdit(i) {
-    const m=[...getManagers()], cur=m[i], isR=(cur.name===RUFET_NAME);
-    const n = isR ? RUFET_NAME : document.getElementById("editMgrInput").value.trim();
-    const p = document.getElementById("editMgrPin").value.trim();
-    if (!n) return;
-    if (isR && !p) { showToast("⚠️ Rüfət üçün PIN boş ola bilməz!"); return; }
-    const perms = isR ? {...FULL_PERMS} : collectPermCheckboxes("edP_"+i), oldName = cur.name;
-    m[i] = { name:n, pin:p, perms }; saveManagers(m);
-    if (currentManager === oldName && !isR) { applyIdentityUI(n); safeSetLocal("elpiano_current_manager", n); }
-    editingMgrIdx = null;
-    writeAuditLog("cfg", `👤 Menecer redaktə edildi: ${oldName} → ${n}`, `${p?"PIN var":"PIN yoxdur"} • İcazələr: ${isR?"Tam Admin":(formatPermSummary(perms)||"Yox")}`);
-    showToast("Yeniləndi!"); renderSettings();
-  }
-  function deleteManager(i) {
-    const m=[...getManagers()], removed=m[i];
-    if (!removed || removed.name === RUFET_NAME) return;
-    m.splice(i,1); saveManagers(m);
-    writeAuditLog("del", `👤 Menecer silindi: ${removed.name}`);
-    showToast("Silindi!"); renderSettings();
-  }
+  function addManager() { const n=document.getElementById("newMgrInput").value.trim(), p=document.getElementById("newMgrPin").value.trim(); if (!n) return; if (getManagers().some(m => m.name.toLowerCase() === n.toLowerCase())) { showToast("⚠️ Bu ad artıq var!"); return; } const perms = collectPermCheckboxes("newP"); saveManagers([...getManagers(), { name:n, pin:p, perms }]); writeAuditLog("cfg", `👤 Yeni menecer əlavə olundu: ${n}`, `${p?"PIN təyin edildi":"PIN-siz"} • İcazələr: ${formatPermSummary(perms)||"Yox"}`); showToast("Menecer əlavə olundu!"); renderSettings(); }
+  function saveManagerEdit(i) { const m=[...getManagers()], cur=m[i], isR=(cur.name===RUFET_NAME), n = isR ? RUFET_NAME : document.getElementById("editMgrInput").value.trim(), p = document.getElementById("editMgrPin").value.trim(); if (!n) return; if (isR && !p) { showToast("⚠️ Rüfət üçün PIN boş ola bilməz!"); return; } const perms = isR ? {...FULL_PERMS} : collectPermCheckboxes("edP_"+i), oldName = cur.name; m[i] = { name:n, pin:p, perms }; saveManagers(m); if (currentManager === oldName && !isR) { applyIdentityUI(n); safeSetLocal("elpiano_current_manager", n); } editingMgrIdx = null; writeAuditLog("cfg", `👤 Menecer redaktə edildi: ${oldName} → ${n}`, `${p?"PIN var":"PIN yoxdur"} • İcazələr: ${isR?"Tam Admin":(formatPermSummary(perms)||"Yox")}`); showToast("Yeniləndi!"); renderSettings(); }
+  function deleteManager(i) { const m=[...getManagers()], removed=m[i]; if (!removed || removed.name === RUFET_NAME) return; m.splice(i,1); saveManagers(m); writeAuditLog("del", `👤 Menecer silindi: ${removed.name}`); showToast("Silindi!"); renderSettings(); }
 
   function renderChipsSettings() {
     let html = `<div class="add-bar"><input type="text" id="newChipInput" placeholder="Məs: Tort olacaq, DJ var..." /><button class="btn btn-save btn-sm" onclick="addNoteChip()">+ Əlavə</button></div>`;
     getNoteChips().forEach((c, i) => {
-      html += editingChipIdx === i
-        ? `<div class="setting-row"><div style="display:flex; gap:8px;"><input type="text" id="editChipInput" value="${escHtml(c)}" style="flex:1; padding:8px; border:1px solid var(--navy); border-radius:8px;" /><button class="btn btn-save btn-sm" onclick="saveNoteChipEdit(${i})">Saxla</button><button class="btn btn-cancel btn-sm" onclick="editingChipIdx=null; renderSettings()">Ləğv</button></div></div>`
-        : `<div class="setting-row"><div class="setting-top"><b style="font-size:14px;">🏷️ ${escHtml(c)}</b><div style="display:flex; gap:6px;" id="chipAct_${i}"><button class="icon-btn" onclick="editingChipIdx=${i}; renderSettings()">✏️ Düzəliş</button><button class="icon-btn del" onclick="askDelItem('chipAct_${i}','chipConf_${i}')">🗑️</button></div><div style="display:none; gap:6px;" id="chipConf_${i}"><button class="btn btn-cancel btn-sm" onclick="cancelDelItem('chipAct_${i}','chipConf_${i}')">Xeyr</button><button class="btn btn-del-confirm btn-sm" onclick="deleteNoteChip(${i})">Sil</button></div></div></div>`;
+      html += editingChipIdx === i ? `<div class="setting-row"><div style="display:flex; gap:8px;"><input type="text" id="editChipInput" value="${escHtml(c)}" style="flex:1; padding:8px; border:1px solid var(--navy); border-radius:8px;" /><button class="btn btn-save btn-sm" onclick="saveNoteChipEdit(${i})">Saxla</button><button class="btn btn-cancel btn-sm" onclick="editingChipIdx=null; renderSettings()">Ləğv</button></div></div>` : `<div class="setting-row"><div class="setting-top"><b style="font-size:14px;">🏷️ ${escHtml(c)}</b><div style="display:flex; gap:6px;" id="chipAct_${i}"><button class="icon-btn" onclick="editingChipIdx=${i}; renderSettings()">✏️ Düzəliş</button><button class="icon-btn del" onclick="askDelItem('chipAct_${i}','chipConf_${i}')">🗑️</button></div><div style="display:none; gap:6px;" id="chipConf_${i}"><button class="btn btn-cancel btn-sm" onclick="cancelDelItem('chipAct_${i}','chipConf_${i}')">Xeyr</button><button class="btn btn-del-confirm btn-sm" onclick="deleteNoteChip(${i})">Sil</button></div></div></div>`;
     });
     return html;
   }
-  function addNoteChip() { const v=document.getElementById("newChipInput").value.trim(); if(!v) return; saveNoteChips([...getNoteChips(),v]); writeAuditLog("cfg",`🏷️ Qeyd çipi əlavə edildi: ${v}`); showToast("Əlavə olundu!"); renderSettings(); }
-  function saveNoteChipEdit(i) { const v=document.getElementById("editChipInput").value.trim(); if(!v) return; const a=[...getNoteChips()], old=a[i]; a[i]=v; saveNoteChips(a); editingChipIdx=null; writeAuditLog("cfg",`🏷️ Qeyd çipi dəyişdi: ${old} → ${v}`); showToast("Yeniləndi!"); renderSettings(); }
-  function deleteNoteChip(i) { const a=[...getNoteChips()], removed=a[i]; a.splice(i,1); saveNoteChips(a); writeAuditLog("del",`🏷️ Qeyd çipi silindi: ${removed}`); showToast("Silindi!"); renderSettings(); }
+  function addNoteChip() { const v=document.getElementById("newChipInput").value.trim(); if(!v) return; saveNoteChips([...getNoteChips(),v]); writeAuditLog("cfg",`🏷️ Qeyd çipi əlavə edildi: ${v}`); showToast("Əlavə olundu!"); renderApp(); }
+  function saveNoteChipEdit(i) { const v=document.getElementById("editChipInput").value.trim(); if(!v) return; const a=[...getNoteChips()], old=a[i]; a[i]=v; saveNoteChips(a); editingChipIdx=null; writeAuditLog("cfg",`🏷️ Qeyd çipi dəyişdi: ${old} → ${v}`); showToast("Yeniləndi!"); renderApp(); }
+  function deleteNoteChip(i) { const a=[...getNoteChips()], removed=a[i]; a.splice(i,1); saveNoteChips(a); writeAuditLog("del",`🏷️ Qeyd çipi silindi: ${removed}`); showToast("Silindi!"); renderApp(); }
 
   function renderCabinetsSettings() {
     const cabs = getCabinetsConfig();
@@ -1438,8 +1159,7 @@
     if (showNewCabForm) html += `<div class="setting-row" style="border:2px solid var(--navy);"><b style="font-size:13px;">Yeni Kabinet</b><div class="edit-panel" style="border-top:none; padding-top:8px;"><div class="field"><label>Adı *</label><input type="text" id="ncName" placeholder="VIP Room" /></div><div class="field"><label>Max nəfər</label><input type="number" id="ncMax" value="15" /></div><div class="field"><label>Adi Depozit (₼)</label><input type="number" id="ncDep" value="300" /></div><div class="field"><label>Smen</label><select id="ncShifts"><option value="2">2 smen</option><option value="1">1 smen</option></select></div><div class="field full"><button class="btn btn-save btn-sm" onclick="addCabinet()">Əlavə et</button></div></div></div>`;
     cabs.forEach((cab, idx) => {
       const ed = editingCabIdx === idx;
-      html += `<div class="setting-row"><div class="setting-top"><div><b style="font-size:14px;">${escHtml(cab.name)}</b><div style="font-size:11px; color:var(--muted);">Max ${cab.max} nəfər • Adi gün: ${formatMoney(cab.depositVal)}</div></div><div style="display:flex; align-items:center; gap:6px;"><div class="toggle-group"><button class="t-btn ${cab.shifts===1?'active':''}" onclick="setCabShifts(${idx},1)">1 smen</button><button class="t-btn ${cab.shifts===2?'active':''}" onclick="setCabShifts(${idx},2)">2 smen</button></div><button class="icon-btn" onclick="editingCabIdx=${ed?'null':idx}; renderSettings()">✏️</button></div></div>
-      ${ed?`<div class="edit-panel"><div class="field"><label>Adı</label><input type="text" id="ecName_${idx}" value="${escHtml(cab.name)}" /></div><div class="field"><label>Max nəfər</label><input type="number" id="ecMax_${idx}" value="${cab.max}" /></div><div class="field"><label>Adi Depozit (₼)</label><input type="number" id="ecDep_${idx}" value="${cab.depositVal}" /></div><div class="field"><label>${cab.shifts===1?'Tam gün':'17:00-a qədər'}</label><input type="text" id="ecS1_${idx}" value="${escHtml(cab.s1)}" /></div>${cab.shifts===2?`<div class="field full"><label>18:00-dan</label><input type="text" id="ecS2_${idx}" value="${escHtml(cab.s2)}" /></div>`:''}<div class="field full" style="flex-direction:row; gap:8px; margin-top:4px;" id="cabAct_${idx}"><button class="icon-btn del" onclick="askDelItem('cabAct_${idx}','cabConf_${idx}')">🗑️ Sil</button><button class="btn btn-save btn-sm" style="flex:1;" onclick="saveCabinetEdit(${idx})">Yadda saxla</button></div><div class="field full" style="display:none; flex-direction:row; gap:8px; margin-top:4px;" id="cabConf_${idx}"><button class="btn btn-cancel btn-sm" style="flex:1;" onclick="cancelDelItem('cabAct_${idx}','cabConf_${idx}')">Xeyr</button><button class="btn btn-del-confirm btn-sm" style="flex:1;" onclick="deleteCabinet(${idx})">Bəli, Sil</button></div></div>`:''}</div>`;
+      html += `<div class="setting-row"><div class="setting-top"><div><b style="font-size:14px;">${escHtml(cab.name)}</b><div style="font-size:11px; color:var(--muted);">Max ${cab.max} nəfər • Adi gün: ${formatMoney(cab.depositVal)}</div></div><div style="display:flex; align-items:center; gap:6px;"><div class="toggle-group"><button class="t-btn ${cab.shifts===1?'active':''}" onclick="setCabShifts(${idx},1)">1 smen</button><button class="t-btn ${cab.shifts===2?'active':''}" onclick="setCabShifts(${idx},2)">2 smen</button></div><button class="icon-btn" onclick="editingCabIdx=${ed?'null':idx}; renderSettings()">✏️</button></div></div>${ed?`<div class="edit-panel"><div class="field"><label>Adı</label><input type="text" id="ecName_${idx}" value="${escHtml(cab.name)}" /></div><div class="field"><label>Max nəfər</label><input type="number" id="ecMax_${idx}" value="${cab.max}" /></div><div class="field"><label>Adi Depozit (₼)</label><input type="number" id="ecDep_${idx}" value="${cab.depositVal}" /></div><div class="field"><label>${cab.shifts===1?'Tam gün':'17:00-a qədər'}</label><input type="text" id="ecS1_${idx}" value="${escHtml(cab.s1)}" /></div>${cab.shifts===2?`<div class="field full"><label>18:00-dan</label><input type="text" id="ecS2_${idx}" value="${escHtml(cab.s2)}" /></div>`:''}<div class="field full" style="flex-direction:row; gap:8px; margin-top:4px;" id="cabAct_${idx}"><button class="icon-btn del" onclick="askDelItem('cabAct_${idx}','cabConf_${idx}')">🗑️ Sil</button><button class="btn btn-save btn-sm" style="flex:1;" onclick="saveCabinetEdit(${idx})">Yadda saxla</button></div><div class="field full" style="display:none; flex-direction:row; gap:8px; margin-top:4px;" id="cabConf_${idx}"><button class="btn btn-cancel btn-sm" style="flex:1;" onclick="cancelDelItem('cabAct_${idx}','cabConf_${idx}')">Xeyr</button><button class="btn btn-del-confirm btn-sm" style="flex:1;" onclick="deleteCabinet(${idx})">Bəli, Sil</button></div></div>`:''}</div>`;
     });
     return html;
   }
@@ -1450,12 +1170,9 @@
 
   function renderZalSettings(type) {
     const list = getZalList(type), wkCount = type==="day"?(cloudWeekendCounts.day||20):(cloudWeekendCounts.night||30);
-    let html = `<div class="setting-row"><div class="setting-top"><div><b style="font-size:13px;">📅 6-cı gün & Bazar sayı</b><div style="font-size:11px; color:var(--muted);">Həftəsonu avtomatik zal sayı</div></div><div style="display:flex; gap:6px; align-items:center;"><input type="number" id="wkCountInp" value="${wkCount}" style="width:65px; padding:6px; border:1px solid var(--border); border-radius:8px; text-align:center; font-weight:700;" /><button class="btn btn-save btn-sm" onclick="updateWeekendZalCount('${type}')">Saxla</button></div></div></div>
-      <div class="add-bar"><input type="text" id="newZalInput" placeholder="Yeni zal adı..." /><button class="btn btn-save btn-sm" onclick="addZal('${type}')">+ Əlavə</button></div>`;
+    let html = `<div class="setting-row"><div class="setting-top"><div><b style="font-size:13px;">📅 6-cı gün & Bazar sayı</b><div style="font-size:11px; color:var(--muted);">Həftəsonu avtomatik zal sayı</div></div><div style="display:flex; gap:6px; align-items:center;"><input type="number" id="wkCountInp" value="${wkCount}" style="width:65px; padding:6px; border:1px solid var(--border); border-radius:8px; text-align:center; font-weight:700;" /><button class="btn btn-save btn-sm" onclick="updateWeekendZalCount('${type}')">Saxla</button></div></div></div><div class="add-bar"><input type="text" id="newZalInput" placeholder="Yeni zal adı..." /><button class="btn btn-save btn-sm" onclick="addZal('${type}')">+ Əlavə</button></div>`;
     list.forEach((z, i) => {
-      html += editingZalIdx === i
-        ? `<div class="setting-row"><div style="display:flex; gap:8px;"><input type="text" id="editZalInput" value="${escHtml(z.name)}" style="flex:1; padding:8px; border:1px solid var(--navy); border-radius:8px;" /><button class="btn btn-save btn-sm" onclick="saveZalEdit('${type}',${i})">Saxla</button><button class="btn btn-cancel btn-sm" onclick="editingZalIdx=null; renderSettings()">Ləğv</button></div></div>`
-        : `<div class="setting-row"><div class="setting-top"><b style="font-size:14px;">🪑 ${escHtml(z.name)}</b><div style="display:flex; gap:6px;" id="zalAct_${i}"><button class="icon-btn" onclick="editingZalIdx=${i}; renderSettings()">✏️ Düzəliş</button><button class="icon-btn del" onclick="askDelItem('zalAct_${i}','zalConf_${i}')">🗑️</button></div><div style="display:none; gap:6px;" id="zalConf_${i}"><button class="btn btn-cancel btn-sm" onclick="cancelDelItem('zalAct_${i}','zalConf_${i}')">Xeyr</button><button class="btn btn-del-confirm btn-sm" onclick="deleteZal('${type}',${i})">Sil</button></div></div></div>`;
+      html += editingZalIdx === i ? `<div class="setting-row"><div style="display:flex; gap:8px;"><input type="text" id="editZalInput" value="${escHtml(z.name)}" style="flex:1; padding:8px; border:1px solid var(--navy); border-radius:8px;" /><button class="btn btn-save btn-sm" onclick="saveZalEdit('${type}',${i})">Saxla</button><button class="btn btn-cancel btn-sm" onclick="editingZalIdx=null; renderSettings()">Ləğv</button></div></div>` : `<div class="setting-row"><div class="setting-top"><b style="font-size:14px;">🪑 ${escHtml(z.name)}</b><div style="display:flex; gap:6px;" id="zalAct_${i}"><button class="icon-btn" onclick="editingZalIdx=${i}; renderSettings()">✏️ Düzəliş</button><button class="icon-btn del" onclick="askDelItem('zalAct_${i}','zalConf_${i}')">🗑️</button></div><div style="display:none; gap:6px;" id="zalConf_${i}"><button class="btn btn-cancel btn-sm" onclick="cancelDelItem('zalAct_${i}','zalConf_${i}')">Xeyr</button><button class="btn btn-del-confirm btn-sm" onclick="deleteZal('${type}',${i})">Sil</button></div></div></div>`;
     });
     return html;
   }
@@ -1475,75 +1192,46 @@
   function renderNoteChips(allowEdit) {
     const box = document.getElementById("quickChipsBox"); if (!allowEdit) { box.innerHTML=""; return; }
     const parts = document.getElementById("fNote").value.split(",").map(s=>s.trim()).filter(Boolean);
-    box.innerHTML = getNoteChips().map((opt, idx) => {
-      const on = parts.some(p => p.toLowerCase()===opt.toLowerCase());
-      return `<span class="q-chip ${on?'active':''}" onclick="toggleQuickNoteIdx(${idx})">${on?'✓ ':'+ '}${escHtml(opt)}</span>`;
-    }).join("");
+    box.innerHTML = getNoteChips().map((opt, idx) => { const on = parts.some(p => p.toLowerCase()===opt.toLowerCase()); return `<span class="q-chip ${on?'active':''}" onclick="toggleQuickNoteIdx(${idx})">${on?'✓ ':'+ '}${escHtml(opt)}</span>`; }).join("");
   }
   function toggleQuickNoteIdx(idx) {
-    if (!editingTarget?.canWrite) return;
-    const opt = getNoteChips()[idx]; if (!opt) return;
-    const inp = document.getElementById("fNote");
-    let parts = inp.value.split(",").map(s=>s.trim()).filter(Boolean); const found = parts.findIndex(p=>p.toLowerCase()===opt.toLowerCase());
+    if (!editingTarget?.canWrite) return; const opt = getNoteChips()[idx]; if (!opt) return;
+    const inp = document.getElementById("fNote"); let parts = inp.value.split(",").map(s=>s.trim()).filter(Boolean); const found = parts.findIndex(p=>p.toLowerCase()===opt.toLowerCase());
     if (found>=0) parts.splice(found,1); else parts.push(opt); inp.value = parts.join(", "); renderNoteChips(true);
   }
   function clearNoteField() { if (editingTarget?.canWrite) { document.getElementById("fNote").value=""; renderNoteChips(true); } }
 
   function renderResFlagsInSheet() {
     const wrap = document.getElementById("flagsFieldWrap"), grid = document.getElementById("resFlagsGrid"), list = getResFlags();
-    if (!list.length) { wrap.style.display = "none"; return; }
-    wrap.style.display = "block";
+    if (!list.length) { wrap.style.display = "none"; return; } wrap.style.display = "block";
     const dis = editingTarget?.canWrite ? "" : "disabled";
     grid.innerHTML = list.map((f, idx) => {
-      const chk = editingFlagIds.includes(f.id);
-      const bg = chk ? `background:${escHtml(f.color)}; color:${isDarkHex(f.color)?'#fff':'#0f172a'}; border-color:#0f172a;` : "";
+      const chk = editingFlagIds.includes(f.id), bg = chk ? `background:${escHtml(f.color)}; color:${isDarkHex(f.color)?'#fff':'#0f172a'}; border-color:#0f172a;` : "";
       return `<label class="flag-check-item ${chk?'checked':''}" style="${bg}"><input type="checkbox" ${chk?'checked':''} ${dis} onchange="toggleResFlag(${idx})" /><span class="flag-dot" style="background:${escHtml(f.color)}"></span><span>${escHtml(f.name)}</span></label>`;
     }).join("");
   }
-  function toggleResFlag(idx) {
-    if (!editingTarget?.canWrite) return;
-    const f = getResFlags()[idx]; if (!f) return;
-    const pos = editingFlagIds.indexOf(f.id);
-    if (pos >= 0) editingFlagIds.splice(pos, 1); else editingFlagIds.push(f.id);
-    renderResFlagsInSheet();
-  }
+  function toggleResFlag(idx) { if (!editingTarget?.canWrite) return; const f = getResFlags()[idx]; if (!f) return; const pos = editingFlagIds.indexOf(f.id); if (pos >= 0) editingFlagIds.splice(pos, 1); else editingFlagIds.push(f.id); renderResFlagsInSheet(); }
 
   function renderMergeChips() {
-    const wrap = document.getElementById("mergeFieldWrap");
-    if (!editingTarget || editingTarget.section === "kabinet") { wrap.style.display = "none"; return; }
-    wrap.style.display = "block";
-    const sec = editingTarget.section, itemId = editingTarget.itemId, resData = getDayReservations();
-    const list = getEffectiveZalList(sec === "zal_day" ? "day" : "night", datePicker.value);
+    const wrap = document.getElementById("mergeFieldWrap"); if (!editingTarget || editingTarget.section === "kabinet") { wrap.style.display = "none"; return; } wrap.style.display = "block";
+    const sec = editingTarget.section, itemId = editingTarget.itemId, resData = getDayReservations(), list = getEffectiveZalList(sec === "zal_day" ? "day" : "night", datePicker.value);
     editingMergeOptions = list.filter(z => z.id !== itemId);
-    const grid = document.getElementById("mergeChipsGrid");
-    grid.innerHTML = editingMergeOptions.map((z, idx) => {
-      const sel = editingMergedIds.includes(z.id);
-      const directBusy = Boolean(resData[`${sec}_${z.id}`]?.name);
-      const owner = getMergedOwner(sec, z.id, resData);
-      const busyByOther = directBusy || (owner && owner.ownerId !== itemId);
+    document.getElementById("mergeChipsGrid").innerHTML = editingMergeOptions.map((z, idx) => {
+      const sel = editingMergedIds.includes(z.id), directBusy = Boolean(resData[`${sec}_${z.id}`]?.name), owner = getMergedOwner(sec, z.id, resData), busyByOther = directBusy || (owner && owner.ownerId !== itemId);
       if (busyByOther && !sel) return `<span class="m-chip busy">${escHtml(z.name)} (Dolu)</span>`;
       const clk = editingTarget.canWrite ? `onclick="toggleMergeTableIdx(${idx})"` : `style="cursor:default;"`;
       return `<span class="m-chip ${sel?'active':''}" ${clk}>${sel?'✓ ':''}${escHtml(z.name)}</span>`;
     }).join("");
-    document.getElementById("mergeSummaryLbl").textContent = editingMergedIds.length
-      ? `+${editingMergedIds.length} masa (${formatMergedNames(sec, editingMergedIds)})` : "Seçilməyib";
+    document.getElementById("mergeSummaryLbl").textContent = editingMergedIds.length ? `+${editingMergedIds.length} masa (${formatMergedNames(sec, editingMergedIds)})` : "Seçilməyib";
   }
-  function toggleMergeTableIdx(idx) {
-    if (!editingTarget?.canWrite) return;
-    const z = editingMergeOptions[idx]; if (!z) return;
-    const pos = editingMergedIds.indexOf(z.id);
-    if (pos >= 0) editingMergedIds.splice(pos, 1); else editingMergedIds.push(z.id);
-    renderMergeChips(); updateQuickContact();
-  }
+  function toggleMergeTableIdx(idx) { if (!editingTarget?.canWrite) return; const z = editingMergeOptions[idx]; if (!z) return; const pos = editingMergedIds.indexOf(z.id); if (pos >= 0) editingMergedIds.splice(pos, 1); else editingMergedIds.push(z.id); renderMergeChips(); updateQuickContact(); }
 
   function openSheet(section, itemId, shiftNum) {
     const resData = getDayReservations(); let key, title, sub, defaultTime, maxCap=null, placeLabel=itemId;
     if (section === "kabinet") {
       const cab = getCabinetsConfig().find(c=>c.id===itemId), dep = getCabinetDepositForDate(cab, datePicker.value);
       key = `kabinet_${itemId}_${shiftNum}`; placeLabel = `${cab.name} (${cab.shifts===1?"Tam gün":(shiftNum===1?"Səhər":"Axşam")})`;
-      title = `${cab.name} — ${cab.shifts===1?"Tam gün":(shiftNum===1?"17:00-a qədər":"18:00-dan")}`;
-      sub = `Max: ${cab.max} nəfər • Depozit: ${formatMoney(dep)}`;
-      defaultTime = shiftNum===1 ? cab.s1 : cab.s2; maxCap = cab.max;
+      title = `${cab.name} — ${cab.shifts===1?"Tam gün":(shiftNum===1?"17:00-a qədər":"18:00-dan")}`; sub = `Max: ${cab.max} nəfər • Depozit: ${formatMoney(dep)}`; defaultTime = shiftNum===1 ? cab.s1 : cab.s2; maxCap = cab.max;
     } else if (section === "zal_day") {
       const z = getEffectiveZalList("day", datePicker.value).find(x=>x.id===itemId);
       key = `zal_day_${itemId}`; placeLabel = `${z?z.name:itemId} (Səhər)`; title = `${z?z.name:itemId} — Zal (Səhər)`; sub = "Səhər zalı • 10:00 - 17:00"; defaultTime = "13:00";
@@ -1553,50 +1241,30 @@
     }
     const res = resData[key] || {}, isExisting = Boolean(res.name);
     if (!isExisting && !hasPerm("res_create")) { showToast(isGuest()?"👁️ Qonaq rejimində rezerv etmək olmaz":"⚠️ Yeni rezerv yaratmaq icazəniz yoxdur"); return; }
-
-    const canWrite = isExisting ? hasPerm("res_edit") : hasPerm("res_create");
-    const canDel = isExisting && hasPerm("res_delete");
-
+    const canWrite = isExisting ? hasPerm("res_edit") : hasPerm("res_create"), canDel = isExisting && hasPerm("res_delete");
     editingTarget = { key, section, itemId, maxCap, placeLabel, isExisting, canWrite, canDel };
     editingMergedIds = (section !== "kabinet" && Array.isArray(res.mergedIds)) ? [...res.mergedIds] : [];
     editingFlagIds = Array.isArray(res.flags) ? [...res.flags] : [];
-
-    document.getElementById("sheetTitle").textContent = title;
-    document.getElementById("sheetSub").textContent = sub;
-    document.getElementById("fName").value = res.name || "";
-    document.getElementById("fGuests").value = res.guests || "";
-    document.getElementById("fPhone").value = res.phone || "";
-    document.getElementById("fTime").value = res.time || defaultTime;
-    document.getElementById("fBeh").value = res.beh || "";
-    populateStaffSelect(isExisting ? (res.staff||"") : currentManager);
-    document.getElementById("fStatus").value = res.status || "confirmed";
-    document.getElementById("fNote").value = res.note || "";
-
+    document.getElementById("sheetTitle").textContent = title; document.getElementById("sheetSub").textContent = sub;
+    document.getElementById("fName").value = res.name || ""; document.getElementById("fGuests").value = res.guests || ""; document.getElementById("fPhone").value = res.phone || "";
+    document.getElementById("fTime").value = res.time || defaultTime; document.getElementById("fBeh").value = res.beh || "";
+    populateStaffSelect(isExisting ? (res.staff||"") : currentManager); document.getElementById("fStatus").value = res.status || "confirmed"; document.getElementById("fNote").value = res.note || "";
     ["fName","fGuests","fPhone","fTime","fBeh","fStatus","fNote"].forEach(id => document.getElementById(id).disabled = !canWrite);
     document.getElementById("fStaff").disabled = !canWrite || (!isRufet() && !isExisting);
-    const roBanner = document.getElementById("guestReadOnlyBanner");
-    roBanner.style.display = !canWrite ? "block" : "none";
+    const roBanner = document.getElementById("guestReadOnlyBanner"); roBanner.style.display = !canWrite ? "block" : "none";
     roBanner.textContent = isGuest() ? "👁️ Qonaq rejimi — Yalnız baxış (dəyişiklik etmək olmaz)" : "🔒 Yalnız baxış — mövcud rezervi dəyişmək icazəniz yoxdur";
-    document.getElementById("clearNoteBtn").style.display = canWrite ? "block" : "none";
-    document.getElementById("normalActions").style.display = (canWrite || canDel) ? "flex" : "none";
-    document.getElementById("btnSaveRes").style.display = canWrite ? "block" : "none";
-    document.getElementById("btnDelete").style.display = canDel ? "block" : "none";
-    document.getElementById("confirmDeleteBar").style.display = "none";
-    document.getElementById("formErr").style.display = "none";
+    document.getElementById("clearNoteBtn").style.display = canWrite ? "block" : "none"; document.getElementById("normalActions").style.display = (canWrite || canDel) ? "flex" : "none";
+    document.getElementById("btnSaveRes").style.display = canWrite ? "block" : "none"; document.getElementById("btnDelete").style.display = canDel ? "block" : "none";
+    document.getElementById("confirmDeleteBar").style.display = "none"; document.getElementById("formErr").style.display = "none";
     renderResFlagsInSheet(); renderMergeChips(); renderNoteChips(canWrite); checkCap(); updateQuickContact();
     document.getElementById("resSheet").classList.add("open");
   }
   function closeSheet() { document.getElementById("resSheet").classList.remove("open"); }
-  function checkCap() {
-    const warn = document.getElementById("capWarn"), g = Number(document.getElementById("fGuests").value)||0;
-    if (editingTarget?.maxCap && g > editingTarget.maxCap) { warn.style.display="block"; warn.textContent=`⚠️ Diqqət: ${editingTarget.placeLabel} maksimum ${editingTarget.maxCap} nəfərlikdir!`; }
-    else warn.style.display="none";
-  }
+  function checkCap() { const warn = document.getElementById("capWarn"), g = Number(document.getElementById("fGuests").value)||0; if (editingTarget?.maxCap && g > editingTarget.maxCap) { warn.style.display="block"; warn.textContent=`⚠️ Diqqət: ${editingTarget.placeLabel} maksimum ${editingTarget.maxCap} nəfərlikdir!`; } else warn.style.display="none"; }
   function updateQuickContact() {
     const raw = document.getElementById("fPhone").value.replace(/\D/g,""), box = document.getElementById("contactActions");
     if (raw.length >= 7 && !isGuest() && editingTarget) {
-      box.style.display = "flex"; const fn = raw.startsWith("994") ? raw : "994"+raw.replace(/^0/,"");
-      const mTxt = (editingTarget.section !== "kabinet" && editingMergedIds.length) ? ` (+ ${formatMergedNames(editingTarget.section, editingMergedIds)})` : "";
+      box.style.display = "flex"; const fn = raw.startsWith("994") ? raw : "994"+raw.replace(/^0/,""), mTxt = (editingTarget.section !== "kabinet" && editingMergedIds.length) ? ` (+ ${formatMergedNames(editingTarget.section, editingMergedIds)})` : "";
       document.getElementById("btnCall").href = "tel:+"+fn;
       document.getElementById("btnWa").href = `https://wa.me/${fn}?text=${encodeURIComponent(`Salam! EL PIANO restoranında ${datePicker.value} tarixi üçün ${editingTarget.placeLabel}${mTxt} rezervasiyanız qeydə alındı.`)}`;
     } else box.style.display = "none";
@@ -1604,23 +1272,15 @@
   function saveRes() {
     if (!editingTarget?.canWrite) return;
     const oldRes = cloudReservations[editingTarget.key], isEdit = Boolean(oldRes && oldRes.name);
-    if (isEdit && !hasPerm("res_edit")) return;
-    if (!isEdit && !hasPerm("res_create")) return;
+    if (isEdit && !hasPerm("res_edit")) return; if (!isEdit && !hasPerm("res_create")) return;
     const name = document.getElementById("fName").value.trim(), err = document.getElementById("formErr");
     if (!name) { err.style.display="block"; err.textContent="⚠️ Qonağın adını yazın."; return; }
     err.style.display = "none";
     const staffVal = (!isRufet() && !isEdit) ? currentManager : document.getElementById("fStaff").value;
     const record = { name, guests:Number(document.getElementById("fGuests").value)||0, phone:document.getElementById("fPhone").value.trim(), time:document.getElementById("fTime").value.trim(), beh:Number(document.getElementById("fBeh").value)||0, staff:staffVal, status:document.getElementById("fStatus").value, note:document.getElementById("fNote").value.trim(), updatedAt:Date.now() };
-    const validFlags = editingFlagIds.filter(id => getResFlags().some(f => f.id === id));
-    if (validFlags.length) record.flags = validFlags;
+    const validFlags = editingFlagIds.filter(id => getResFlags().some(f => f.id === id)); if (validFlags.length) record.flags = validFlags;
     if (editingTarget.section !== "kabinet") {
-      const resData = getDayReservations();
-      const validMerged = editingMergedIds.filter(mId => {
-        if (mId === editingTarget.itemId) return false;
-        if (resData[`${editingTarget.section}_${mId}`]?.name) return false;
-        const ow = getMergedOwner(editingTarget.section, mId, resData);
-        return !ow || ow.ownerId === editingTarget.itemId;
-      });
+      const resData = getDayReservations(), validMerged = editingMergedIds.filter(mId => { if (mId === editingTarget.itemId || resData[`${editingTarget.section}_${mId}`]?.name) return false; const ow = getMergedOwner(editingTarget.section, mId, resData); return !ow || ow.ownerId === editingTarget.itemId; });
       if (validMerged.length) record.mergedIds = validMerged;
     }
     cloudReservations[editingTarget.key] = record;
@@ -1633,14 +1293,13 @@
   function cancelDelete() { document.getElementById("confirmDeleteBar").style.display="none"; document.getElementById("normalActions").style.display="flex"; }
   function confirmDeleteRes() {
     if (!hasPerm("res_delete")) return;
-    const oldRes = cloudReservations[editingTarget.key];
-    delete cloudReservations[editingTarget.key];
+    const oldRes = cloudReservations[editingTarget.key]; delete cloudReservations[editingTarget.key];
     if (db) db.ref(`${ROOT_PATH}/reservations/${datePicker.value}/${editingTarget.key}`).remove();
     writeAuditLog("del", `🗑️ Rezerv silindi: ${editingTarget.placeLabel}`, formatResSnapshot(oldRes, editingTarget.section), datePicker.value);
     closeSheet(); showToast("Masa boşaldıldı!"); renderApp();
   }
 
-  datePicker.addEventListener("change", () => { cloudReservations={}; cloudDateSingers=[]; listenToSelectedDate(); renderApp(); });
+  datePicker.addEventListener("change", () => { cloudReservations={}; cloudDateSingers=[]; cloudExtraSales={}; extraSalesDraft=null; extraSalesDirty=false; listenToSelectedDate(); renderApp(); });
   initManagerIdentity(); renderApp(); startFirebaseSync();
 </script>
 </body>
